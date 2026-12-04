@@ -28,7 +28,7 @@ Design rationale for the trust chain is program spec
    signs .provenance-manifest        signs student_credential
       (incl. capture policy)                   |
                                      student master secret
-                                    (student's machine, OS keyring)
+                         (student's machine, OS keyring; hub: home dir)
                                                | HKDF
                                        student keypair
                                                | countersigns
@@ -55,7 +55,7 @@ anyone's identity.
 | 1   | Root keypair              | yes      | Air-gapped machine + physical backup                        | `course_cert`, `institution_cert` — nothing else, ever  |
 | 2   | Course keypair            | yes      | Secured staff machine, offline                              | `.provenance-manifest` payload (incl. `policy.capture`) |
 | 3   | Institution keypair       | yes      | `PROVENANCE_INSTITUTION_KEY` env on the API server          | `student_credential`                                    |
-| 4   | Student master secret     | yes      | Student's OS credential vault                               | nothing directly — HKDF root for #5                     |
+| 4   | Student master secret     | yes      | Student's OS credential vault (hub: `0600` file, §4.4)      | nothing directly — HKDF root for #5                     |
 | 5   | Student keypair (derived) | yes      | Never stored; re-derived on demand                          | the session `session_pubkey` countersignature           |
 | 6   | Session keypair           | yes      | In memory; persisted encrypted under the manifest signature | checkpoints + the bundle seal                           |
 | 7   | Root **public** key       | no       | Embedded in every recorder build; server + analyzer env     | — (verification anchor)                                 |
@@ -69,7 +69,7 @@ anyone's identity.
 | **Maintainer**       | Root private key                                                  | Course keys, institution key, any student secret |
 | **Course staff**     | That course's private key + its `course_cert`                     | Root key, institution key                        |
 | **Deployment admin** | `PROVENANCE_INSTITUTION_KEY` (the only private key on any server) | Root key, course keys                            |
-| **Student**          | Their master secret, in their OS keyring                          | Everything else                                  |
+| **Student**          | Their master secret, in their OS keyring (hub: home dir, §4.4)    | Everything else                                  |
 
 Nobody holds two rows of that table in production. The offline steps and the
 online steps are separated precisely so that a compromised server cannot forge an
@@ -215,12 +215,13 @@ enrollment key, whose reach stopped at one course's roster.
 
 ### 4.4 Student master secret
 
-32 random bytes, generated on the student's machine, stored **only** in the OS
-credential vault — Keychain on macOS, DPAPI-backed Credential Manager on Windows,
-libsecret on Linux, reached through VS Code's `SecretStorage`. Deliberately not
-`globalState` (a plaintext JSON file) and not a workspace dotfile, which would be
-committed to a submission repo by accident and readable by a lab partner sharing
-the repo.
+32 random bytes, generated on the student's machine and, on a desktop, stored
+**only** in the OS credential vault — Keychain on macOS, DPAPI-backed Credential
+Manager on Windows, libsecret on Linux, reached through VS Code's `SecretStorage`.
+Deliberately not `globalState` (a plaintext JSON file) and not a workspace dotfile,
+which would be committed to a submission repo by accident and readable by a lab
+partner sharing the repo. Browser-hosted recorders have no vault; see the end of
+this section.
 
 It never leaves the machine, is never sent to a server, and is never written into
 a log or a bundle. **There is no escrow and no server-side key store**, so nobody —
@@ -241,6 +242,34 @@ each one carries the credential that was current when it was recorded.
 A second machine is handled the same way — enrol it, don't hand-carry the secret.
 Telling a student to move the one value that can sign as them, for a flow that
 does not need it, is a real harm dressed up as a tip.
+
+**Browser-hosted recorders (JupyterHub).** The JupyterLab recorder (provjup) runs
+on a hub such as DataHub, where the student's machine is a browser and there is no
+OS credential vault to reach. There, the secret is stored at rest as a `0600` file
+in a `0700` folder under the Jupyter data directory in the student's home
+directory, outside every assignment folder. It never enters a workspace,
+`.provenance/`, a log, a bundle, or browser storage (`localStorage`, IndexedDB,
+cookies); the browser holds it in memory only while deriving the student keypair,
+because all signing runs in the frontend. Enrollment, the HKDF derivation in §4.5,
+and the log format are unchanged — students enrol with Google exactly as in VS
+Code.
+
+That storage has two weaknesses, accepted deliberately and stated here so nobody
+reads more into a hub-recorded `identity` block than it carries:
+
+- **Anything running as the student can read the file**, including code in a
+  notebook the student runs.
+- **Hub operators can read it and sign as that student.** Teachers and TAs with
+  `access:servers` on a course, and hub admins, can reach the student's server and
+  home directory. This is a property of the hub, not of the file: the same access
+  lets them open the student's JupyterLab and type into it, and the recorder would
+  attribute that work to the student wherever the secret lived. A per-session
+  Google sign-in would not change that either, and adds a student step to every
+  session, so it was rejected.
+
+A leaked hub secret allows logs forged in that student's name; it does not grant
+access to the student's Google account or any other data. Recovery is the same as
+on a desktop: enrol again.
 
 ### 4.5 Student keypair (derived)
 
@@ -488,16 +517,16 @@ therefore defeated by stapling any other non-revoked cert carrying the same
 
 ## 8. Symptoms → causes
 
-| Symptom                                                      | Cause                                                                                                                                                   |
-| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `503 CREDENTIAL_UNAVAILABLE`, `reason: "no_institution_key"` | `PROVENANCE_INSTITUTION_KEY` unset                                                                                                                      |
-| `503 CREDENTIAL_UNAVAILABLE`, `reason: "cert_out_of_window"` | The `institution_cert` lapsed. Presents to students as "we cannot issue credentials right now", not as a server error — watch the tail of every window. |
-| Every 2.0 submission validates as `warn`, check 2 `skipped`  | `PROVENANCE_ROOT_PUBLIC_KEY_HEX` unset on the server                                                                                                    |
-| `/local` route cannot verify a chain                         | `VITE_ROOT_PUBLIC_KEY_HEX` missing from the analyzer build                                                                                              |
-| Recorder silently does not activate on a 1.x manifest        | The build has no real `LEGACY_COURSE_PUBLIC_KEY_HEX`, or the wrong recorder's legacy key was used (§4.7)                                                |
-| `extension_hash_mismatch` on a fresh release                 | `npm run update-hashes` not run for that build variant                                                                                                  |
-| Manifest signing refuses to write                            | `manifest.course_id` ≠ the certificate's `course_id`, so self-verification failed                                                                       |
-| Session records with no `identity` block                     | Not enrolled, keyring unavailable, or the stored cert does not verify against the embedded root key. Recording never blocks on identity.                |
+| Symptom                                                      | Cause                                                                                                                                                                      |
+| ------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `503 CREDENTIAL_UNAVAILABLE`, `reason: "no_institution_key"` | `PROVENANCE_INSTITUTION_KEY` unset                                                                                                                                         |
+| `503 CREDENTIAL_UNAVAILABLE`, `reason: "cert_out_of_window"` | The `institution_cert` lapsed. Presents to students as "we cannot issue credentials right now", not as a server error — watch the tail of every window.                    |
+| Every 2.0 submission validates as `warn`, check 2 `skipped`  | `PROVENANCE_ROOT_PUBLIC_KEY_HEX` unset on the server                                                                                                                       |
+| `/local` route cannot verify a chain                         | `VITE_ROOT_PUBLIC_KEY_HEX` missing from the analyzer build                                                                                                                 |
+| Recorder silently does not activate on a 1.x manifest        | The build has no real `LEGACY_COURSE_PUBLIC_KEY_HEX`, or the wrong recorder's legacy key was used (§4.7)                                                                   |
+| `extension_hash_mismatch` on a fresh release                 | `npm run update-hashes` not run for that build variant                                                                                                                     |
+| Manifest signing refuses to write                            | `manifest.course_id` ≠ the certificate's `course_id`, so self-verification failed                                                                                          |
+| Session records with no `identity` block                     | Not enrolled, keyring (on a hub: the secret file, §4.4) unavailable, or the stored cert does not verify against the embedded root key. Recording never blocks on identity. |
 
 ---
 
@@ -518,7 +547,12 @@ therefore defeated by stapling any other non-revoked cert carrying the same
 - **The institution key never goes in Postgres**, and never in a database dump.
 - **There is no escrow for the student master secret**, and there must never be one.
   A recoverable-by-staff identity key would let staff sign as a student, which is
-  precisely what this chain exists to make impossible.
+  precisely what this chain exists to make impossible. On a browser-hosted
+  deployment (§4.4) hub operators can already act as a student inside the
+  student's own server, so the `identity` block of a hub-recorded session attests
+  against other students and outsiders, **not against hub operators**. That is a
+  limit of the hub, not an exception to this rule: no copy, store, or recovery path
+  is ever added.
 - **Identity 2.0 verification is permanent.** Archived bundles must keep verifying
   years later; adjudicating a case long after the fact is the entire justification
   for this system.
