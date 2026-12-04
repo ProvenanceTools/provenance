@@ -45,7 +45,10 @@ import { eq, sql } from 'drizzle-orm';
 import type { Logger } from 'pino';
 import { loadBundle } from '@provenance/analysis-core/loader/parse-bundle.js';
 import type { Bundle } from '@provenance/analysis-core/loader/types.js';
-import { computeSubmittedShas } from '@provenance/analysis-core/validation/verify-submitted-code.js';
+import {
+  computeSubmittedShas,
+  computeSubmittedViewShas,
+} from '@provenance/analysis-core/validation/verify-submitted-code.js';
 import { audit_log, submissions, validation_results } from '../../db/schema.js';
 import { withTransaction, type DrizzleDb } from '../../db/client.js';
 import { isTransientDbError } from '../../db/transient-error.js';
@@ -78,7 +81,7 @@ export type DuplicateRefreshSkipReason =
 
 export type DuplicateRefreshPlan =
   | { kind: 'skip'; reason: DuplicateRefreshSkipReason; detail?: string }
-  | { kind: 'refresh'; submittedShas: SubmittedShas };
+  | { kind: 'refresh'; submittedShas: SubmittedShas; submittedViewShas: SubmittedShas };
 
 export type DuplicateRefreshArgs = {
   existingSubmissionId: string;
@@ -140,7 +143,11 @@ export async function planDuplicateRefresh(
     bundle = parsed.value;
   }
 
-  return { kind: 'refresh', submittedShas: computeSubmittedShas(bundle) };
+  return {
+    kind: 'refresh',
+    submittedShas: computeSubmittedShas(bundle),
+    submittedViewShas: computeSubmittedViewShas(bundle),
+  };
 }
 
 /**
@@ -204,6 +211,8 @@ export async function applyDuplicateRefresh(
   storage: StorageClient,
   args: Omit<DuplicateRefreshArgs, 'stagingKey' | 'uploadedBundle'> & {
     submittedShas: SubmittedShas;
+    /** Omitted by callers that predate notebook views; then none are stored. */
+    submittedViewShas?: SubmittedShas;
   },
 ): Promise<DuplicateRefreshApplied> {
   const { existingSubmissionId: submissionId, semesterId } = args;
@@ -229,7 +238,12 @@ export async function applyDuplicateRefresh(
     semesterId,
     active?.config ?? DEFAULT_SERVER_CONFIG,
     active?.version ?? HEURISTIC_CONFIG_VERSION_V0,
-    { submittedShas: args.submittedShas },
+    {
+      submittedShas: args.submittedShas,
+      ...(args.submittedViewShas !== undefined
+        ? { submittedViewShas: args.submittedViewShas }
+        : {}),
+    },
   );
 
   const check8After = await storedCheck8(tx, submissionId);

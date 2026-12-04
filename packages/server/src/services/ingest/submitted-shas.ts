@@ -30,6 +30,16 @@
  * make a stripped re-run read `unknown` (check skipped, no flag), never
  * `mismatch` — so a corrupted record can only cost a verdict, never invent an
  * accusation.
+ *
+ * NOTEBOOK VIEW SHAS. A file recorded as a notebook text view (`doc.open`
+ * `view`) is compared by the sha of that VIEW of its submitted bytes, which
+ * stripping also removes. Ingest records it the same way
+ * (`computeSubmittedViewShas`), as a second field, `submitted_view_shas`, beside
+ * `submitted_shas` on the same entry. The two are one record: they are written
+ * together, kept together by the validation upsert, and stripped together. Only
+ * `submitted_shas` decides presence (the re-upload refresh keys off it); a row
+ * with shas but no view shas (ingested before they existed, or malformed) reads
+ * every notebook-view file `unknown`, never `mismatch`.
  */
 
 import { eq } from 'drizzle-orm';
@@ -43,24 +53,42 @@ export type { SubmittedShas };
 /** The jsonb field name on the stored check-8 entry. */
 export const SUBMITTED_SHAS_FIELD = 'submitted_shas';
 
+/** The jsonb field name of the notebook view shas, beside {@link SUBMITTED_SHAS_FIELD}. */
+export const SUBMITTED_VIEW_SHAS_FIELD = 'submitted_view_shas';
+
 const CHECK_8_ID = 'submitted_code_match';
 const SHA256_HEX = /^[0-9a-f]{64}$/;
 
 /** A stored check entry: a `ValidationCheck`, plus the shas on check 8 only. */
 export type StoredValidationCheck = ValidationCheck & {
   [SUBMITTED_SHAS_FIELD]?: Record<string, string>;
+  [SUBMITTED_VIEW_SHAS_FIELD]?: Record<string, string>;
+};
+
+/** Everything persisted about what was submitted, as read back from a row. */
+export type StoredSubmittedRecord = {
+  submittedShas?: SubmittedShas;
+  submittedViewShas?: SubmittedShas;
 };
 
 /**
- * Return a copy of `checks` whose `submitted_code_match` entry carries `shas`.
- * Every other entry is passed through unchanged; the input is not mutated.
+ * Return a copy of `checks` whose `submitted_code_match` entry carries `shas`,
+ * and `viewShas` when given. Every other entry is passed through unchanged; the
+ * input is not mutated.
  */
 export function attachSubmittedShas(
   checks: readonly ValidationCheck[],
   shas: SubmittedShas,
+  viewShas?: SubmittedShas,
 ): StoredValidationCheck[] {
   return checks.map((c) =>
-    c.id === CHECK_8_ID ? { ...c, [SUBMITTED_SHAS_FIELD]: { ...shas } } : c,
+    c.id === CHECK_8_ID
+      ? {
+          ...c,
+          [SUBMITTED_SHAS_FIELD]: { ...shas },
+          ...(viewShas !== undefined ? { [SUBMITTED_VIEW_SHAS_FIELD]: { ...viewShas } } : {}),
+        }
+      : c,
   );
 }
 
@@ -69,13 +97,36 @@ export function attachSubmittedShas(
  * value. `undefined` when absent OR malformed (see the module docstring).
  */
 export function readSubmittedShas(detail: unknown): SubmittedShas | undefined {
+  return readShaRecord(detail, SUBMITTED_SHAS_FIELD);
+}
+
+/**
+ * Read the persisted notebook view shas. `undefined` when absent OR malformed,
+ * and whenever `submitted_shas` itself is absent: the two are one record.
+ */
+export function readSubmittedViewShas(detail: unknown): SubmittedShas | undefined {
+  if (readSubmittedShas(detail) === undefined) return undefined;
+  return readShaRecord(detail, SUBMITTED_VIEW_SHAS_FIELD);
+}
+
+/** Both persisted records from a stored `detail` value. */
+export function readSubmittedRecord(detail: unknown): StoredSubmittedRecord {
+  const submittedShas = readSubmittedShas(detail);
+  const submittedViewShas = readSubmittedViewShas(detail);
+  return {
+    ...(submittedShas !== undefined ? { submittedShas } : {}),
+    ...(submittedViewShas !== undefined ? { submittedViewShas } : {}),
+  };
+}
+
+function readShaRecord(detail: unknown, field: string): SubmittedShas | undefined {
   if (!Array.isArray(detail)) return undefined;
   const entry: unknown = detail.find(
     (c: unknown) => isPlainObject(c) && (c as { id?: unknown }).id === CHECK_8_ID,
   );
   if (!isPlainObject(entry)) return undefined;
-  if (!Object.prototype.hasOwnProperty.call(entry, SUBMITTED_SHAS_FIELD)) return undefined;
-  const raw: unknown = (entry as Record<string, unknown>)[SUBMITTED_SHAS_FIELD];
+  if (!Object.prototype.hasOwnProperty.call(entry, field)) return undefined;
+  const raw: unknown = (entry as Record<string, unknown>)[field];
   if (!isPlainObject(raw)) return undefined;
 
   const out: Record<string, string> = {};
@@ -87,17 +138,26 @@ export function readSubmittedShas(detail: unknown): SubmittedShas | undefined {
 }
 
 /**
- * Remove the persisted shas from a stored checks array before it leaves the
- * server. Returns new objects for any entry that carried the field, so the
+ * Remove the persisted shas (both fields) from a stored checks array before it
+ * leaves the server. Returns new objects for any entry that carried the field, so the
  * caller's value is not mutated. Non-object entries pass through.
  */
 export function stripSubmittedShas<T>(checks: readonly T[]): T[] {
   return checks.map((c) => {
-    if (!isPlainObject(c) || !Object.prototype.hasOwnProperty.call(c, SUBMITTED_SHAS_FIELD)) {
+    if (
+      !isPlainObject(c) ||
+      (!Object.prototype.hasOwnProperty.call(c, SUBMITTED_SHAS_FIELD) &&
+        !Object.prototype.hasOwnProperty.call(c, SUBMITTED_VIEW_SHAS_FIELD))
+    ) {
       return c;
     }
-    const { [SUBMITTED_SHAS_FIELD]: _omitted, ...rest } = c as Record<string, unknown>;
+    const {
+      [SUBMITTED_SHAS_FIELD]: _omitted,
+      [SUBMITTED_VIEW_SHAS_FIELD]: _omittedView,
+      ...rest
+    } = c as Record<string, unknown>;
     void _omitted;
+    void _omittedView;
     return rest as T;
   });
 }
@@ -117,6 +177,19 @@ export async function loadStoredSubmittedShas(
     .where(eq(validation_results.submission_id, submissionId))
     .limit(1);
   return rows.length === 0 ? undefined : readSubmittedShas(rows[0]!.detail);
+}
+
+/** Both persisted records for one submission, read in one query. */
+export async function loadStoredSubmittedRecord(
+  db: DrizzleDb,
+  submissionId: string,
+): Promise<StoredSubmittedRecord> {
+  const rows = await db
+    .select({ detail: validation_results.detail })
+    .from(validation_results)
+    .where(eq(validation_results.submission_id, submissionId))
+    .limit(1);
+  return rows.length === 0 ? {} : readSubmittedRecord(rows[0]!.detail);
 }
 
 function isPlainObject(v: unknown): v is Record<string, unknown> {
