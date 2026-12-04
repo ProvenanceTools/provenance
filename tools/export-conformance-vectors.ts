@@ -20,7 +20,8 @@
  *   --out           log-core FORMAT vectors: hash chain, ed25519, session key, manifests,
  *                   checkpoint, golden bundle, the Manifest 2.0 family (course cert,
  *                   manifest-v2, capture policy), the S2 identity family (enrollment,
- *                   student-keys), and the S3 rolling seal (rolling-manifest).
+ *                   student-keys), the S3 rolling seal (rolling-manifest), and the
+ *                   byte-order extension_hash (extension-hash; see extension-hash.ts).
  *                   Consumed by JetBrains `core/` and by the Neovim
  *                   `tests/conformance/fixtures/`.
  *   --recorder-out  recorder PAYLOAD-BUILDER vectors: the paste and fs.external_change
@@ -52,6 +53,7 @@ import * as fs from 'node:fs';
 import * as path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as ed from '@noble/ed25519';
+import { buildExtensionHashVectors } from './extension-hash.ts';
 import { sha512, sha256 } from '@noble/hashes/sha2.js';
 import { hkdf } from '@noble/hashes/hkdf.js';
 import { xchacha20poly1305 } from '@noble/ciphers/chacha.js';
@@ -3151,6 +3153,9 @@ async function main(): Promise<void> {
   // --- 15. institution identity 2.1: institution_cert -> credential -> binding,
   //         plus the archived-2.0 cases that prove the version router works ---
   writeJson(outDir, 'identity.json', await buildInstitutionIdentityVectors());
+
+  // --- 16. byte-order extension_hash (new recorders, starting with provjup) ---
+  writeJson(outDir, 'extension-hash.json', buildExtensionHashVectors());
 
   console.log(`Wrote conformance vectors to ${outDir}`);
 }

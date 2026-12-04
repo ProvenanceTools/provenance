@@ -50,6 +50,20 @@
  * (no build step). Its hash is computed in that repo via the recorder's
  * `compute_installed()` and added here the same way, via `--hash <hex>`.
  *
+ * The JupyterLab recorder (provjup) is the first producer whose hash arrives as
+ * a PULL REQUEST from its own release step, rather than being added by hand. Its
+ * hash uses the BYTE-ORDER algorithm pinned by `tools/extension-hash.ts` and the
+ * exported `extension-hash.json` vectors (`/`-separated paths, ascending UTF-8
+ * byte order), computed over the installed labextension tree. Such a PR is
+ * accepted when it:
+ *   - adds exactly ONE hash to `hashes` and changes nothing else;
+ *   - is titled `chore(analysis-core): allowlist the JupyterLab recorder vX.Y.Z
+ *     extension hash`, like the other producers' entries;
+ *   - names, in its body, the provjup release tag, the pinned build inputs
+ *     (JupyterLab and build-tool versions), and the command that reproduces the
+ *     hash from that tag.
+ * A maintainer reviews and merges it; nothing merges automatically.
+ *
  * USAGE
  *   # Bundle with the current source key (dev key when nothing is overridden)
  *   # and add that hash. Useful for local dev only — emits a warning that the
