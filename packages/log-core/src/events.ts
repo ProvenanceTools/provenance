@@ -31,9 +31,13 @@ export type Range = {
  * provjet and provnvim currently have to pretend into a field named `vscode`,
  * filling it with editor-generic values because renaming a signed field is a
  * monorepo-owned format change. `host` un-warps that.
+ *
+ * `editor` is checked only by the type system: no reader validates it at
+ * runtime, so a value added here is accepted by every existing analyzer.
+ * `'jupyterlab'` is the JupyterLab recorder (provjup).
  */
 export type HostInfo = {
-  editor: 'vscode' | 'jetbrains' | 'neovim';
+  editor: 'vscode' | 'jetbrains' | 'neovim' | 'jupyterlab';
   editor_version: string;
   /**
    * Editor build/commit identifier. `''` is permitted and expected for VS Code,
