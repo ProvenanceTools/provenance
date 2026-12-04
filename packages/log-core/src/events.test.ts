@@ -24,11 +24,11 @@
  * accident.
  */
 
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, expectTypeOf } from 'vitest';
 import { canonicalize } from './canonical.js';
 import { chainEntry, GENESIS_PREV_HASH } from './hash-chain.js';
 import { FLOOR_EVENT_KINDS, POLICY_GATED_EVENT_KINDS } from './policy.js';
-import type { GitEventPayload } from './events.js';
+import type { GitEventPayload, HostInfo } from './events.js';
 
 const WALL = '2026-01-01T00:00:00.000Z';
 
@@ -145,5 +145,17 @@ describe('GitEventPayload commit graph', () => {
     const withEmail: GitEventPayload = { operation: 'commit', author_email: 'a@b.edu' };
     expect(withName.operation).toBe('commit');
     expect(withEmail.operation).toBe('commit');
+  });
+});
+
+// ---------------------------------------------------------------------------
+// HostInfo.editor
+// ---------------------------------------------------------------------------
+
+describe('HostInfo.editor', () => {
+  it('names exactly the four recorder hosts', () => {
+    expectTypeOf<HostInfo['editor']>().toEqualTypeOf<
+      'vscode' | 'jetbrains' | 'neovim' | 'jupyterlab'
+    >();
   });
 });
