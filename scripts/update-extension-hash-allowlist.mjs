@@ -60,8 +60,12 @@
  *   - is titled `chore(analysis-core): allowlist the JupyterLab recorder vX.Y.Z
  *     extension hash`, like the other producers' entries;
  *   - names, in its body, the provjup release tag, the pinned build inputs
- *     (JupyterLab and build-tool versions), and the command that reproduces the
- *     hash from that tag.
+ *     (JupyterLab and build-tool versions), the build container image BY DIGEST
+ *     and the build directory (provjup builds are path-dependent: webpack
+ *     derives a module id from the absolute build path), and the command that
+ *     reproduces the hash from that tag;
+ *   - states that the value is `extension_hash` over the labextension tree the
+ *     published wheel installs, never the sha256 of the `.whl` file.
  * A maintainer reviews and merges it; nothing merges automatically.
  *
  * USAGE
