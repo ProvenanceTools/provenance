@@ -84,6 +84,7 @@ const FORM_BASE = {
     selection_change: false,
     focus_change: true,
     terminal: false,
+    cell_execute: true,
     heartbeat_interval_ms: 45_000,
     // Exercised as `false`: the interesting value, and the one whose bytes both
     // ends must agree on.

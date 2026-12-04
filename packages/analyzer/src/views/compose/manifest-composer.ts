@@ -179,6 +179,17 @@ export const POLICY_CAPTURE_TOGGLES = [
       'Test-run and build evidence goes away. Iterative debugging is one of the strongest ' +
       'exculpatory signals there is, and this is where most of it lives.',
   },
+  {
+    key: 'cell_execute',
+    label: 'Notebook cell runs',
+    eventKinds: ['cell.execute', 'cell.outputs_clear'],
+    captures:
+      'Each notebook cell run: when it ran, whether it errored, and a digest of its outputs. ' +
+      'Never the output content. Only the Jupyter recorder emits these; other recorders ignore it.',
+    cost:
+      'Run history goes away: when the student ran their code, which runs failed, and whether ' +
+      'results changed between runs. Run-and-fix iteration is exculpatory evidence, as in the terminal.',
+  },
 ] as const satisfies readonly {
   key: keyof NonNullable<CapturePolicyBlock['capture']>;
   label: string;
@@ -193,6 +204,7 @@ export type PolicyForm = {
   readonly selection_change: boolean;
   readonly focus_change: boolean;
   readonly terminal: boolean;
+  readonly cell_execute: boolean;
   readonly heartbeat_interval_ms: number;
   /**
    * Whether the recorder asks this course's students to enrol.
@@ -212,6 +224,7 @@ export const DEFAULT_POLICY_FORM: PolicyForm = {
   selection_change: DEFAULT_CAPTURE_POLICY.selection_change,
   focus_change: DEFAULT_CAPTURE_POLICY.focus_change,
   terminal: DEFAULT_CAPTURE_POLICY.terminal,
+  cell_execute: DEFAULT_CAPTURE_POLICY.cell_execute,
   heartbeat_interval_ms: DEFAULT_CAPTURE_POLICY.heartbeat_interval_ms,
   // Required by default, deliberately. A course opts OUT of attribution as a
   // decision it makes; it must never be opted out by a form default.
@@ -441,6 +454,7 @@ export function buildPolicyBlock(policy: PolicyForm): CapturePolicyBlock {
       selection_change: policy.selection_change,
       focus_change: policy.focus_change,
       terminal: policy.terminal,
+      cell_execute: policy.cell_execute,
       heartbeat_interval_ms: policy.heartbeat_interval_ms,
     },
     enrollment: {

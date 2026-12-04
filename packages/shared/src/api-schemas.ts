@@ -966,7 +966,9 @@ export const AssignmentManifestSchema = z.object({
    * honoured, because `policy` arrives from a file the student can edit. When a
    * refused policy asked for signals to be disabled, `trust_chain_detail` says so.
    */
-  disabled_signals: z.array(z.enum(['selection_change', 'focus_change', 'terminal'])),
+  disabled_signals: z.array(
+    z.enum(['selection_change', 'focus_change', 'terminal', 'cell_execute']),
+  ),
   heartbeat_interval_ms: z.number().int(),
   /**
    * The root-signed course certificate. `in_window` is evaluated against the

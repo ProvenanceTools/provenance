@@ -154,6 +154,19 @@ describe('resolveBundleCapturePolicy', () => {
     expect(resolved.claimedDisabledSignals).toEqual(['selection_change', 'terminal']);
   });
 
+  it('reports cell_execute switched off by a verified 2.0 manifest', async () => {
+    const keys = await buildTrustChainKeys();
+    const manifest = await buildManifest2({ keys, policy: { capture: { cell_execute: false } } });
+    const bundle = await load(
+      await buildTestBundle({ sessions: [{ sessionStart: sessionStart2(manifest) }] }),
+    );
+    await establishBundleTrust(bundle, keys.rootPubkeyHex);
+
+    const resolved = resolveBundleCapturePolicy(bundle);
+    expect(resolved.effective.cell_execute).toBe(false);
+    expect(resolved.disabledSignals).toEqual(['cell_execute']);
+  });
+
   it('ignores the policy of a 2.0 manifest whose chain has not been verified', async () => {
     // The gate the whole policy mechanism rests on: `policy` lives inside the
     // signed payload so a professor can turn capture down and a student cannot

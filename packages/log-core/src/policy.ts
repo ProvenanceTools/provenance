@@ -12,6 +12,7 @@
  *     "selection_change":      true,
  *     "focus_change":          true,
  *     "terminal":              true,
+ *     "cell_execute":          true,
  *     "heartbeat_interval_ms": 30000   // clamped to [5000, 120000]
  *   }
  * }
@@ -91,6 +92,7 @@ export type CapturePolicyBlock = {
     selection_change?: boolean;
     focus_change?: boolean;
     terminal?: boolean;
+    cell_execute?: boolean;
     heartbeat_interval_ms?: number;
   };
   /**
@@ -148,6 +150,13 @@ export type CapturePolicy = {
   focus_change: boolean;
   /** Capture `terminal.open` and `terminal.command` events. */
   terminal: boolean;
+  /**
+   * Capture `cell.execute` and `cell.outputs_clear` (notebook recorders only).
+   *
+   * Gated rather than floor for the same reason as `terminal`: run history is
+   * exculpatory detail, but reconstruction and validation do not read it.
+   */
+  cell_execute: boolean;
   /** Heartbeat cadence in milliseconds, always within the clamp range. */
   heartbeat_interval_ms: number;
 };
@@ -165,6 +174,7 @@ export const DEFAULT_CAPTURE_POLICY: CapturePolicy = {
   selection_change: true,
   focus_change: true,
   terminal: true,
+  cell_execute: true,
   heartbeat_interval_ms: 30_000,
 };
 
@@ -287,6 +297,8 @@ export const POLICY_GATED_EVENT_KINDS = {
   'focus.change': 'focus_change',
   'terminal.open': 'terminal',
   'terminal.command': 'terminal',
+  'cell.execute': 'cell_execute',
+  'cell.outputs_clear': 'cell_execute',
 } as const satisfies Readonly<Partial<Record<EventKind, keyof CapturePolicy>>>;
 
 // ---------------------------------------------------------------------------
@@ -338,6 +350,7 @@ export function resolveCapturePolicy(block?: CapturePolicyBlock | unknown): Capt
     selection_change: resolveBool(c['selection_change'], DEFAULT_CAPTURE_POLICY.selection_change),
     focus_change: resolveBool(c['focus_change'], DEFAULT_CAPTURE_POLICY.focus_change),
     terminal: resolveBool(c['terminal'], DEFAULT_CAPTURE_POLICY.terminal),
+    cell_execute: resolveBool(c['cell_execute'], DEFAULT_CAPTURE_POLICY.cell_execute),
     heartbeat_interval_ms: resolveHeartbeatInterval(c['heartbeat_interval_ms']),
   };
 }
