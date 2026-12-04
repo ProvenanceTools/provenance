@@ -1783,7 +1783,7 @@ function buildPeerObservedVectors(): unknown {
  * computation in the payload, so it gets per-output cases; the two envelopes pin
  * the canonical form and chain hash of a whole event.
  */
-function buildCellExecuteVectors(): unknown {
+export function buildCellExecuteVectors(): unknown {
   const digestCase = (name: string, note: string, output: unknown): unknown => {
     const r = cellOutputDigest(output);
     return { name, note, output, ...(r.ok ? { digest: r.value } : { error: r.error }) };
@@ -1870,8 +1870,10 @@ function buildCellExecuteVectors(): unknown {
       digestCase('not_an_output', 'No output_type.', { name: 'stdout', text: 'x' }),
     ],
     capped: {
-      note: '40 stream outputs: 32 digests, output_count 40.',
-      outputs: forty,
+      note:
+        '40 stream outputs (inputs) give 32 digests (outputs, the first 32 in order) and ' +
+        'output_count 40.',
+      inputs: forty,
       ...(capped.ok ? capped.value : { error: capped.error }),
     },
     source_sha256: [
