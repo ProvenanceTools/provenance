@@ -63,6 +63,8 @@ import { labelContributor } from './contributor-labels.js';
 import type { RibbonRow } from './ContributorRibbons.js';
 import { BranchedFileView } from './BranchedFileView.js';
 import { MonacoMount, languageFromPath } from './MonacoMount.js';
+import { NotebookMount } from './NotebookMount.js';
+import { isNotebookPath, notebookCellsOf } from './notebook-replay.js';
 import { TransportBar } from './TransportBar.js';
 import { SpeedControl } from './SpeedControl.js';
 import { SkipIdleToggle } from './SkipIdleToggle.js';
@@ -240,6 +242,33 @@ function LanePane({
     () => externalChangePosition(fileState, heldByExternalChange),
     [fileState, heldByExternalChange],
   );
+
+  // A notebook whose view parses replays as cells (request 5); anything else,
+  // including a notebook whose reconstructed text is not a view, as text.
+  const isNotebook = useMemo(() => isNotebookPath(events, filePath), [events, filePath]);
+  const notebookCells = useMemo(
+    () => (isNotebook ? notebookCellsOf(content) : null),
+    [isNotebook, content],
+  );
+
+  if (notebookCells !== null) {
+    return (
+      <>
+        <NotebookMount
+          filePath={filePath}
+          cells={notebookCells}
+          fileState={fileState}
+          events={events}
+          currentGlobalIdx={currentGlobalIdx}
+          selection={selection}
+          follow={ownsCaret}
+          hover={false}
+          className="h-full w-full"
+        />
+        {ownsCaret && focusAway !== null && <FocusAwayOverlay reason={focusAway.reason} />}
+      </>
+    );
+  }
 
   return (
     <>
@@ -619,6 +648,17 @@ export function ReplayInner({
     [bundleEvents, state.currentGlobalIdx, resolvedFile],
   );
 
+  // The shown file's cells when it is a notebook whose view parses (request 5):
+  // it then replays in `NotebookMount` instead of Monaco. Null replays as text.
+  const activeIsNotebook = useMemo(
+    () => resolvedFile !== null && isNotebookPath(bundleEvents, resolvedFile),
+    [bundleEvents, resolvedFile],
+  );
+  const activeNotebookCells = useMemo(
+    () => (activeIsNotebook ? notebookCellsOf(content) : null),
+    [activeIsNotebook, content],
+  );
+
   // An fs.external_change holding the viewport, and where to look for it. Null
   // whenever no external change is in force or the bundle never recorded the
   // post-change bytes — either way the viewport just follows the caret.
@@ -950,6 +990,25 @@ export function ReplayInner({
              * lineage as though it were the file.
              */
             <BranchedFileView filePath={resolvedFile} ambiguity={ambiguity} />
+          ) : resolvedFile !== null && activeNotebookCells !== null ? (
+            /*
+             * A notebook (request 5): the same evidence as the Monaco pane
+             * below — marks, caret, follow, hover — drawn cell by cell.
+             */
+            <>
+              <NotebookMount
+                filePath={resolvedFile}
+                cells={activeNotebookCells}
+                fileState={activeFileState}
+                events={bundleEvents}
+                currentGlobalIdx={state.currentGlobalIdx}
+                selection={cursorSelection}
+                follow
+                hover
+                className="h-full w-full"
+              />
+              <ColorLegend />
+            </>
           ) : resolvedFile !== null ? (
             <>
               <MonacoMount

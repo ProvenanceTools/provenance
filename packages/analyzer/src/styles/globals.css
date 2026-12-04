@@ -100,3 +100,24 @@ body,
 .replay-cursor-selection {
   background-color: rgba(59, 130, 246, 0.25);
 }
+
+/* Notebook replay (NotebookMount / notebook-widget.ts). JupyterLab renders the
+ * cells; these mark each code cell's latest recorded run on its prompt. The
+ * selectors out-rank JupyterLab's `.jp-Notebook .jp-Cell:not(.jp-mod-active)
+ * .jp-InputPrompt`, which greys every prompt of a cell that is not selected
+ * (and in a replay no cell ever is). */
+.replay-notebook.jp-Notebook .jp-Cell.replay-run-error .jp-InputPrompt {
+  color: rgb(220, 38, 38);
+  opacity: 1;
+}
+.replay-notebook.jp-Notebook .jp-Cell.replay-run-aborted .jp-InputPrompt {
+  color: rgb(161, 98, 7);
+  opacity: 1;
+}
+.replay-notebook.jp-Notebook .jp-Cell.replay-run-stale .jp-InputPrompt {
+  font-style: italic;
+}
+.replay-notebook-hover {
+  padding: 2px 6px;
+  font-size: 12px;
+}

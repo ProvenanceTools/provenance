@@ -67,9 +67,12 @@ export default defineConfig({
     },
   },
   resolve: {
-    alias: {
-      '@': fileURLToPath(new URL('./src', import.meta.url)),
-    },
+    alias: [
+      { find: '@', replacement: fileURLToPath(new URL('./src', import.meta.url)) },
+      // JupyterLab's stylesheets (the notebook replay) use webpack's
+      // `~package/file.css` import form; Vite resolves the bare package path.
+      { find: /^~(.*)$/, replacement: '$1' },
+    ],
   },
   build: {
     // Route-based code-splitting is handled by React.lazy in App.tsx.
