@@ -1,445 +1,445 @@
-<svg width="1486pt" height="1330pt"
- viewBox="0.00 0.00 1486.00 1330.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(21.6 1308.6)">
+<svg width="1487pt" height="1347pt"
+ viewBox="0.00 0.00 1487.00 1347.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(21.6 1325.6)">
 <title>er</title>
 <g id="clust1" class="cluster">
 
-<path stroke-width="1.5" d="M407.84,-1087C407.84,-1087 939.06,-1087 939.06,-1087 945.06,-1087 951.06,-1093 951.06,-1099 951.06,-1099 951.06,-1267 951.06,-1267 951.06,-1273 945.06,-1279 939.06,-1279 939.06,-1279 407.84,-1279 407.84,-1279 401.84,-1279 395.84,-1273 395.84,-1267 395.84,-1267 395.84,-1099 395.84,-1099 395.84,-1093 401.84,-1087 407.84,-1087" class="f-hum s-hum"/>
-<text xml:space="preserve" text-anchor="middle" x="455.59" y="-1265.97" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-hum"> &#160;IDENTITY &amp; ACCESS &#160;</text>
+<path stroke-width="1.5" d="M407.84,-1100C407.84,-1100 939.06,-1100 939.06,-1100 945.06,-1100 951.06,-1106 951.06,-1112 951.06,-1112 951.06,-1284 951.06,-1284 951.06,-1290 945.06,-1296 939.06,-1296 939.06,-1296 407.84,-1296 407.84,-1296 401.84,-1296 395.84,-1290 395.84,-1284 395.84,-1284 395.84,-1112 395.84,-1112 395.84,-1106 401.84,-1100 407.84,-1100" class="f-hum s-hum"/>
+<text xml:space="preserve" text-anchor="middle" x="455.97" y="-1282.97" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-hum"> &#160;IDENTITY &amp; ACCESS &#160;</text>
 </g>
 <g id="clust2" class="cluster">
 
-<path stroke-width="1.5" d="M20,-574C20,-574 497.01,-574 497.01,-574 503.01,-574 509.01,-580 509.01,-586 509.01,-586 509.01,-687 509.01,-687 509.01,-693 503.01,-699 497.01,-699 497.01,-699 20,-699 20,-699 14,-699 8,-693 8,-687 8,-687 8,-586 8,-586 8,-580 14,-574 20,-574" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="58" y="-685.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-srv"> &#160;ORGANISATION &#160;</text>
+<path stroke-width="1.5" d="M20,-576C20,-576 497.01,-576 497.01,-576 503.01,-576 509.01,-582 509.01,-588 509.01,-588 509.01,-692 509.01,-692 509.01,-698 503.01,-704 497.01,-704 497.01,-704 20,-704 20,-704 14,-704 8,-698 8,-692 8,-692 8,-588 8,-588 8,-582 14,-576 20,-576" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="58.38" y="-690.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-srv"> &#160;ORGANISATION &#160;</text>
 </g>
 <g id="clust3" class="cluster">
 
-<path stroke-width="1.5" d="M343.34,-8C343.34,-8 989.68,-8 989.68,-8 995.68,-8 1001.68,-14 1001.68,-20 1001.68,-20 1001.68,-158 1001.68,-158 1001.68,-164 995.68,-170 989.68,-170 989.68,-170 343.34,-170 343.34,-170 337.34,-170 331.34,-164 331.34,-158 331.34,-158 331.34,-20 331.34,-20 331.34,-14 337.34,-8 343.34,-8" class="f-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="443.59" y="-156.97" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-fmt"> &#160;STUDENT IDENTITY — 2.1 live · 2.0 archived &#160;</text>
+<path stroke-width="1.5" d="M343.34,-8C343.34,-8 989.68,-8 989.68,-8 995.68,-8 1001.68,-14 1001.68,-20 1001.68,-20 1001.68,-160 1001.68,-160 1001.68,-166 995.68,-172 989.68,-172 989.68,-172 343.34,-172 343.34,-172 337.34,-172 331.34,-166 331.34,-160 331.34,-160 331.34,-20 331.34,-20 331.34,-14 337.34,-8 343.34,-8" class="f-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="444.34" y="-158.97" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-fmt"> &#160;STUDENT IDENTITY — 2.1 live · 2.0 archived &#160;</text>
 </g>
 <g id="clust4" class="cluster">
 
-<path stroke-width="1.5" d="M775.26,-573C775.26,-573 1423.1,-573 1423.1,-573 1429.1,-573 1435.1,-579 1435.1,-585 1435.1,-585 1435.1,-866 1435.1,-866 1435.1,-872 1429.1,-878 1423.1,-878 1423.1,-878 775.26,-878 775.26,-878 769.26,-878 763.26,-872 763.26,-866 763.26,-866 763.26,-585 763.26,-585 763.26,-579 769.26,-573 775.26,-573" class="f-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="809.89" y="-864.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ana"> &#160;SUBMISSIONS &#160;</text>
+<path stroke-width="1.5" d="M775.26,-576C775.26,-576 1423.85,-576 1423.85,-576 1429.85,-576 1435.85,-582 1435.85,-588 1435.85,-588 1435.85,-876 1435.85,-876 1435.85,-882 1429.85,-888 1423.85,-888 1423.85,-888 775.26,-888 775.26,-888 769.26,-888 763.26,-882 763.26,-876 763.26,-876 763.26,-588 763.26,-588 763.26,-582 769.26,-576 775.26,-576" class="f-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="809.89" y="-874.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ana"> &#160;SUBMISSIONS &#160;</text>
 </g>
 <g id="clust5" class="cluster">
 
-<path stroke-width="1.5" d="M773.76,-178C773.76,-178 1373.98,-178 1373.98,-178 1379.98,-178 1385.98,-184 1385.98,-190 1385.98,-190 1385.98,-337 1385.98,-337 1385.98,-343 1379.98,-349 1373.98,-349 1373.98,-349 773.76,-349 773.76,-349 767.76,-349 761.76,-343 761.76,-337 761.76,-337 761.76,-190 761.76,-190 761.76,-184 767.76,-178 773.76,-178" class="f-uix s-uix"/>
-<text xml:space="preserve" text-anchor="middle" x="823.39" y="-335.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-uix"> &#160;CROSS&#45;SUBMISSION &#160;</text>
+<path stroke-width="1.5" d="M773.76,-180C773.76,-180 1374.73,-180 1374.73,-180 1380.73,-180 1386.73,-186 1386.73,-192 1386.73,-192 1386.73,-344 1386.73,-344 1386.73,-350 1380.73,-356 1374.73,-356 1374.73,-356 773.76,-356 773.76,-356 767.76,-356 761.76,-350 761.76,-344 761.76,-344 761.76,-192 761.76,-192 761.76,-186 767.76,-180 773.76,-180" class="f-uix s-uix"/>
+<text xml:space="preserve" text-anchor="middle" x="823.39" y="-342.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-uix"> &#160;CROSS&#45;SUBMISSION &#160;</text>
 </g>
 <g id="clust6" class="cluster">
 
-<path stroke-width="1.5" d="M414.97,-440C414.97,-440 997.56,-440 997.56,-440 1003.56,-440 1009.56,-446 1009.56,-452 1009.56,-452 1009.56,-553 1009.56,-553 1009.56,-559 1003.56,-565 997.56,-565 997.56,-565 414.97,-565 414.97,-565 408.97,-565 402.97,-559 402.97,-553 402.97,-553 402.97,-452 402.97,-452 402.97,-446 408.97,-440 414.97,-440" class="f-tra s-tra"/>
-<text xml:space="preserve" text-anchor="middle" x="434.22" y="-551.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-tra"> &#160;INGEST &#160;</text>
+<path stroke-width="1.5" d="M414.97,-440C414.97,-440 997.56,-440 997.56,-440 1003.56,-440 1009.56,-446 1009.56,-452 1009.56,-452 1009.56,-556 1009.56,-556 1009.56,-562 1003.56,-568 997.56,-568 997.56,-568 414.97,-568 414.97,-568 408.97,-568 402.97,-562 402.97,-556 402.97,-556 402.97,-452 402.97,-452 402.97,-446 408.97,-440 414.97,-440" class="f-tra s-tra"/>
+<text xml:space="preserve" text-anchor="middle" x="434.59" y="-554.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-tra"> &#160;INGEST &#160;</text>
 </g>
 <g id="clust7" class="cluster">
 
-<path stroke-width="1.5" d="M852.14,-886C852.14,-886 949.56,-886 949.56,-886 955.56,-886 961.56,-892 961.56,-898 961.56,-898 961.56,-1066 961.56,-1066 961.56,-1072 955.56,-1078 949.56,-1078 949.56,-1078 852.14,-1078 852.14,-1078 846.14,-1078 840.14,-1072 840.14,-1066 840.14,-1066 840.14,-898 840.14,-898 840.14,-892 846.14,-886 852.14,-886" class="f-road s-road"/>
-<text xml:space="preserve" text-anchor="middle" x="884.51" y="-1064.97" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-road"> &#160;OPERATIONS &#160;</text>
+<path stroke-width="1.5" d="M852.14,-896C852.14,-896 949.56,-896 949.56,-896 955.56,-896 961.56,-902 961.56,-908 961.56,-908 961.56,-1080 961.56,-1080 961.56,-1086 955.56,-1092 949.56,-1092 949.56,-1092 852.14,-1092 852.14,-1092 846.14,-1092 840.14,-1086 840.14,-1080 840.14,-1080 840.14,-908 840.14,-908 840.14,-902 846.14,-896 852.14,-896" class="f-road s-road"/>
+<text xml:space="preserve" text-anchor="middle" x="884.89" y="-1078.97" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-road"> &#160;OPERATIONS &#160;</text>
 </g>
 
 <g id="node1" class="node">
 <title>users</title>
-<polygon stroke-width="1.3" points="485.43,-1119.11 431.43,-1119.11 431.43,-1094.89 485.43,-1094.89 485.43,-1119.11" class="f-hum s-hum"/>
-<text xml:space="preserve" text-anchor="middle" x="458.43" y="-1103.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">users</text>
+<polygon stroke-width="1.3" points="485.43,-1132.48 431.43,-1132.48 431.43,-1107.52 485.43,-1107.52 485.43,-1132.48" class="f-hum s-hum"/>
+<text xml:space="preserve" text-anchor="middle" x="458.43" y="-1116.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">users</text>
 </g>
 
 <g id="node2" class="node">
 <title>sessions</title>
-<polygon stroke-width="1.3" points="933.31,-1119.11 868.39,-1119.11 868.39,-1094.89 933.31,-1094.89 933.31,-1119.11" class="f-hum s-hum"/>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-1103.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">sessions</text>
+<polygon stroke-width="1.3" points="933.31,-1132.48 868.39,-1132.48 868.39,-1107.52 933.31,-1107.52 933.31,-1132.48" class="f-hum s-hum"/>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-1116.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">sessions</text>
 </g>
 
 <g id="edge1" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M485.98,-1107C561.07,-1107 775.07,-1107 862.22,-1107" class="s-edge"/>
-<polygon stroke-width="1.1" points="862.16,-1107 867.66,-1109.48 865.27,-1107 867.29,-1107 867.29,-1107 867.29,-1107 865.27,-1107 867.66,-1104.53 862.16,-1107" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M485.98,-1120C561.07,-1120 775.07,-1120 862.22,-1120" class="s-edge"/>
+<polygon stroke-width="1.1" points="862.16,-1120 867.66,-1122.48 865.27,-1120 867.29,-1120 867.29,-1120 867.29,-1120 865.27,-1120 867.66,-1117.53 862.16,-1120" class="a-edge s-edge"/>
 </g>
 
 <g id="node3" class="node">
 <title>api_tokens</title>
-<polygon stroke-width="1.3" points="937.43,-1186.11 864.26,-1186.11 864.26,-1161.89 937.43,-1161.89 937.43,-1186.11" class="f-hum s-hum"/>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-1170.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">api_tokens</text>
+<polygon stroke-width="1.3" points="937.43,-1200.48 864.26,-1200.48 864.26,-1175.52 937.43,-1175.52 937.43,-1200.48" class="f-hum s-hum"/>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-1184.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">api_tokens</text>
 </g>
 
 <g id="edge2" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M485.98,-1111.04C559.87,-1122.28 768.27,-1153.98 857.95,-1167.63" class="s-edge"/>
-<polygon stroke-width="1.1" points="857.88,-1167.62 862.95,-1170.89 860.96,-1168.09 862.95,-1168.39 862.95,-1168.39 862.95,-1168.39 860.96,-1168.09 863.69,-1166 857.88,-1167.62" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M485.98,-1124.1C559.87,-1135.51 768.27,-1167.68 857.95,-1181.53" class="s-edge"/>
+<polygon stroke-width="1.1" points="857.88,-1181.52 862.94,-1184.81 860.96,-1182 862.96,-1182.3 862.96,-1182.3 862.96,-1182.3 860.96,-1182 863.7,-1179.91 857.88,-1181.52" class="a-edge s-edge"/>
 </g>
 
 <g id="node4" class="node">
 <title>memberships</title>
-<polygon stroke-width="1.3" points="943.06,-1253.11 858.64,-1253.11 858.64,-1228.89 943.06,-1228.89 943.06,-1253.11" class="f-hum s-hum"/>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-1237.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">memberships</text>
+<polygon stroke-width="1.3" points="943.06,-1268.48 858.64,-1268.48 858.64,-1243.52 943.06,-1243.52 943.06,-1268.48" class="f-hum s-hum"/>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-1252.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">memberships</text>
 </g>
 
 <g id="edge3" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M485.87,-1113.73C509.92,-1120.01 546.32,-1129.91 577.51,-1140 660.56,-1166.88 678.22,-1182.7 761.76,-1208 791.6,-1217.04 825.67,-1225.2 852.5,-1231.15" class="s-edge"/>
-<polygon stroke-width="1.1" points="852.38,-1231.12 857.22,-1234.72 855.42,-1231.79 857.39,-1232.22 857.39,-1232.22 857.39,-1232.22 855.42,-1231.79 858.28,-1229.89 852.38,-1231.12" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M485.86,-1127.01C509.9,-1133.54 546.29,-1143.76 577.51,-1154 660.45,-1181.21 678.31,-1196.41 761.76,-1222 791.62,-1231.15 825.69,-1239.56 852.51,-1245.73" class="s-edge"/>
+<polygon stroke-width="1.1" points="852.4,-1245.7 857.21,-1249.34 855.44,-1246.4 857.41,-1246.85 857.41,-1246.85 857.41,-1246.85 855.44,-1246.4 858.32,-1244.52 852.4,-1245.7" class="a-edge s-edge"/>
 </g>
 
 <g id="node26" class="node">
 <title>audit</title>
-<polygon stroke-width="1.3" points="933.31,-985.11 868.39,-985.11 868.39,-960.89 933.31,-960.89 933.31,-985.11" class="f-road s-road"/>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-969.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">audit_log</text>
+<polygon stroke-width="1.3" points="933.31,-996.48 868.39,-996.48 868.39,-971.52 933.31,-971.52 933.31,-996.48" class="f-road s-road"/>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-980.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">audit_log</text>
 </g>
 
 <g id="edge31" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M485.87,-1097.29C538.14,-1078.3 658.54,-1035.51 761.76,-1006 795.39,-996.38 834.17,-987.29 862.05,-981.09" class="s-edge"/>
-<polygon stroke-width="1.1" points="862.1,-981.08 868,-982.31 865.14,-980.41 867.11,-979.97 867.11,-979.97 867.11,-979.97 865.14,-980.41 866.93,-977.48 862.1,-981.08" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M485.88,-1110.24C538.16,-1091.13 658.58,-1048.05 761.76,-1018 795.4,-1008.2 834.17,-998.82 862.05,-992.4" class="s-edge"/>
+<polygon stroke-width="1.1" points="862.11,-992.39 868.03,-993.57 865.15,-991.69 867.12,-991.24 867.12,-991.24 867.12,-991.24 865.15,-991.69 866.92,-988.75 862.11,-992.39" class="a-edge s-edge"/>
 </g>
 
 <g id="node5" class="node">
 <title>pending</title>
-<polygon stroke-width="1.3" points="513.01,-1186.11 403.84,-1186.11 403.84,-1161.89 513.01,-1161.89 513.01,-1186.11" class="f-hum s-hum"/>
-<text xml:space="preserve" text-anchor="middle" x="458.43" y="-1170.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">pending_invitations</text>
+<polygon stroke-width="1.3" points="513.01,-1200.48 403.84,-1200.48 403.84,-1175.52 513.01,-1175.52 513.01,-1200.48" class="f-hum s-hum"/>
+<text xml:space="preserve" text-anchor="middle" x="458.43" y="-1184.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">pending_invitations</text>
 </g>
 
 <g id="node6" class="node">
 <title>courses</title>
-<polygon stroke-width="1.3" points="76.42,-606.11 16,-606.11 16,-581.89 76.42,-581.89 76.42,-606.11" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="46.21" y="-590.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">courses</text>
+<polygon stroke-width="1.3" points="76.42,-608.48 16,-608.48 16,-583.52 76.42,-583.52 76.42,-608.48" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="46.21" y="-592.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">courses</text>
 </g>
 
 <g id="node7" class="node">
 <title>semesters</title>
-<polygon stroke-width="1.3" points="225.09,-606.11 153.42,-606.11 153.42,-581.89 225.09,-581.89 225.09,-606.11" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="189.26" y="-590.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">semesters</text>
+<polygon stroke-width="1.3" points="225.09,-608.48 153.42,-608.48 153.42,-583.52 225.09,-583.52 225.09,-608.48" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="189.26" y="-592.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">semesters</text>
 </g>
 
 <g id="edge4" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M76.78,-594C97.17,-594 124.55,-594 147.08,-594" class="s-edge"/>
-<polygon stroke-width="1.1" points="147.12,-594 152.62,-596.48 150.24,-594 152.25,-594 152.25,-594 152.25,-594 150.24,-594 152.62,-591.53 147.12,-594" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M76.78,-596C97.17,-596 124.55,-596 147.08,-596" class="s-edge"/>
+<polygon stroke-width="1.1" points="147.12,-596 152.62,-598.48 150.24,-596 152.25,-596 152.25,-596 152.25,-596 150.24,-596 152.62,-593.53 147.12,-596" class="a-edge s-edge"/>
 </g>
 
 <g id="edge5" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M190.89,-606.57C195.29,-687.93 224.36,-1139.03 331.34,-1208 496.68,-1314.6 748.47,-1275.42 852.42,-1252.68" class="s-edge"/>
-<polygon stroke-width="1.1" points="852.42,-1252.68 858.33,-1253.91 855.47,-1252 857.43,-1251.57 857.43,-1251.57 857.43,-1251.57 855.47,-1252 857.26,-1249.07 852.42,-1252.68" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M190.86,-609.07C195.06,-692.66 222.88,-1151.22 331.34,-1222 496.11,-1329.53 748.21,-1290.44 852.33,-1267.69" class="s-edge"/>
+<polygon stroke-width="1.1" points="852.35,-1267.69 858.25,-1268.92 855.39,-1267.01 857.36,-1266.58 857.36,-1266.58 857.36,-1266.58 855.39,-1267.01 857.18,-1264.08 852.35,-1267.69" class="a-edge s-edge"/>
 </g>
 
 <g id="edge8" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M191.73,-606.35C200.75,-680.04 250.9,-1061.24 331.34,-1141 348.74,-1158.26 373.99,-1166.82 397.33,-1170.95" class="s-edge"/>
-<polygon stroke-width="1.1" points="397.43,-1170.97 402.46,-1174.3 400.51,-1171.47 402.49,-1171.79 402.49,-1171.79 402.49,-1171.79 400.51,-1171.47 403.26,-1169.41 397.43,-1170.97" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M191.76,-609.08C200.76,-685.38 250.02,-1072.45 331.34,-1154 348.83,-1171.54 374.35,-1180.3 397.87,-1184.58" class="s-edge"/>
+<polygon stroke-width="1.1" points="397.69,-1184.55 402.7,-1187.91 400.77,-1185.07 402.75,-1185.4 402.75,-1185.4 402.75,-1185.4 400.77,-1185.07 403.53,-1183.02 397.69,-1184.55" class="a-edge s-edge"/>
 </g>
 
 <g id="node8" class="node">
 <title>assignments</title>
-<polygon stroke-width="1.3" points="499.14,-606.11 417.72,-606.11 417.72,-581.89 499.14,-581.89 499.14,-606.11" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="458.43" y="-590.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">assignments</text>
+<polygon stroke-width="1.3" points="499.14,-608.48 417.72,-608.48 417.72,-583.52 499.14,-583.52 499.14,-608.48" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="458.43" y="-592.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">assignments</text>
 </g>
 
 <g id="edge6" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M225.73,-594C273.57,-594 358.82,-594 411.5,-594" class="s-edge"/>
-<polygon stroke-width="1.1" points="411.57,-594 417.07,-596.48 414.69,-594 416.7,-594 416.7,-594 416.7,-594 414.69,-594 417.07,-591.53 411.57,-594" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M225.73,-596C273.57,-596 358.82,-596 411.5,-596" class="s-edge"/>
+<polygon stroke-width="1.1" points="411.57,-596 417.07,-598.48 414.69,-596 416.7,-596 416.7,-596 416.7,-596 414.69,-596 417.07,-593.53 411.57,-596" class="a-edge s-edge"/>
 </g>
 
 <g id="node9" class="node">
 <title>roster</title>
-<polygon stroke-width="1.3" points="501.01,-673.11 415.84,-673.11 415.84,-648.89 501.01,-648.89 501.01,-673.11" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="458.43" y="-657.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">roster_entries</text>
+<polygon stroke-width="1.3" points="501.01,-676.48 415.84,-676.48 415.84,-651.52 501.01,-651.52 501.01,-676.48" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="458.43" y="-660.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">roster_entries</text>
 </g>
 
 <g id="edge7" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M225.73,-602.9C273.12,-614.78 357.21,-635.87 410,-649.11" class="s-edge"/>
-<polygon stroke-width="1.1" points="409.95,-649.09 414.68,-652.83 412.97,-649.85 414.93,-650.34 414.93,-650.34 414.93,-650.34 412.97,-649.85 415.89,-648.03 409.95,-649.09" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M225.73,-605.03C273.12,-617.09 357.21,-638.49 410,-651.93" class="s-edge"/>
+<polygon stroke-width="1.1" points="409.95,-651.92 414.67,-655.67 412.98,-652.69 414.93,-653.18 414.93,-653.18 414.93,-653.18 412.98,-652.69 415.89,-650.88 409.95,-651.92" class="a-edge s-edge"/>
 </g>
 
 <g id="node12" class="node">
 <title>srefs</title>
-<polygon stroke-width="1.3" points="537.76,-144.48 379.09,-144.48 379.09,-107.52 537.76,-107.52 537.76,-144.48" class="f-hum s-hum"/>
+<polygon stroke-width="1.3" points="538.14,-144.48 378.72,-144.48 378.72,-107.52 538.14,-107.52 538.14,-144.48" class="f-hum s-hum"/>
 <text xml:space="preserve" text-anchor="middle" x="458.43" y="-128.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink2">student_refs — 2.0, archived</text>
-<text xml:space="preserve" text-anchor="middle" x="458.43" y="-117.25" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink2">opaque uuid ← (semester, sid)</text>
+<text xml:space="preserve" text-anchor="middle" x="458.43" y="-116.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink2">opaque uuid ← (semester, sid)</text>
 </g>
 
 <g id="edge17" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M190.67,-581.52C193.03,-518.79 206.63,-238.4 263.09,-177 290.88,-146.78 334.2,-133.57 372.9,-128.11" class="s-edge"/>
-<polygon stroke-width="1.1" points="372.75,-128.13 378.53,-129.86 375.84,-127.72 377.84,-127.46 377.84,-127.46 377.84,-127.46 375.84,-127.72 377.88,-124.96 372.75,-128.13" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M190.68,-583.04C193.04,-519.19 206.52,-238.57 263.09,-177 290.76,-146.89 333.84,-133.66 372.42,-128.17" class="s-edge"/>
+<polygon stroke-width="1.1" points="372.26,-128.19 378.04,-129.91 375.35,-127.78 377.34,-127.51 377.34,-127.51 377.34,-127.51 375.35,-127.78 377.38,-125.01 372.26,-128.19" class="a-edge s-edge"/>
 </g>
 
 <g id="node15" class="node">
 <title>subcontrib</title>
-<polygon stroke-width="1.9" points="1427.1,-784.98 1202.43,-784.98 1202.43,-727.02 1427.1,-727.02 1427.1,-784.98" class="f-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="1314.77" y="-769" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">submission_contributors — 0029</text>
-<text xml:space="preserve" text-anchor="middle" x="1314.77" y="-757.75" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">one row per PERSON, roster side and bundle</text>
-<text xml:space="preserve" text-anchor="middle" x="1314.77" y="-746.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">side reconciled onto ONE row.</text>
-<text xml:space="preserve" text-anchor="middle" x="1314.77" y="-735.25" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">D14 scoring lives here.</text>
+<polygon stroke-width="1.9" points="1427.85,-792.48 1203.18,-792.48 1203.18,-731.52 1427.85,-731.52 1427.85,-792.48" class="f-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="1315.52" y="-776.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">submission_contributors — 0029</text>
+<text xml:space="preserve" text-anchor="middle" x="1315.52" y="-764.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">one row per PERSON, roster side and bundle</text>
+<text xml:space="preserve" text-anchor="middle" x="1315.52" y="-752.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">side reconciled onto ONE row.</text>
+<text xml:space="preserve" text-anchor="middle" x="1315.52" y="-740.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">D14 scoring lives here.</text>
 </g>
 
 <g id="edge16" class="edge">
 
-<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M196.27,-581.4C212.57,-548.91 261.15,-462.55 331.34,-430 472.58,-364.5 887.65,-371.5 1031.93,-430 1103.92,-459.19 1124.09,-477.61 1164.43,-544 1202.61,-606.83 1155.83,-648.13 1202.43,-705 1208.07,-711.88 1214.83,-717.87 1222.21,-723.08" class="s-edge"/>
-<polygon stroke-width="1.1" points="1222.01,-722.94 1225.19,-728.07 1224.59,-724.69 1226.26,-725.81 1226.26,-725.81 1226.26,-725.81 1224.59,-724.69 1227.95,-723.97 1222.01,-722.94" class="a-edge s-edge"/>
-<text xml:space="preserve" text-anchor="middle" x="673.64" y="-394.72" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">denormalized, to keep</text>
-<text xml:space="preserve" text-anchor="middle" x="673.64" y="-385.72" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">the rollup off a join</text>
+<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M196.23,-583.28C212.45,-550.46 260.86,-463.21 331.34,-430 472.18,-363.64 887.84,-371.03 1031.93,-430 1104.33,-459.63 1124.79,-478.01 1165.18,-545 1204.04,-609.45 1155.86,-651.49 1203.18,-710 1208.47,-716.54 1214.76,-722.29 1221.64,-727.35" class="s-edge"/>
+<polygon stroke-width="1.1" points="1221.67,-727.38 1224.76,-732.56 1224.23,-729.17 1225.88,-730.33 1225.88,-730.33 1225.88,-730.33 1224.23,-729.17 1227.6,-728.51 1221.67,-727.38" class="a-edge s-edge"/>
+<text xml:space="preserve" text-anchor="middle" x="673.64" y="-395.74" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">denormalized, to keep</text>
+<text xml:space="preserve" text-anchor="middle" x="673.64" y="-385.99" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">the rollup off a join</text>
 </g>
 
 <g id="node19" class="node">
 <title>xflags</title>
-<polygon stroke-width="1.3" points="938.93,-323.11 862.76,-323.11 862.76,-298.89 938.93,-298.89 938.93,-323.11" class="f-uix s-uix"/>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-307.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">cross_flags</text>
+<polygon stroke-width="1.3" points="938.93,-328.48 862.76,-328.48 862.76,-303.52 938.93,-303.52 938.93,-328.48" class="f-uix s-uix"/>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-312.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">cross_flags</text>
 </g>
 
 <g id="edge27" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M191.66,-581.34C197.38,-532.19 220.71,-355.11 263.09,-322 355.07,-250.14 728.5,-289.34 856.53,-305.28" class="s-edge"/>
-<polygon stroke-width="1.1" points="856.61,-305.29 861.76,-308.43 859.71,-305.68 861.71,-305.93 861.71,-305.93 861.71,-305.93 859.71,-305.68 862.38,-303.52 856.61,-305.29" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M191.67,-582.9C197.38,-532.88 220.42,-355.13 263.09,-322 355.28,-250.42 728.57,-292.84 856.55,-309.9" class="s-edge"/>
+<polygon stroke-width="1.1" points="856.64,-309.91 861.76,-313.09 859.73,-310.32 861.72,-310.59 861.72,-310.59 861.72,-310.59 859.73,-310.32 862.42,-308.19 856.64,-309.91" class="a-edge s-edge"/>
 </g>
 
 <g id="node21" class="node">
 <title>xexcl</title>
-<polygon stroke-width="1.3" points="1031.93,-255.6 769.76,-255.6 769.76,-186.4 1031.93,-186.4 1031.93,-255.6" class="f-uix s-uix"/>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-239.62" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">cross_flag_exclusions — 0031</text>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-228.38" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">reason CHECK widened by 0032 to TWO values:</text>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-217.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">same_repository_lineage · shared_recording_scope.</text>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-205.88" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">shared_commits[] and shared_sessions[] both carried,</text>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-194.62" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">whichever proof fired</text>
+<polygon stroke-width="1.3" points="1031.93,-260.48 769.76,-260.48 769.76,-187.52 1031.93,-187.52 1031.93,-260.48" class="f-uix s-uix"/>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-244.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">cross_flag_exclusions — 0031</text>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-232.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">reason CHECK widened by 0032 to TWO values:</text>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-220.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">same_repository_lineage · shared_recording_scope.</text>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-208.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">shared_commits[] and shared_sessions[] both carried,</text>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-196.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">whichever proof fired</text>
 </g>
 
 <g id="edge10" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M191.72,-581.58C197.94,-530.73 223.66,-339.12 263.09,-295 327.31,-223.14 596.09,-214.64 763.24,-216.66" class="s-edge"/>
-<polygon stroke-width="1.1" points="763.28,-216.66 768.75,-219.21 766.4,-216.7 768.41,-216.73 768.41,-216.73 768.41,-216.73 766.4,-216.7 768.81,-214.26 763.28,-216.66" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M191.72,-583.12C197.84,-531.3 222.96,-338.81 263.09,-295 328.15,-223.97 596.63,-216.55 763.51,-219.19" class="s-edge"/>
+<polygon stroke-width="1.1" points="763.53,-219.19 768.99,-221.75 766.65,-219.24 768.66,-219.27 768.66,-219.27 768.66,-219.27 766.65,-219.24 769.07,-216.8 763.53,-219.19" class="a-edge s-edge"/>
 </g>
 
 <g id="node22" class="node">
 <title>ijobs</title>
-<polygon stroke-width="1.3" points="496.14,-539.11 420.72,-539.11 420.72,-514.89 496.14,-514.89 496.14,-539.11" class="f-tra s-tra"/>
-<text xml:space="preserve" text-anchor="middle" x="458.43" y="-523.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">ingest_jobs</text>
+<polygon stroke-width="1.3" points="496.14,-540.48 420.72,-540.48 420.72,-515.52 496.14,-515.52 496.14,-540.48" class="f-tra s-tra"/>
+<text xml:space="preserve" text-anchor="middle" x="458.43" y="-524.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">ingest_jobs</text>
 </g>
 
 <g id="edge11" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M225.73,-585.1C274.49,-572.88 362.1,-550.9 414.5,-537.77" class="s-edge"/>
-<polygon stroke-width="1.1" points="414.39,-537.79 420.32,-538.86 417.41,-537.03 419.36,-536.54 419.36,-536.54 419.36,-536.54 417.41,-537.03 419.12,-534.05 414.39,-537.79" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M225.73,-586.97C274.49,-574.56 362.1,-552.26 414.5,-538.93" class="s-edge"/>
+<polygon stroke-width="1.1" points="414.39,-538.95 420.33,-539.99 417.41,-538.18 419.37,-537.69 419.37,-537.69 419.37,-537.69 417.41,-538.18 419.11,-535.2 414.39,-538.95" class="a-edge s-edge"/>
 </g>
 
 <g id="node24" class="node">
 <title>rjobs</title>
-<polygon stroke-width="1.3" points="505.89,-472.11 410.97,-472.11 410.97,-447.89 505.89,-447.89 505.89,-472.11" class="f-tra s-tra"/>
-<text xml:space="preserve" text-anchor="middle" x="458.43" y="-456.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">recompute_jobs</text>
+<polygon stroke-width="1.3" points="505.89,-472.48 410.97,-472.48 410.97,-447.52 505.89,-447.52 505.89,-472.48" class="f-tra s-tra"/>
+<text xml:space="preserve" text-anchor="middle" x="458.43" y="-456.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">recompute_jobs</text>
 </g>
 
 <g id="edge30" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M203.98,-581.5C228.01,-560.25 280.07,-517.05 331.34,-493 354.38,-482.19 381.51,-474.51 404.69,-469.3" class="s-edge"/>
-<polygon stroke-width="1.1" points="404.76,-469.28 410.67,-470.52 407.81,-468.61 409.78,-468.18 409.78,-468.18 409.78,-468.18 407.81,-468.61 409.61,-465.68 404.76,-469.28" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M204.36,-583.06C228.55,-561.53 280.32,-518.31 331.34,-494 354.36,-483.03 381.49,-475.14 404.67,-469.73" class="s-edge"/>
+<polygon stroke-width="1.1" points="404.76,-469.72 410.67,-470.91 407.8,-469.02 409.76,-468.58 409.76,-468.58 409.76,-468.58 407.8,-469.02 409.57,-466.08 404.76,-469.72" class="a-edge s-edge"/>
 </g>
 
 <g id="node25" class="node">
 <title>hcfg</title>
-<polygon stroke-width="1.3" points="950.56,-918.11 851.14,-918.11 851.14,-893.89 950.56,-893.89 950.56,-918.11" class="f-road s-road"/>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-902.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">heuristic_configs</text>
+<polygon stroke-width="1.3" points="950.56,-928.48 851.14,-928.48 851.14,-903.52 950.56,-903.52 950.56,-928.48" class="f-road s-road"/>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-912.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">heuristic_configs</text>
 </g>
 
 <g id="edge9" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M205.64,-606.59C230.86,-626.86 283.02,-667.24 331.34,-695 513.13,-799.43 560.02,-830.95 761.76,-888 788.58,-895.58 819.25,-899.99 844.86,-902.54" class="s-edge"/>
-<polygon stroke-width="1.1" points="844.73,-902.53 849.97,-905.51 847.84,-902.82 849.84,-903.01 849.84,-903.01 849.84,-903.01 847.84,-902.82 850.45,-900.59 844.73,-902.53" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M206.07,-608.99C231.47,-629.48 283.37,-669.86 331.34,-698 513.29,-804.72 559.17,-839.24 761.76,-898 788.53,-905.76 819.19,-910.19 844.81,-912.7" class="s-edge"/>
+<polygon stroke-width="1.1" points="844.69,-912.69 849.93,-915.67 847.79,-912.98 849.8,-913.17 849.8,-913.17 849.8,-913.17 847.79,-912.98 850.4,-910.74 844.69,-912.69" class="a-edge s-edge"/>
 </g>
 
 <g id="node14" class="node">
 <title>submissions</title>
-<polygon stroke-width="1.9" points="1030.43,-672.86 771.26,-672.86 771.26,-581.14 1030.43,-581.14 1030.43,-672.86" class="f-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-656.88" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">submissions</text>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-645.62" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">blob_sha256 · version_index</text>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-634.38" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">version_owner_key — GENERATED ALWAYS,</text>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-623.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">so a row cannot disagree with its own lineage.</text>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-611.88" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">source_group_key — 0033, a partial UNIQUE on</text>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-600.62" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">(semester_id, source_group_key) so a declared group</text>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-589.38" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">cannot split into two apparent submissions</text>
+<polygon stroke-width="1.9" points="1030.43,-680.48 771.26,-680.48 771.26,-583.52 1030.43,-583.52 1030.43,-680.48" class="f-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-664.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">submissions</text>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-652.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">blob_sha256 · version_index</text>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-640.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">version_owner_key — GENERATED ALWAYS,</text>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-628.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">so a row cannot disagree with its own lineage.</text>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-616.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">source_group_key — 0033, a partial UNIQUE on</text>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-604.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">(semester_id, source_group_key) so a declared group</text>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-592.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">cannot split into two apparent submissions</text>
 </g>
 
 <g id="edge12" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M499.68,-597.02C559.27,-601.48 673.75,-610.06 765.05,-616.9" class="s-edge"/>
-<polygon stroke-width="1.1" points="764.9,-616.89 770.2,-619.77 768.01,-617.12 770.02,-617.27 770.02,-617.27 770.02,-617.27 768.01,-617.12 770.57,-614.83 764.9,-616.89" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M499.68,-599.29C559.27,-604.16 673.75,-613.52 765.05,-620.98" class="s-edge"/>
+<polygon stroke-width="1.1" points="764.9,-620.97 770.18,-623.88 768.01,-621.22 770.02,-621.39 770.02,-621.39 770.02,-621.39 768.01,-621.22 770.59,-618.95 764.9,-620.97" class="a-edge s-edge"/>
 </g>
 
 <g id="edge18" class="edge">
 
-<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M415.36,-661.36C387.33,-659.16 352.22,-651.38 331.34,-628 234.52,-519.6 286.39,-368.24 293.79,-346 321.48,-262.8 394.27,-185.66 433.13,-148.77" class="s-edge"/>
-<polygon stroke-width="1.1" points="432.97,-148.93 438.67,-146.96 435.24,-146.79 436.71,-145.41 436.71,-145.41 436.71,-145.41 435.24,-146.79 435.28,-143.35 432.97,-148.93" class="a-edge s-edge"/>
-<text xml:space="preserve" text-anchor="middle" x="282.22" y="-356.4" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">soft link</text>
-<text xml:space="preserve" text-anchor="middle" x="282.22" y="-347.4" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">SET NULL</text>
+<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M415.34,-663.99C387.3,-661.55 352.18,-653.49 331.34,-630 244.78,-532.46 286.48,-370.41 293.79,-348.25 321.53,-264.22 394.64,-186 433.43,-148.77" class="s-edge"/>
+<polygon stroke-width="1.1" points="433.28,-148.91 438.97,-146.91 435.54,-146.76 437,-145.37 437,-145.37 437,-145.37 435.54,-146.76 435.56,-143.33 433.28,-148.91" class="a-edge s-edge"/>
+<text xml:space="preserve" text-anchor="middle" x="282.22" y="-360.15" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">soft link</text>
+<text xml:space="preserve" text-anchor="middle" x="282.22" y="-350.4" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">SET NULL</text>
 </g>
 
 <g id="edge13" class="edge">
 
-<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M501.65,-657.74C561.7,-653.1 674.47,-644.4 764.71,-637.43" class="s-edge"/>
-<polygon stroke-width="1.1" points="764.77,-637.43 770.44,-639.47 767.88,-637.19 769.89,-637.03 769.89,-637.03 769.89,-637.03 767.88,-637.19 770.06,-634.54 764.77,-637.43" class="a-edge s-edge"/>
-<text xml:space="preserve" text-anchor="middle" x="673.64" y="-667.45" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">the SUBMITTER of record —</text>
-<text xml:space="preserve" text-anchor="middle" x="673.64" y="-658.45" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">NULLABLE since 0029, so every</text>
-<text xml:space="preserve" text-anchor="middle" x="673.64" y="-649.45" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">read&#45;path join is LEFT</text>
+<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M501.65,-660.93C561.7,-656.57 674.47,-648.38 764.71,-641.82" class="s-edge"/>
+<polygon stroke-width="1.1" points="764.77,-641.81 770.43,-643.88 767.88,-641.59 769.89,-641.44 769.89,-641.44 769.89,-641.44 767.88,-641.59 770.07,-638.95 764.77,-641.81" class="a-edge s-edge"/>
+<text xml:space="preserve" text-anchor="middle" x="673.64" y="-673.46" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">the SUBMITTER of record —</text>
+<text xml:space="preserve" text-anchor="middle" x="673.64" y="-663.71" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">NULLABLE since 0029, so every</text>
+<text xml:space="preserve" text-anchor="middle" x="673.64" y="-653.96" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">read&#45;path join is LEFT</text>
 </g>
 
 <g id="edge15" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M501.41,-668.05C532.78,-673.18 576.76,-680.05 615.51,-685 819.07,-710.98 1057,-733.51 1195.98,-745.88" class="s-ana"/>
-<polygon stroke-width="1.1" points="1195.85,-745.87 1201.11,-748.82 1198.96,-746.14 1200.97,-746.32 1200.97,-746.32 1200.97,-746.32 1198.96,-746.14 1201.55,-743.89 1195.85,-745.87" class="a-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-758.33" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">RESTRICT — plus a partial UNIQUE</text>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-749.33" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">(submission_id, roster_entry_id), so a</text>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-740.33" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">co&#45;submitter who ALSO recorded cannot</text>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-731.33" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">split into two apparent people</text>
+<path fill="none" stroke-width="1.1" d="M501.37,-672.08C532.72,-677.91 576.68,-685.68 615.51,-691 819.04,-718.9 1057.3,-740.82 1196.51,-752.55" class="s-ana"/>
+<polygon stroke-width="1.1" points="1196.4,-752.54 1201.67,-755.47 1199.5,-752.81 1201.51,-752.97 1201.51,-752.97 1201.51,-752.97 1199.5,-752.81 1202.08,-750.54 1196.4,-752.54" class="a-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-768.55" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">RESTRICT — plus a partial UNIQUE</text>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-758.8" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">(submission_id, roster_entry_id), so a</text>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-749.05" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">co&#45;submitter who ALSO recorded cannot</text>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-739.3" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">split into two apparent people</text>
 </g>
 
 <g id="node10" class="node">
 <title>students</title>
-<polygon stroke-width="1.9" points="577.51,-64.1 339.34,-64.1 339.34,-15.9 577.51,-15.9 577.51,-64.1" class="f-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="458.43" y="-48.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">students — 2.1</text>
-<text xml:space="preserve" text-anchor="middle" x="458.43" y="-36.88" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">global student_ref ← (institution_id, sso_subject)</text>
-<text xml:space="preserve" text-anchor="middle" x="458.43" y="-24.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">NO semester, NO course</text>
+<polygon stroke-width="1.9" points="577.51,-64.48 339.34,-64.48 339.34,-15.52 577.51,-15.52 577.51,-64.48" class="f-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="458.43" y="-48.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">students — 2.1</text>
+<text xml:space="preserve" text-anchor="middle" x="458.43" y="-36.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">global student_ref ← (institution_id, sso_subject)</text>
+<text xml:space="preserve" text-anchor="middle" x="458.43" y="-24.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">NO semester, NO course</text>
 </g>
 
 <g id="edge21" class="edge">
 
-<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M356.66,-64.92C347.09,-70.57 338.36,-77.5 331.34,-86 263.43,-168.23 302.16,-216.68 293.79,-323 284.25,-444.15 229.07,-512.2 331.34,-628 350.71,-649.93 382.61,-658.17 409.6,-660.93" class="s-fmt"/>
-<polygon stroke-width="1.1" points="409.44,-660.91 414.69,-663.87 412.54,-661.19 414.55,-661.37 414.55,-661.37 414.55,-661.37 412.54,-661.19 415.13,-658.94 409.44,-660.91" class="a-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="282.22" y="-333.4" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">soft link</text>
-<text xml:space="preserve" text-anchor="middle" x="282.22" y="-324.4" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">SET NULL</text>
+<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M356.05,-65.28C346.72,-70.86 338.21,-77.68 331.34,-86 263.37,-168.32 302.16,-216.82 293.79,-323.25 284.24,-444.68 240.66,-526.54 331.34,-630 350.67,-652.05 382.56,-660.53 409.57,-663.51" class="s-fmt"/>
+<polygon stroke-width="1.1" points="409.41,-663.5 414.64,-666.5 412.51,-663.8 414.52,-664 414.52,-664 414.52,-664 412.51,-663.8 415.12,-661.57 409.41,-663.5" class="a-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="282.22" y="-335.15" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">soft link</text>
+<text xml:space="preserve" text-anchor="middle" x="282.22" y="-325.4" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">SET NULL</text>
 </g>
 
 <g id="node11" class="node">
 <title>scred</title>
-<polygon stroke-width="1.3" points="988.81,-65.73 812.89,-65.73 812.89,-30.27 988.81,-30.27 988.81,-65.73" class="f-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-49.75" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">student_credentials — 2.1</text>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-38.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">append&#45;only, one row per issuance</text>
+<polygon stroke-width="1.3" points="989.18,-64.48 812.51,-64.48 812.51,-27.52 989.18,-27.52 989.18,-64.48" class="f-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-48.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">student_credentials — 2.1</text>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-36.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">append&#45;only, one row per issuance</text>
 </g>
 
 <g id="edge20" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M578.32,-42.16C649.91,-43.46 739.78,-45.09 806.29,-46.3" class="s-fmt"/>
-<polygon stroke-width="1.1" points="806.38,-46.3 811.83,-48.88 809.49,-46.36 811.51,-46.4 811.51,-46.4 811.51,-46.4 809.49,-46.36 811.92,-43.93 806.38,-46.3" class="a-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="673.64" y="-55.12" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">one row per</text>
-<text xml:space="preserve" text-anchor="middle" x="673.64" y="-46.12" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">issuance · RESTRICT</text>
+<path fill="none" stroke-width="1.1" d="M578.32,-41.62C649.79,-42.59 739.47,-43.82 805.94,-44.72" class="s-fmt"/>
+<polygon stroke-width="1.1" points="806.03,-44.72 811.49,-47.27 809.15,-44.76 811.16,-44.79 811.16,-44.79 811.16,-44.79 809.15,-44.76 811.56,-42.32 806.03,-44.72" class="a-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="673.64" y="-55.44" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">one row per</text>
+<text xml:space="preserve" text-anchor="middle" x="673.64" y="-45.69" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">issuance · RESTRICT</text>
 </g>
 
 <g id="node13" class="node">
 <title>senr</title>
-<polygon stroke-width="1.3" points="993.68,-143.73 808.01,-143.73 808.01,-108.27 993.68,-108.27 993.68,-143.73" class="f-hum s-hum"/>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-127.75" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink2">student_enrollments — 2.0, archived</text>
+<polygon stroke-width="1.3" points="993.68,-144.48 808.01,-144.48 808.01,-107.52 993.68,-107.52 993.68,-144.48" class="f-hum s-hum"/>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-128.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink2">student_enrollments — 2.0, archived</text>
 <text xml:space="preserve" text-anchor="middle" x="900.85" y="-116.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink2">PUBLIC keys only</text>
 </g>
 
 <g id="edge19" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M538.16,-126C611.98,-126 722.57,-126 802.02,-126" class="s-edge"/>
-<polygon stroke-width="1.1" points="801.82,-126 807.32,-128.48 804.94,-126 806.95,-126 806.95,-126 806.95,-126 804.94,-126 807.32,-123.53 801.82,-126" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M538.67,-126C612.44,-126 722.61,-126 801.86,-126" class="s-edge"/>
+<polygon stroke-width="1.1" points="801.65,-126 807.15,-128.48 804.76,-126 806.78,-126 806.78,-126 806.78,-126 804.76,-126 807.15,-123.53 801.65,-126" class="a-edge s-edge"/>
 </g>
 
 <g id="edge14" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M1031.14,-659.78C1073.84,-671.31 1121.41,-684.93 1164.43,-699 1187.38,-706.51 1211.99,-715.5 1234.47,-724.09" class="s-edge"/>
-<polygon stroke-width="1.1" points="1234.35,-724.05 1238.6,-728.33 1237.26,-725.17 1239.15,-725.89 1239.15,-725.89 1239.15,-725.89 1237.26,-725.17 1240.38,-723.71 1234.35,-724.05" class="a-edge s-edge"/>
-<text xml:space="preserve" text-anchor="middle" x="1117.18" y="-709.4" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">who the submission is</text>
-<text xml:space="preserve" text-anchor="middle" x="1117.18" y="-700.4" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">attributable to · CASCADE</text>
+<path fill="none" stroke-width="1.1" d="M1031.12,-665.6C1074.03,-677.41 1121.88,-691.3 1165.18,-705.5 1186.34,-712.44 1208.92,-720.59 1229.95,-728.5" class="s-edge"/>
+<polygon stroke-width="1.1" points="1230.06,-728.54 1234.33,-732.8 1232.97,-729.64 1234.86,-730.35 1234.86,-730.35 1234.86,-730.35 1232.97,-729.64 1236.08,-728.17 1230.06,-728.54" class="a-edge s-edge"/>
+<text xml:space="preserve" text-anchor="middle" x="1117.56" y="-717.4" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">who the submission is</text>
+<text xml:space="preserve" text-anchor="middle" x="1117.56" y="-707.65" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">attributable to · CASCADE</text>
 </g>
 
 <g id="node16" class="node">
 <title>stats</title>
-<polygon stroke-width="1.3" points="1356.98,-852.11 1272.56,-852.11 1272.56,-827.89 1356.98,-827.89 1356.98,-852.11" class="f-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="1314.77" y="-836.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">per_file_stats</text>
+<polygon stroke-width="1.3" points="1357.73,-860.48 1273.31,-860.48 1273.31,-835.52 1357.73,-835.52 1357.73,-860.48" class="f-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="1315.52" y="-844.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">per_file_stats</text>
 </g>
 
 <g id="edge22" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M979.09,-673.63C1064.21,-724.91 1190.73,-800.82 1202.43,-806 1222.79,-815.01 1246.23,-822.56 1266.35,-828.24" class="s-edge"/>
-<polygon stroke-width="1.1" points="1266.27,-828.22 1270.91,-832.08 1269.28,-829.06 1271.22,-829.6 1271.22,-829.6 1271.22,-829.6 1269.28,-829.06 1272.24,-827.31 1266.27,-828.22" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M981.02,-681.2C1062.35,-731.53 1180.23,-803.75 1203.18,-814 1223.59,-823.11 1247.15,-830.7 1267.32,-836.37" class="s-edge"/>
+<polygon stroke-width="1.1" points="1267.26,-836.36 1271.9,-840.21 1270.27,-837.19 1272.21,-837.73 1272.21,-837.73 1272.21,-837.73 1270.27,-837.19 1273.22,-835.44 1267.26,-836.36" class="a-edge s-edge"/>
 </g>
 
 <g id="node17" class="node">
 <title>valres</title>
-<polygon stroke-width="1.3" points="1365.6,-605.11 1263.93,-605.11 1263.93,-580.89 1365.6,-580.89 1365.6,-605.11" class="f-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="1314.77" y="-589.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">validation_results</text>
+<polygon stroke-width="1.3" points="1366.35,-608.48 1264.68,-608.48 1264.68,-583.52 1366.35,-583.52 1366.35,-608.48" class="f-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="1315.52" y="-592.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">validation_results</text>
 </g>
 
 <g id="edge23" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M1031.33,-616.31C1107.39,-610.03 1199.66,-602.42 1257.56,-597.64" class="s-edge"/>
-<polygon stroke-width="1.1" points="1257.55,-597.64 1263.24,-599.65 1260.66,-597.38 1262.67,-597.22 1262.67,-597.22 1262.67,-597.22 1260.66,-597.38 1262.83,-594.72 1257.55,-597.64" class="a-edge s-edge"/>
-<text xml:space="preserve" text-anchor="middle" x="1117.18" y="-614.45" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">1:1</text>
+<path fill="none" stroke-width="1.1" d="M1031.28,-620.71C1107.61,-614.05 1200.32,-605.96 1258.39,-600.9" class="s-edge"/>
+<polygon stroke-width="1.1" points="1258.4,-600.9 1264.09,-602.88 1261.51,-600.62 1263.51,-600.45 1263.51,-600.45 1263.51,-600.45 1261.51,-600.62 1263.66,-597.95 1258.4,-600.9" class="a-edge s-edge"/>
+<text xml:space="preserve" text-anchor="middle" x="1117.56" y="-619.37" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">1:1</text>
 </g>
 
 <g id="node18" class="node">
 <title>flags</title>
-<polygon stroke-width="1.3" points="1397.1,-683.73 1232.43,-683.73 1232.43,-648.27 1397.1,-648.27 1397.1,-683.73" class="f-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="1314.77" y="-667.75" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">flags</text>
-<text xml:space="preserve" text-anchor="middle" x="1314.77" y="-656.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">contributor_key: &#39;&#39; = scope&#45;level</text>
+<polygon stroke-width="1.3" points="1397.85,-688.48 1233.18,-688.48 1233.18,-651.52 1397.85,-651.52 1397.85,-688.48" class="f-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="1315.52" y="-672.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">flags</text>
+<text xml:space="preserve" text-anchor="middle" x="1315.52" y="-660.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">contributor_key: &#39;&#39; = scope&#45;level</text>
 </g>
 
 <g id="edge24" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M1031.33,-639.26C1094.73,-645.26 1169.4,-652.33 1226.03,-657.69" class="s-edge"/>
-<polygon stroke-width="1.1" points="1225.96,-657.69 1231.2,-660.67 1229.06,-657.98 1231.07,-658.17 1231.07,-658.17 1231.07,-658.17 1229.06,-657.98 1231.67,-655.74 1225.96,-657.69" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M1031.15,-642.2C1073.84,-645.72 1121.57,-649.84 1165.18,-654 1185.23,-655.91 1206.77,-658.13 1227.09,-660.29" class="s-edge"/>
+<polygon stroke-width="1.1" points="1226.95,-660.27 1232.15,-663.32 1230.05,-660.6 1232.05,-660.82 1232.05,-660.82 1232.05,-660.82 1230.05,-660.6 1232.68,-658.39 1226.95,-660.27" class="a-edge s-edge"/>
 </g>
 
 <g id="node20" class="node">
 <title>xparts</title>
-<polygon stroke-width="1.3" points="1377.98,-323.11 1251.56,-323.11 1251.56,-298.89 1377.98,-298.89 1377.98,-323.11" class="f-uix s-uix"/>
-<text xml:space="preserve" text-anchor="middle" x="1314.77" y="-307.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">cross_flag_participants</text>
+<polygon stroke-width="1.3" points="1378.73,-328.48 1252.31,-328.48 1252.31,-303.52 1378.73,-303.52 1378.73,-328.48" class="f-uix s-uix"/>
+<text xml:space="preserve" text-anchor="middle" x="1315.52" y="-312.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">cross_flag_participants</text>
 </g>
 
 <g id="edge25" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M1023.1,-580.35C1026.11,-578.61 1029.06,-576.83 1031.93,-575 1062.32,-555.67 1240.29,-382.75 1296.66,-327.73" class="s-edge"/>
-<polygon stroke-width="1.1" points="1296.61,-327.78 1302.27,-325.71 1298.84,-325.6 1300.28,-324.19 1300.28,-324.19 1300.28,-324.19 1298.84,-325.6 1298.82,-322.16 1296.61,-327.78" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M1024.37,-582.66C1026.94,-581.14 1029.46,-579.58 1031.93,-578 1047.12,-568.25 1237.54,-388.73 1296.94,-332.62" class="s-edge"/>
+<polygon stroke-width="1.1" points="1296.72,-332.82 1302.42,-330.84 1298.99,-330.68 1300.45,-329.3 1300.45,-329.3 1300.45,-329.3 1298.99,-330.68 1299.02,-327.25 1296.72,-332.82" class="a-edge s-edge"/>
 </g>
 
 <g id="node28" class="node">
 <title>blobstore</title>
-<path stroke-width="1.9" d="M1417.73,-532.74C1417.73,-535.65 1371.58,-538.02 1314.77,-538.02 1257.95,-538.02 1211.81,-535.65 1211.81,-532.74 1211.81,-532.74 1211.81,-485.26 1211.81,-485.26 1211.81,-482.35 1257.95,-479.98 1314.77,-479.98 1371.58,-479.98 1417.73,-482.35 1417.73,-485.26 1417.73,-485.26 1417.73,-532.74 1417.73,-532.74" class="f-rec s-rec"/>
-<path fill="none" stroke-width="1.9" d="M1417.73,-532.74C1417.73,-529.83 1371.58,-527.47 1314.77,-527.47 1257.95,-527.47 1211.81,-529.83 1211.81,-532.74" class="s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="1314.77" y="-514.6" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">Blob store</text>
-<text xml:space="preserve" text-anchor="middle" x="1314.77" y="-504.85" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">the stored bundle — the ONLY place the</text>
-<text xml:space="preserve" text-anchor="middle" x="1314.77" y="-495.1" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">event stream lives. No events table exists.</text>
+<path stroke-width="1.9" d="M1418.48,-534.27C1418.48,-537.5 1372.33,-540.11 1315.52,-540.11 1258.7,-540.11 1212.56,-537.5 1212.56,-534.27 1212.56,-534.27 1212.56,-481.73 1212.56,-481.73 1212.56,-478.5 1258.7,-475.89 1315.52,-475.89 1372.33,-475.89 1418.48,-478.5 1418.48,-481.73 1418.48,-481.73 1418.48,-534.27 1418.48,-534.27" class="f-rec s-rec"/>
+<path fill="none" stroke-width="1.9" d="M1418.48,-534.27C1418.48,-531.05 1372.33,-528.44 1315.52,-528.44 1258.7,-528.44 1212.56,-531.05 1212.56,-534.27" class="s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="1315.52" y="-515.85" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">Blob store</text>
+<text xml:space="preserve" text-anchor="middle" x="1315.52" y="-504.6" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">the stored bundle — the ONLY place the</text>
+<text xml:space="preserve" text-anchor="middle" x="1315.52" y="-493.35" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">event stream lives. No events table exists.</text>
 </g>
 
 <g id="edge32" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M1031.33,-589.91C1088.9,-573.42 1155.76,-554.26 1209.98,-538.73" class="s-rec"/>
-<polygon stroke-width="1.1" points="1210.5,-540.58 1215.26,-537.22 1209.44,-536.88 1210.5,-540.58" class="a-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="1117.18" y="-581.47" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">blob_key →</text>
+<path fill="none" stroke-width="1.1" d="M1031.28,-593.11C1087.61,-576.18 1152.87,-556.57 1206.53,-540.45" class="s-rec"/>
+<polygon stroke-width="1.1" points="1207.04,-542.3 1211.76,-538.88 1205.94,-538.62 1207.04,-542.3" class="a-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="1117.56" y="-583.26" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">blob_key →</text>
 </g>
 
 <g id="edge26" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M939.49,-311C1008.8,-311 1157.51,-311 1245.18,-311" class="s-edge"/>
-<polygon stroke-width="1.1" points="1245.26,-311 1250.76,-313.48 1248.37,-311 1250.39,-311 1250.39,-311 1250.39,-311 1248.37,-311 1250.76,-308.53 1245.26,-311" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M939.56,-316C1009,-316 1157.98,-316 1245.8,-316" class="s-edge"/>
+<polygon stroke-width="1.1" points="1245.89,-316 1251.39,-318.48 1249.01,-316 1251.02,-316 1251.02,-316 1251.02,-316 1249.01,-316 1251.39,-313.53 1245.89,-316" class="a-edge s-edge"/>
 </g>
 
 <g id="edge29" class="edge">
 
-<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M496.45,-535.2C548.86,-546.83 647.67,-568.83 731.76,-588 742.45,-590.44 753.53,-592.98 764.66,-595.54" class="s-edge"/>
-<polygon stroke-width="1.1" points="764.76,-595.56 769.56,-599.21 767.8,-596.26 769.76,-596.71 769.76,-596.71 769.76,-596.71 767.8,-596.26 770.67,-594.38 764.76,-595.56" class="a-edge s-edge"/>
-<text xml:space="preserve" text-anchor="middle" x="673.64" y="-589.4" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">created by</text>
+<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M496.48,-536.24C548.92,-547.95 647.78,-570.23 731.76,-590.25 742.57,-592.83 753.76,-595.53 764.99,-598.27" class="s-edge"/>
+<polygon stroke-width="1.1" points="764.81,-598.22 769.57,-601.93 767.84,-598.96 769.8,-599.44 769.8,-599.44 769.8,-599.44 767.84,-598.96 770.74,-597.12 764.81,-598.22" class="a-edge s-edge"/>
+<text xml:space="preserve" text-anchor="middle" x="673.64" y="-592.4" font-family="Helvetica,sans-Serif" font-size="8.00" class="t-hum">created by</text>
 </g>
 
 <g id="node23" class="node">
 <title>ifiles</title>
-<polygon stroke-width="1.3" points="1001.56,-533.36 800.14,-533.36 800.14,-486.64 1001.56,-486.64 1001.56,-533.36" class="f-tra s-tra"/>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-517.38" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">ingest_files</text>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-506.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">source_group_key — 0033, the declared</text>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-494.88" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">Gradescope group, persisted</text>
+<polygon stroke-width="1.3" points="1001.56,-536.48 800.14,-536.48 800.14,-487.52 1001.56,-487.52 1001.56,-536.48" class="f-tra s-tra"/>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-520.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">ingest_files</text>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-508.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">source_group_key — 0033, the declared</text>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-496.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">Gradescope group, persisted</text>
 </g>
 
 <g id="edge28" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M496.6,-523.52C528.2,-520.71 574.79,-516.92 615.51,-515 674.51,-512.22 740.47,-510.94 793.99,-510.37" class="s-edge"/>
-<polygon stroke-width="1.1" points="793.92,-510.38 799.45,-512.79 797.04,-510.34 799.06,-510.32 799.06,-510.32 799.06,-510.32 797.04,-510.34 799.4,-507.84 793.92,-510.38" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M496.61,-524.83C528.21,-522.26 574.8,-518.79 615.51,-517 674.52,-514.4 740.48,-513.14 794,-512.53" class="s-edge"/>
+<polygon stroke-width="1.1" points="793.93,-512.54 799.46,-514.95 797.05,-512.5 799.06,-512.48 799.06,-512.48 799.06,-512.48 797.05,-512.5 799.4,-510 793.93,-512.54" class="a-edge s-edge"/>
 </g>
 
 <g id="node27" class="node">
 <title>rate</title>
-<polygon stroke-width="1.3" points="953.56,-1052.11 848.14,-1052.11 848.14,-1027.89 953.56,-1027.89 953.56,-1052.11" class="f-road s-road"/>
-<text xml:space="preserve" text-anchor="middle" x="900.85" y="-1036.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">rate_limit_buckets</text>
+<polygon stroke-width="1.3" points="953.56,-1064.48 848.14,-1064.48 848.14,-1039.52 953.56,-1039.52 953.56,-1064.48" class="f-road s-road"/>
+<text xml:space="preserve" text-anchor="middle" x="900.85" y="-1048.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">rate_limit_buckets</text>
 </g>
 </g>
 </svg>

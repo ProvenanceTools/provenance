@@ -1,499 +1,499 @@
-<svg width="1662pt" height="3076pt"
- viewBox="0.00 0.00 1662.00 3076.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(21.6 3054.02)">
+<svg width="1668pt" height="3169pt"
+ viewBox="0.00 0.00 1668.00 3169.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(21.6 3147.77)">
 <title>ingest</title>
 <g id="clust1" class="cluster">
 
-<path stroke-width="1.5" d="M209,-2938.71C209,-2938.71 761,-2938.71 761,-2938.71 767,-2938.71 773,-2944.71 773,-2950.71 773,-2950.71 773,-3012.42 773,-3012.42 773,-3018.42 767,-3024.42 761,-3024.42 761,-3024.42 209,-3024.42 209,-3024.42 203,-3024.42 197,-3018.42 197,-3012.42 197,-3012.42 197,-2950.71 197,-2950.71 197,-2944.71 203,-2938.71 209,-2938.71" class="f-tra s-tra"/>
-<text xml:space="preserve" text-anchor="middle" x="226.38" y="-3011.39" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-tra"> &#160;ENTRY &#160;</text>
+<path stroke-width="1.5" d="M206,-3024.96C206,-3024.96 758,-3024.96 758,-3024.96 764,-3024.96 770,-3030.96 770,-3036.96 770,-3036.96 770,-3106.17 770,-3106.17 770,-3112.17 764,-3118.17 758,-3118.17 758,-3118.17 206,-3118.17 206,-3118.17 200,-3118.17 194,-3112.17 194,-3106.17 194,-3106.17 194,-3036.96 194,-3036.96 194,-3030.96 200,-3024.96 206,-3024.96" class="f-tra s-tra"/>
+<text xml:space="preserve" text-anchor="middle" x="223.75" y="-3105.14" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-tra"> &#160;ENTRY &#160;</text>
 </g>
 <g id="clust2" class="cluster">
 
-<path stroke-width="1.5" d="M20,-2040.8C20,-2040.8 671,-2040.8 671,-2040.8 677,-2040.8 683,-2046.8 683,-2052.8 683,-2052.8 683,-2883.46 683,-2883.46 683,-2889.46 677,-2895.46 671,-2895.46 671,-2895.46 20,-2895.46 20,-2895.46 14,-2895.46 8,-2889.46 8,-2883.46 8,-2883.46 8,-2052.8 8,-2052.8 8,-2046.8 14,-2040.8 20,-2040.8" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="61.38" y="-2882.43" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-srv"> &#160;STAGE 1 · PARSE &#160;</text>
+<path stroke-width="1.5" d="M20,-2105.67C20,-2105.67 670,-2105.67 670,-2105.67 676,-2105.67 682,-2111.67 682,-2117.67 682,-2117.67 682,-2971.21 682,-2971.21 682,-2977.21 676,-2983.21 670,-2983.21 670,-2983.21 20,-2983.21 20,-2983.21 14,-2983.21 8,-2977.21 8,-2971.21 8,-2971.21 8,-2117.67 8,-2117.67 8,-2111.67 14,-2105.67 20,-2105.67" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="61.38" y="-2970.18" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-srv"> &#160;STAGE 1 · PARSE &#160;</text>
 </g>
 <g id="clust3" class="cluster">
 
-<path stroke-width="1.5" d="M703,-1695.73C703,-1695.73 1025,-1695.73 1025,-1695.73 1031,-1695.73 1037,-1701.73 1037,-1707.73 1037,-1707.73 1037,-2137.65 1037,-2137.65 1037,-2143.65 1031,-2149.65 1025,-2149.65 1025,-2149.65 703,-2149.65 703,-2149.65 697,-2149.65 691,-2143.65 691,-2137.65 691,-2137.65 691,-1707.73 691,-1707.73 691,-1701.73 697,-1695.73 703,-1695.73" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="776.25" y="-2136.63" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-srv"> &#160;DEDUP — before any heavy work &#160;</text>
+<path stroke-width="1.5" d="M702,-1751.23C702,-1751.23 1030,-1751.23 1030,-1751.23 1036,-1751.23 1042,-1757.23 1042,-1763.23 1042,-1763.23 1042,-2205.15 1042,-2205.15 1042,-2211.15 1036,-2217.15 1030,-2217.15 1030,-2217.15 702,-2217.15 702,-2217.15 696,-2217.15 690,-2211.15 690,-2205.15 690,-2205.15 690,-1763.23 690,-1763.23 690,-1757.23 696,-1751.23 702,-1751.23" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="775.62" y="-2204.13" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-srv"> &#160;DEDUP — before any heavy work &#160;</text>
 </g>
 <g id="clust4" class="cluster">
 
-<path stroke-width="1.5" d="M1057,-1568.52C1057,-1568.52 1235,-1568.52 1235,-1568.52 1241,-1568.52 1247,-1574.52 1247,-1580.52 1247,-1580.52 1247,-1930.91 1247,-1930.91 1247,-1936.91 1241,-1942.91 1235,-1942.91 1235,-1942.91 1057,-1942.91 1057,-1942.91 1051,-1942.91 1045,-1936.91 1045,-1930.91 1045,-1930.91 1045,-1580.52 1045,-1580.52 1045,-1574.52 1051,-1568.52 1057,-1568.52" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="1099.5" y="-1929.89" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-srv"> &#160;STAGE 2 · MATCH &#160;</text>
+<path stroke-width="1.5" d="M1062,-1621.02C1062,-1621.02 1242,-1621.02 1242,-1621.02 1248,-1621.02 1254,-1627.02 1254,-1633.02 1254,-1633.02 1254,-1996.16 1254,-1996.16 1254,-2002.16 1248,-2008.16 1242,-2008.16 1242,-2008.16 1062,-2008.16 1062,-2008.16 1056,-2008.16 1050,-2002.16 1050,-1996.16 1050,-1996.16 1050,-1633.02 1050,-1633.02 1050,-1627.02 1056,-1621.02 1062,-1621.02" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="1104.88" y="-1995.14" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-srv"> &#160;STAGE 2 · MATCH &#160;</text>
 </g>
 <g id="clust5" class="cluster">
 
-<path stroke-width="1.5" d="M1267,-1309.1C1267,-1309.1 1599,-1309.1 1599,-1309.1 1605,-1309.1 1611,-1315.1 1611,-1321.1 1611,-1321.1 1611,-1623.62 1611,-1623.62 1611,-1629.62 1605,-1635.62 1599,-1635.62 1599,-1635.62 1267,-1635.62 1267,-1635.62 1261,-1635.62 1255,-1629.62 1255,-1623.62 1255,-1623.62 1255,-1321.1 1255,-1321.1 1255,-1315.1 1261,-1309.1 1267,-1309.1" class="f-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="1432.88" y="-1622.59" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ana"> &#160;STAGE 3 · ANALYSE — against the in&#45;memory bundle, which still has source &#160;</text>
+<path stroke-width="1.5" d="M1274,-1351.1C1274,-1351.1 1605,-1351.1 1605,-1351.1 1611,-1351.1 1617,-1357.1 1617,-1363.1 1617,-1363.1 1617,-1678.74 1617,-1678.74 1617,-1684.74 1611,-1690.74 1605,-1690.74 1605,-1690.74 1274,-1690.74 1274,-1690.74 1268,-1690.74 1262,-1684.74 1262,-1678.74 1262,-1678.74 1262,-1363.1 1262,-1363.1 1262,-1357.1 1268,-1351.1 1274,-1351.1" class="f-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="1439.5" y="-1677.72" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ana"> &#160;STAGE 3 · ANALYSE — against the in&#45;memory bundle, which still has source &#160;</text>
 </g>
 <g id="clust6" class="cluster">
 
-<path stroke-width="1.5" d="M1169,-342.63C1169,-342.63 1562,-342.63 1562,-342.63 1568,-342.63 1574,-348.63 1574,-354.63 1574,-354.63 1574,-1245.85 1574,-1245.85 1574,-1251.85 1568,-1257.85 1562,-1257.85 1562,-1257.85 1169,-1257.85 1169,-1257.85 1163,-1257.85 1157,-1251.85 1157,-1245.85 1157,-1245.85 1157,-354.63 1157,-354.63 1157,-348.63 1163,-342.63 1169,-342.63" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="1246.38" y="-1244.83" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-srv"> &#160;PER&#45;SUBMISSION TRANSACTION &#160;</text>
+<path stroke-width="1.5" d="M1178,-351.63C1178,-351.63 1571,-351.63 1571,-351.63 1577,-351.63 1583,-357.63 1583,-363.63 1583,-363.63 1583,-1288.6 1583,-1288.6 1583,-1294.6 1577,-1300.6 1571,-1300.6 1571,-1300.6 1178,-1300.6 1178,-1300.6 1172,-1300.6 1166,-1294.6 1166,-1288.6 1166,-1288.6 1166,-363.63 1166,-363.63 1166,-357.63 1172,-351.63 1178,-351.63" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="1255.38" y="-1287.58" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-srv"> &#160;PER&#45;SUBMISSION TRANSACTION &#160;</text>
 </g>
 <g id="clust7" class="cluster">
 
-<path stroke-width="1.5" d="M1222,-115.71C1222,-115.71 1390,-115.71 1390,-115.71 1396,-115.71 1402,-121.71 1402,-127.71 1402,-127.71 1402,-279.38 1402,-279.38 1402,-285.38 1396,-291.38 1390,-291.38 1390,-291.38 1222,-291.38 1222,-291.38 1216,-291.38 1210,-285.38 1210,-279.38 1210,-279.38 1210,-127.71 1210,-127.71 1210,-121.71 1216,-115.71 1222,-115.71" class="f-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="1264.5" y="-278.36" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ana"> &#160;STAGE 4 · CROSS &#160;</text>
+<path stroke-width="1.5" d="M1231,-117.96C1231,-117.96 1399,-117.96 1399,-117.96 1405,-117.96 1411,-123.96 1411,-129.96 1411,-129.96 1411,-289.13 1411,-289.13 1411,-295.13 1405,-301.13 1399,-301.13 1399,-301.13 1231,-301.13 1231,-301.13 1225,-301.13 1219,-295.13 1219,-289.13 1219,-289.13 1219,-129.96 1219,-129.96 1219,-123.96 1225,-117.96 1231,-117.96" class="f-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="1273.5" y="-288.11" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ana"> &#160;STAGE 4 · CROSS &#160;</text>
 </g>
 
 <g id="node1" class="node">
 <title>e_http</title>
-<path stroke-width="1.3" d="M376.71,-2998.67C376.71,-2998.67 217.29,-2998.67 217.29,-2998.67 211.29,-2998.67 205.29,-2992.67 205.29,-2986.67 205.29,-2986.67 205.29,-2958.71 205.29,-2958.71 205.29,-2952.71 211.29,-2946.71 217.29,-2946.71 217.29,-2946.71 376.71,-2946.71 376.71,-2946.71 382.71,-2946.71 388.71,-2952.71 388.71,-2958.71 388.71,-2958.71 388.71,-2986.67 388.71,-2986.67 388.71,-2992.67 382.71,-2998.67 376.71,-2998.67" class="f-tra s-tra"/>
-<text xml:space="preserve" text-anchor="middle" x="297" y="-2983.16" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">HTTP upload</text>
-<text xml:space="preserve" text-anchor="middle" x="297" y="-2973.41" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">streamed to disk, never buffered;</text>
-<text xml:space="preserve" text-anchor="middle" x="297" y="-2963.66" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">chunked + resumable when ≥ 16 MiB</text>
-<text xml:space="preserve" text-anchor="middle" x="297" y="-2953.91" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">(nginx caps a body at ~20 MiB)</text>
+<path stroke-width="1.3" d="M373.71,-3090.92C373.71,-3090.92 214.29,-3090.92 214.29,-3090.92 208.29,-3090.92 202.29,-3084.92 202.29,-3078.92 202.29,-3078.92 202.29,-3044.96 202.29,-3044.96 202.29,-3038.96 208.29,-3032.96 214.29,-3032.96 214.29,-3032.96 373.71,-3032.96 373.71,-3032.96 379.71,-3032.96 385.71,-3038.96 385.71,-3044.96 385.71,-3044.96 385.71,-3078.92 385.71,-3078.92 385.71,-3084.92 379.71,-3090.92 373.71,-3090.92" class="f-tra s-tra"/>
+<text xml:space="preserve" text-anchor="middle" x="294" y="-3075.41" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">HTTP upload</text>
+<text xml:space="preserve" text-anchor="middle" x="294" y="-3064.16" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">streamed to disk, never buffered;</text>
+<text xml:space="preserve" text-anchor="middle" x="294" y="-3052.91" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">chunked + resumable when ≥ 16 MiB</text>
+<text xml:space="preserve" text-anchor="middle" x="294" y="-3041.66" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">(nginx caps a body at ~20 MiB)</text>
 </g>
 
 <g id="node4" class="node">
 <title>meta</title>
-<path stroke-width="1.3" d="M610.18,-2869.71C610.18,-2869.71 467.82,-2869.71 467.82,-2869.71 463.74,-2869.71 459.67,-2865.63 459.67,-2861.55 459.67,-2861.55 459.67,-2853.39 459.67,-2853.39 459.67,-2849.31 463.74,-2845.23 467.82,-2845.23 467.82,-2845.23 610.18,-2845.23 610.18,-2845.23 614.26,-2845.23 618.34,-2849.31 618.34,-2853.39 618.34,-2853.39 618.34,-2861.55 618.34,-2861.55 618.34,-2865.63 614.26,-2869.71 610.18,-2869.71" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="539" y="-2853.32" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">read submission_metadata.yml</text>
+<path stroke-width="1.3" d="M607.18,-2955.96C607.18,-2955.96 464.82,-2955.96 464.82,-2955.96 460.74,-2955.96 456.67,-2951.88 456.67,-2947.8 456.67,-2947.8 456.67,-2939.64 456.67,-2939.64 456.67,-2935.56 460.74,-2931.48 464.82,-2931.48 464.82,-2931.48 607.18,-2931.48 607.18,-2931.48 611.26,-2931.48 615.34,-2935.56 615.34,-2939.64 615.34,-2939.64 615.34,-2947.8 615.34,-2947.8 615.34,-2951.88 611.26,-2955.96 607.18,-2955.96" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="536" y="-2940.32" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">read submission_metadata.yml</text>
 </g>
 
 <g id="edge1" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M351.61,-2946.14C399.58,-2923.7 467.71,-2891.82 507.24,-2873.33" class="s-edge"/>
-<polygon stroke-width="1.15" points="507.68,-2875.44 512.22,-2871 505.9,-2871.64 507.68,-2875.44" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.15" d="M353.51,-3032.36C401.33,-3009.39 466.61,-2978.04 504.74,-2959.73" class="s-edge"/>
+<polygon stroke-width="1.15" points="505.47,-2961.71 509.97,-2957.22 503.65,-2957.93 505.47,-2961.71" class="a-edge s-edge"/>
 </g>
 
 <g id="node2" class="node">
 <title>e_cli</title>
-<path stroke-width="1.3" d="M634.09,-2993.8C634.09,-2993.8 443.92,-2993.8 443.92,-2993.8 437.92,-2993.8 431.92,-2987.8 431.92,-2981.8 431.92,-2981.8 431.92,-2963.59 431.92,-2963.59 431.92,-2957.59 437.92,-2951.59 443.92,-2951.59 443.92,-2951.59 634.09,-2951.59 634.09,-2951.59 640.09,-2951.59 646.09,-2957.59 646.09,-2963.59 646.09,-2963.59 646.09,-2981.8 646.09,-2981.8 646.09,-2987.8 640.09,-2993.8 634.09,-2993.8" class="f-tra s-tra"/>
-<text xml:space="preserve" text-anchor="middle" x="539" y="-2978.29" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">ingest:local</text>
-<text xml:space="preserve" text-anchor="middle" x="539" y="-2968.54" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">streaming read from the server&#39;s</text>
-<text xml:space="preserve" text-anchor="middle" x="539" y="-2958.79" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">own disk — memory bounded to one bundle</text>
+<path stroke-width="1.3" d="M631.09,-3085.3C631.09,-3085.3 440.92,-3085.3 440.92,-3085.3 434.92,-3085.3 428.92,-3079.3 428.92,-3073.3 428.92,-3073.3 428.92,-3050.59 428.92,-3050.59 428.92,-3044.59 434.92,-3038.59 440.92,-3038.59 440.92,-3038.59 631.09,-3038.59 631.09,-3038.59 637.09,-3038.59 643.09,-3044.59 643.09,-3050.59 643.09,-3050.59 643.09,-3073.3 643.09,-3073.3 643.09,-3079.3 637.09,-3085.3 631.09,-3085.3" class="f-tra s-tra"/>
+<text xml:space="preserve" text-anchor="middle" x="536" y="-3069.79" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">ingest:local</text>
+<text xml:space="preserve" text-anchor="middle" x="536" y="-3058.54" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">streaming read from the server&#39;s</text>
+<text xml:space="preserve" text-anchor="middle" x="536" y="-3047.29" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">own disk — memory bounded to one bundle</text>
 </g>
 
 <g id="edge2" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M539,-2951.19C539,-2930.35 539,-2898.32 539,-2877.88" class="s-edge"/>
-<polygon stroke-width="1.15" points="541.1,-2877.9 539,-2871.9 536.9,-2877.9 541.1,-2877.9" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.15" d="M536,-3037.98C536,-3016.35 536,-2984.32 536,-2963.98" class="s-edge"/>
+<polygon stroke-width="1.15" points="538.1,-2964.05 536,-2958.05 533.9,-2964.05 538.1,-2964.05" class="a-edge s-edge"/>
 </g>
 
 <g id="node3" class="node">
 <title>e_gate</title>
-<path stroke-width="1.3" d="M753.89,-2988.92C753.89,-2988.92 700.11,-2988.92 700.11,-2988.92 694.7,-2988.92 689.29,-2983.51 689.29,-2978.1 689.29,-2978.1 689.29,-2967.28 689.29,-2967.28 689.29,-2961.87 694.7,-2956.46 700.11,-2956.46 700.11,-2956.46 753.89,-2956.46 753.89,-2956.46 759.3,-2956.46 764.71,-2961.87 764.71,-2967.28 764.71,-2967.28 764.71,-2978.1 764.71,-2978.1 764.71,-2983.51 759.3,-2988.92 753.89,-2988.92" class="f-tra s-tra"/>
-<text xml:space="preserve" text-anchor="middle" x="727" y="-2973.41" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">provgate</text>
-<text xml:space="preserve" text-anchor="middle" x="727" y="-2963.66" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">hourly delta</text>
+<path stroke-width="1.3" d="M749.89,-3079.67C749.89,-3079.67 698.11,-3079.67 698.11,-3079.67 692.2,-3079.67 686.29,-3073.76 686.29,-3067.85 686.29,-3067.85 686.29,-3056.03 686.29,-3056.03 686.29,-3050.12 692.2,-3044.21 698.11,-3044.21 698.11,-3044.21 749.89,-3044.21 749.89,-3044.21 755.8,-3044.21 761.71,-3050.12 761.71,-3056.03 761.71,-3056.03 761.71,-3067.85 761.71,-3067.85 761.71,-3073.76 755.8,-3079.67 749.89,-3079.67" class="f-tra s-tra"/>
+<text xml:space="preserve" text-anchor="middle" x="724" y="-3064.16" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">provgate</text>
+<text xml:space="preserve" text-anchor="middle" x="724" y="-3052.91" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">hourly delta</text>
 </g>
 
 <g id="edge3" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M700.86,-2955.95C664.96,-2934.33 600.77,-2895.67 564.96,-2874.11" class="s-edge"/>
-<polygon stroke-width="1.15" points="566.33,-2872.48 560.11,-2871.18 564.17,-2876.08 566.33,-2872.48" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.15" d="M696.26,-3043.79C659.82,-3021.26 596.34,-2982.02 561.21,-2960.3" class="s-edge"/>
+<polygon stroke-width="1.15" points="562.68,-2958.74 556.47,-2957.37 560.47,-2962.31 562.68,-2958.74" class="a-edge s-edge"/>
 </g>
 
 <g id="node5" class="node">
 <title>hasmeta</title>
-<path stroke-width="1.3" d="M527.63,-2764.41C527.63,-2764.41 459.32,-2741.45 459.32,-2741.45 453.63,-2739.54 453.63,-2735.72 459.32,-2733.81 459.32,-2733.81 527.63,-2710.85 527.63,-2710.85 533.31,-2708.94 544.69,-2708.94 550.37,-2710.85 550.37,-2710.85 618.68,-2733.81 618.68,-2733.81 624.37,-2735.72 624.37,-2739.54 618.68,-2741.45 618.68,-2741.45 550.37,-2764.41 550.37,-2764.41 544.69,-2766.32 533.31,-2766.32 527.63,-2764.41" class="f-panel s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="539" y="-2738.83" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">is this actually a</text>
-<text xml:space="preserve" text-anchor="middle" x="539" y="-2729.08" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">Gradescope export?</text>
+<path stroke-width="1.3" d="M524.6,-2850.72C524.6,-2850.72 454.6,-2827.64 454.6,-2827.64 448.91,-2825.76 448.91,-2822 454.6,-2820.12 454.6,-2820.12 524.6,-2797.04 524.6,-2797.04 530.3,-2795.16 541.7,-2795.16 547.4,-2797.04 547.4,-2797.04 617.4,-2820.12 617.4,-2820.12 623.09,-2822 623.09,-2825.76 617.4,-2827.64 617.4,-2827.64 547.4,-2850.72 547.4,-2850.72 541.7,-2852.6 530.3,-2852.6 524.6,-2850.72" class="f-panel s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="536" y="-2825.83" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">is this actually a</text>
+<text xml:space="preserve" text-anchor="middle" x="536" y="-2815.33" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">Gradescope export?</text>
 </g>
 
 <g id="edge4" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M539,-2844.74C539,-2828.88 539,-2799.84 539,-2776.15" class="s-edge"/>
-<polygon stroke-width="1.15" points="541.1,-2776.41 539,-2770.41 536.9,-2776.41 541.1,-2776.41" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.15" d="M536,-2930.99C536,-2915.13 536,-2886.09 536,-2862.4" class="s-edge"/>
+<polygon stroke-width="1.15" points="538.1,-2862.66 536,-2856.66 533.9,-2862.66 538.1,-2862.66" class="a-edge s-edge"/>
 </g>
 
 <g id="node6" class="node">
 <title>scope</title>
-<path stroke-width="1.3" d="M529.84,-2622.03C529.84,-2622.03 278.16,-2622.03 278.16,-2622.03 272.16,-2622.03 266.16,-2616.03 266.16,-2610.03 266.16,-2610.03 266.16,-2533.32 266.16,-2533.32 266.16,-2527.32 272.16,-2521.32 278.16,-2521.32 278.16,-2521.32 529.84,-2521.32 529.84,-2521.32 535.84,-2521.32 541.84,-2527.32 541.84,-2533.32 541.84,-2533.32 541.84,-2610.03 541.84,-2610.03 541.84,-2616.03 535.84,-2622.03 529.84,-2622.03" class="f-tra s-tra"/>
-<text xml:space="preserve" text-anchor="middle" x="404" y="-2607" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">declared submission type — one per BATCH</text>
-<text xml:space="preserve" text-anchor="middle" x="404" y="-2597.25" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">self_identifying · bundle_zip · repo_whole · repo_scoped.</text>
-<text xml:space="preserve" text-anchor="middle" x="404" y="-2587.5" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">The assignment&#39;s persisted default, or a per&#45;request</text>
-<text xml:space="preserve" text-anchor="middle" x="404" y="-2577.75" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">override on ANY of the three upload routes.</text>
-<text xml:space="preserve" text-anchor="middle" x="404" y="-2568" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">An archive is REPO&#45;SHAPED iff a non&#45;junk entry sits under</text>
-<text xml:space="preserve" text-anchor="middle" x="404" y="-2558.25" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">a .provenance/ directory — decided from entry NAMES alone,</text>
-<text xml:space="preserve" text-anchor="middle" x="404" y="-2548.5" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">which a flat sealed bundle can never satisfy, so its staged</text>
-<text xml:space="preserve" text-anchor="middle" x="404" y="-2538.75" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">bytes (and therefore its dedup key) are unchanged</text>
-<text xml:space="preserve" text-anchor="middle" x="404" y="-2529" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">by construction.</text>
+<path stroke-width="1.3" d="M528.84,-2707.53C528.84,-2707.53 277.16,-2707.53 277.16,-2707.53 271.16,-2707.53 265.16,-2701.53 265.16,-2695.53 265.16,-2695.53 265.16,-2612.07 265.16,-2612.07 265.16,-2606.07 271.16,-2600.07 277.16,-2600.07 277.16,-2600.07 528.84,-2600.07 528.84,-2600.07 534.84,-2600.07 540.84,-2606.07 540.84,-2612.07 540.84,-2612.07 540.84,-2695.53 540.84,-2695.53 540.84,-2701.53 534.84,-2707.53 528.84,-2707.53" class="f-tra s-tra"/>
+<text xml:space="preserve" text-anchor="middle" x="403" y="-2692.5" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">declared submission type — one per BATCH</text>
+<text xml:space="preserve" text-anchor="middle" x="403" y="-2682" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">self_identifying · bundle_zip · repo_whole · repo_scoped.</text>
+<text xml:space="preserve" text-anchor="middle" x="403" y="-2671.5" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">The assignment&#39;s persisted default, or a per&#45;request</text>
+<text xml:space="preserve" text-anchor="middle" x="403" y="-2661" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">override on ANY of the three upload routes.</text>
+<text xml:space="preserve" text-anchor="middle" x="403" y="-2650.5" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">An archive is REPO&#45;SHAPED iff a non&#45;junk entry sits under</text>
+<text xml:space="preserve" text-anchor="middle" x="403" y="-2640" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">a .provenance/ directory — decided from entry NAMES alone,</text>
+<text xml:space="preserve" text-anchor="middle" x="403" y="-2629.5" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">which a flat sealed bundle can never satisfy, so its staged</text>
+<text xml:space="preserve" text-anchor="middle" x="403" y="-2619" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">bytes (and therefore its dedup key) are unchanged</text>
+<text xml:space="preserve" text-anchor="middle" x="403" y="-2608.5" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">by construction.</text>
 </g>
 
 <g id="edge6" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M519.66,-2713.14C501.48,-2691.06 473.57,-2657.16 449.72,-2628.2" class="s-srv"/>
-<polygon stroke-width="1.15" points="451.55,-2627.12 446.12,-2623.83 448.31,-2629.79 451.55,-2627.12" class="a-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="485.58" y="-2661.24" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">yes</text>
+<path fill="none" stroke-width="1.15" d="M517.23,-2799.15C499.71,-2777.01 472.84,-2743.06 449.57,-2713.65" class="s-srv"/>
+<polygon stroke-width="1.15" points="451.42,-2712.6 446.05,-2709.2 448.12,-2715.21 451.42,-2712.6" class="a-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="487.41" y="-2747.49" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">yes</text>
 </g>
 
 <g id="node10" class="node">
 <title>pfail</title>
-<path stroke-width="1.3" d="M626.59,-2091.01C626.59,-2091.01 499.42,-2091.01 499.42,-2091.01 493.42,-2091.01 487.42,-2085.01 487.42,-2079.01 487.42,-2079.01 487.42,-2060.8 487.42,-2060.8 487.42,-2054.8 493.42,-2048.8 499.42,-2048.8 499.42,-2048.8 626.59,-2048.8 626.59,-2048.8 632.59,-2048.8 638.59,-2054.8 638.59,-2060.8 638.59,-2060.8 638.59,-2079.01 638.59,-2079.01 638.59,-2085.01 632.59,-2091.01 626.59,-2091.01" class="f-bad s-bad"/>
-<text xml:space="preserve" text-anchor="middle" x="563" y="-2075.98" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">invalid_manifest / unparseable</text>
-<text xml:space="preserve" text-anchor="middle" x="563" y="-2066.23" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">recorded on the job, not fatal</text>
-<text xml:space="preserve" text-anchor="middle" x="563" y="-2056.48" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">to the rest of the export</text>
+<path stroke-width="1.3" d="M625.59,-2158.13C625.59,-2158.13 498.42,-2158.13 498.42,-2158.13 492.42,-2158.13 486.42,-2152.13 486.42,-2146.13 486.42,-2146.13 486.42,-2125.67 486.42,-2125.67 486.42,-2119.67 492.42,-2113.67 498.42,-2113.67 498.42,-2113.67 625.59,-2113.67 625.59,-2113.67 631.59,-2113.67 637.59,-2119.67 637.59,-2125.67 637.59,-2125.67 637.59,-2146.13 637.59,-2146.13 637.59,-2152.13 631.59,-2158.13 625.59,-2158.13" class="f-bad s-bad"/>
+<text xml:space="preserve" text-anchor="middle" x="562" y="-2143.1" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">invalid_manifest / unparseable</text>
+<text xml:space="preserve" text-anchor="middle" x="562" y="-2132.6" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">recorded on the job, not fatal</text>
+<text xml:space="preserve" text-anchor="middle" x="562" y="-2122.1" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">to the rest of the export</text>
 </g>
 
 <g id="edge5" class="edge">
 
-<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M558.23,-2712.99C581.04,-2682.51 616,-2626.92 616,-2572.68 616,-2572.68 616,-2572.68 616,-2224.13 616,-2178 594.29,-2128.15 578.65,-2098.23" class="s-bad"/>
-<polygon stroke-width="1.15" points="580.52,-2097.28 575.85,-2092.97 576.82,-2099.25 580.52,-2097.28" class="a-bad s-bad"/>
-<text xml:space="preserve" text-anchor="middle" x="645.62" y="-2360.55" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">no — clear error</text>
+<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M555.33,-2799.19C578.71,-2768.06 615,-2710.74 615,-2654.8 615,-2654.8 615,-2654.8 615,-2292.38 615,-2245.98 593.59,-2195.76 577.99,-2165.32" class="s-bad"/>
+<polygon stroke-width="1.15" points="580.01,-2164.64 575.37,-2160.3 576.29,-2166.59 580.01,-2164.64" class="a-bad s-bad"/>
+<text xml:space="preserve" text-anchor="middle" x="644.62" y="-2433.68" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">no — clear error</text>
 </g>
 
 <g id="node7" class="node">
 <title>fanout</title>
-<polygon stroke-width="1.3" points="223.17,-2375.14 15.53,-2375.14 15.53,-2352.54 223.17,-2352.54 234.47,-2363.84 223.17,-2375.14" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="125" y="-2364.57" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">fan out — one job per scope × submitter</text>
-<text xml:space="preserve" text-anchor="middle" x="125" y="-2354.82" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">pg&#45;boss, bounded concurrency, cancellable</text>
+<polygon stroke-width="1.3" points="222.47,-2449.04 15.53,-2449.04 15.53,-2424.14 222.47,-2424.14 234.47,-2436.59 222.47,-2449.04" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="125" y="-2438.82" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">fan out — one job per scope × submitter</text>
+<text xml:space="preserve" text-anchor="middle" x="125" y="-2427.57" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">pg&#45;boss, bounded concurrency, cancellable</text>
 </g>
 
 <g id="edge7" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M312.02,-2520.68C292.79,-2509.13 272.98,-2496.37 255.25,-2483.32 214.05,-2452.99 171.06,-2411.69 146.22,-2386.72" class="s-tra"/>
-<polygon stroke-width="1.15" points="147.84,-2385.37 142.13,-2382.58 144.86,-2388.32 147.84,-2385.37" class="a-tra s-tra"/>
-<text xml:space="preserve" text-anchor="middle" x="324.62" y="-2471.03" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">a scope is SEALED by either shape —</text>
-<text xml:space="preserve" text-anchor="middle" x="324.62" y="-2462.03" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">manifest.json, or the per&#45;session rolling</text>
-<text xml:space="preserve" text-anchor="middle" x="324.62" y="-2453.03" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">manifest a git submission&#39;s only seal</text>
+<path fill="none" stroke-width="1.15" d="M308.48,-2599.44C290,-2587.83 271.13,-2575.1 254.25,-2562.07 213.2,-2530.4 170.9,-2487.3 146.33,-2461.02" class="s-tra"/>
+<polygon stroke-width="1.15" points="147.87,-2459.59 142.25,-2456.63 144.79,-2462.45 147.87,-2459.59" class="a-tra s-tra"/>
+<text xml:space="preserve" text-anchor="middle" x="323.62" y="-2549.41" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">a scope is SEALED by either shape —</text>
+<text xml:space="preserve" text-anchor="middle" x="323.62" y="-2539.66" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">manifest.json, or the per&#45;session rolling</text>
+<text xml:space="preserve" text-anchor="middle" x="323.62" y="-2529.91" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">manifest a git submission&#39;s only seal</text>
 </g>
 
 <g id="node8" class="node">
 <title>skiplist</title>
-<path stroke-width="1.3" d="M518.21,-2409.32C518.21,-2409.32 289.79,-2409.32 289.79,-2409.32 283.79,-2409.32 277.79,-2403.32 277.79,-2397.32 277.79,-2397.32 277.79,-2330.36 277.79,-2330.36 277.79,-2324.36 283.79,-2318.36 289.79,-2318.36 289.79,-2318.36 518.21,-2318.36 518.21,-2318.36 524.21,-2318.36 530.21,-2324.36 530.21,-2330.36 530.21,-2330.36 530.21,-2397.32 530.21,-2397.32 530.21,-2403.32 524.21,-2409.32 518.21,-2409.32" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="404" y="-2394.29" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">ingest_jobs.skipped</text>
-<text xml:space="preserve" text-anchor="middle" x="404" y="-2384.54" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">no_seal · scope_excluded · ambiguous_scope ·</text>
-<text xml:space="preserve" text-anchor="middle" x="404" y="-2374.79" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">submission_type_mismatch. A skipped scope has NO</text>
-<text xml:space="preserve" text-anchor="middle" x="404" y="-2365.04" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">ingest_files row — that is what being skipped means —</text>
-<text xml:space="preserve" text-anchor="middle" x="404" y="-2355.29" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">so the job summary, which counts rows, cannot report it.</text>
-<text xml:space="preserve" text-anchor="middle" x="404" y="-2345.54" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">Nullable with NO default: null = resolution unfinished,</text>
-<text xml:space="preserve" text-anchor="middle" x="404" y="-2335.79" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">[] = finished and skipped nothing. Collapsing those two</text>
-<text xml:space="preserve" text-anchor="middle" x="404" y="-2326.04" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">is how a heterogeneous batch read as clean.</text>
+<path stroke-width="1.3" d="M516.84,-2485.07C516.84,-2485.07 289.17,-2485.07 289.17,-2485.07 283.17,-2485.07 277.17,-2479.07 277.17,-2473.07 277.17,-2473.07 277.17,-2400.11 277.17,-2400.11 277.17,-2394.11 283.17,-2388.11 289.17,-2388.11 289.17,-2388.11 516.84,-2388.11 516.84,-2388.11 522.84,-2388.11 528.84,-2394.11 528.84,-2400.11 528.84,-2400.11 528.84,-2473.07 528.84,-2473.07 528.84,-2479.07 522.84,-2485.07 516.84,-2485.07" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="403" y="-2470.04" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">ingest_jobs.skipped</text>
+<text xml:space="preserve" text-anchor="middle" x="403" y="-2459.54" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">no_seal · scope_excluded · ambiguous_scope ·</text>
+<text xml:space="preserve" text-anchor="middle" x="403" y="-2449.04" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">submission_type_mismatch. A skipped scope has NO</text>
+<text xml:space="preserve" text-anchor="middle" x="403" y="-2438.54" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">ingest_files row — that is what being skipped means —</text>
+<text xml:space="preserve" text-anchor="middle" x="403" y="-2428.04" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">so the job summary, which counts rows, cannot report it.</text>
+<text xml:space="preserve" text-anchor="middle" x="403" y="-2417.54" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">Nullable with NO default: null = resolution unfinished,</text>
+<text xml:space="preserve" text-anchor="middle" x="403" y="-2407.04" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">[] = finished and skipped nothing. Collapsing those two</text>
+<text xml:space="preserve" text-anchor="middle" x="403" y="-2396.54" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">is how a heterogeneous batch read as clean.</text>
 </g>
 
 <g id="edge8" class="edge">
 
-<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M404,-2520.85C404,-2489.46 404,-2448.99 404,-2417.14" class="s-rec"/>
-<polygon stroke-width="1.15" points="406.1,-2417.39 404,-2411.39 401.9,-2417.39 406.1,-2417.39" class="a-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="486.12" y="-2475.53" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">a scope the declaration refuses.</text>
-<text xml:space="preserve" text-anchor="middle" x="486.12" y="-2466.53" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">Per SUBMISSION, never per batch: staging is</text>
-<text xml:space="preserve" text-anchor="middle" x="486.12" y="-2457.53" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">incremental with no transaction spanning it,</text>
-<text xml:space="preserve" text-anchor="middle" x="486.12" y="-2448.53" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">so aborting would strand a half&#45;ingested one</text>
+<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M403,-2599.6C403,-2567.22 403,-2525.92 403,-2493.12" class="s-rec"/>
+<polygon stroke-width="1.15" points="405.1,-2493.15 403,-2487.15 400.9,-2493.15 405.1,-2493.15" class="a-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="485.12" y="-2554.28" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">a scope the declaration refuses.</text>
+<text xml:space="preserve" text-anchor="middle" x="485.12" y="-2544.53" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">Per SUBMISSION, never per batch: staging is</text>
+<text xml:space="preserve" text-anchor="middle" x="485.12" y="-2534.78" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">incremental with no transaction spanning it,</text>
+<text xml:space="preserve" text-anchor="middle" x="485.12" y="-2525.03" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">so aborting would strand a half&#45;ingested one</text>
 </g>
 
 <g id="node9" class="node">
 <title>pbun</title>
-<path stroke-width="1.3" d="M561.01,-2241.36C561.01,-2241.36 462.99,-2241.36 462.99,-2241.36 457.58,-2241.36 452.17,-2235.95 452.17,-2230.54 452.17,-2230.54 452.17,-2219.72 452.17,-2219.72 452.17,-2214.31 457.58,-2208.9 462.99,-2208.9 462.99,-2208.9 561.01,-2208.9 561.01,-2208.9 566.43,-2208.9 571.84,-2214.31 571.84,-2219.72 571.84,-2219.72 571.84,-2230.54 571.84,-2230.54 571.84,-2235.95 566.43,-2241.36 561.01,-2241.36" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="512" y="-2225.86" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">parse bundle</text>
-<text xml:space="preserve" text-anchor="middle" x="512" y="-2216.11" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">manifest + every .slog</text>
+<path stroke-width="1.3" d="M559.01,-2311.11C559.01,-2311.11 462.99,-2311.11 462.99,-2311.11 457.08,-2311.11 451.17,-2305.2 451.17,-2299.29 451.17,-2299.29 451.17,-2287.47 451.17,-2287.47 451.17,-2281.56 457.08,-2275.65 462.99,-2275.65 462.99,-2275.65 559.01,-2275.65 559.01,-2275.65 564.93,-2275.65 570.84,-2281.56 570.84,-2287.47 570.84,-2287.47 570.84,-2299.29 570.84,-2299.29 570.84,-2305.2 564.93,-2311.11 559.01,-2311.11" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="511" y="-2295.61" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">parse bundle</text>
+<text xml:space="preserve" text-anchor="middle" x="511" y="-2284.36" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">manifest + every .slog</text>
 </g>
 
 <g id="edge9" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M171.68,-2346.35C244.42,-2320.65 384.31,-2271.24 460.12,-2244.46" class="s-edge"/>
-<polygon stroke-width="1.15" points="460.65,-2246.5 465.61,-2242.52 459.25,-2242.54 460.65,-2246.5" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.15" d="M174.28,-2417.56C246.64,-2391.09 381.17,-2341.87 456.43,-2314.34" class="s-edge"/>
+<polygon stroke-width="1.15" points="456.98,-2316.38 461.89,-2312.35 455.53,-2312.43 456.98,-2316.38" class="a-edge s-edge"/>
 </g>
 
 <g id="edge10" class="edge">
 
-<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M517.27,-2208.31C525.87,-2182.47 543.03,-2130.89 553.72,-2098.79" class="s-bad"/>
-<polygon stroke-width="1.15" points="555.7,-2099.48 555.6,-2093.13 551.72,-2098.16 555.7,-2099.48" class="a-bad s-bad"/>
-<text xml:space="preserve" text-anchor="middle" x="550.56" y="-2163.11" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">malformed</text>
+<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M516.65,-2275.15C525.3,-2248.8 541.9,-2198.17 552.44,-2166.04" class="s-bad"/>
+<polygon stroke-width="1.15" points="554.43,-2166.7 554.31,-2160.35 550.44,-2165.39 554.43,-2166.7" class="a-bad s-bad"/>
+<text xml:space="preserve" text-anchor="middle" x="551.06" y="-2229.86" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">malformed</text>
 </g>
 
 <g id="node11" class="node">
 <title>dd</title>
-<path stroke-width="1.3" d="M852.6,-2120.17C852.6,-2120.17 710.52,-2073.63 710.52,-2073.63 704.82,-2071.77 704.82,-2068.03 710.52,-2066.17 710.52,-2066.17 852.6,-2019.63 852.6,-2019.63 858.3,-2017.77 869.7,-2017.77 875.4,-2019.63 875.4,-2019.63 1017.48,-2066.17 1017.48,-2066.17 1023.18,-2068.03 1023.18,-2071.77 1017.48,-2073.63 1017.48,-2073.63 875.4,-2120.17 875.4,-2120.17 869.7,-2122.03 858.3,-2122.03 852.6,-2120.17" class="f-panel s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="864" y="-2080.85" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">already present?</text>
-<text xml:space="preserve" text-anchor="middle" x="864" y="-2071.1" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">The DECLARED GROUP is asked FIRST —</text>
-<text xml:space="preserve" text-anchor="middle" x="864" y="-2061.35" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">(semester_id, source_group_key), 0033 —</text>
-<text xml:space="preserve" text-anchor="middle" x="864" y="-2051.6" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">and only then (semester_id, blob_sha256).</text>
+<path stroke-width="1.3" d="M854.58,-2186.23C854.58,-2186.23 709.51,-2139.57 709.51,-2139.57 703.8,-2137.74 703.8,-2134.06 709.51,-2132.23 709.51,-2132.23 854.58,-2085.57 854.58,-2085.57 860.29,-2083.74 871.71,-2083.74 877.42,-2085.57 877.42,-2085.57 1022.49,-2132.23 1022.49,-2132.23 1028.2,-2134.06 1028.2,-2137.74 1022.49,-2139.57 1022.49,-2139.57 877.42,-2186.23 877.42,-2186.23 871.71,-2188.06 860.29,-2188.06 854.58,-2186.23" class="f-panel s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="866" y="-2148.35" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">already present?</text>
+<text xml:space="preserve" text-anchor="middle" x="866" y="-2137.85" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">The DECLARED GROUP is asked FIRST —</text>
+<text xml:space="preserve" text-anchor="middle" x="866" y="-2127.35" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">(semester_id, source_group_key), 0033 —</text>
+<text xml:space="preserve" text-anchor="middle" x="866" y="-2116.85" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">and only then (semester_id, blob_sha256).</text>
 </g>
 
 <g id="edge11" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M551.74,-2208.32C588.55,-2193.56 644.72,-2170.69 693,-2149.65 725.03,-2135.69 760.14,-2119.65 790.16,-2105.71" class="s-srv"/>
-<polygon stroke-width="1.15" points="790.75,-2107.76 795.3,-2103.32 788.97,-2103.95 790.75,-2107.76" class="a-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="675.95" y="-2163.11" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">parsed</text>
+<path fill="none" stroke-width="1.15" d="M553.98,-2275.05C590.78,-2260.09 645.09,-2237.71 692,-2217.15 724.86,-2202.75 760.91,-2186.24 791.64,-2171.96" class="s-srv"/>
+<polygon stroke-width="1.15" points="792.38,-2173.93 796.93,-2169.49 790.61,-2170.12 792.38,-2173.93" class="a-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="674.94" y="-2229.86" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">parsed</text>
 </g>
 
 <g id="node12" class="node">
 <title>ddskip</title>
-<path stroke-width="1.3" stroke-dasharray="5,2" d="M951.59,-1930.9C951.59,-1930.9 776.41,-1930.9 776.41,-1930.9 770.41,-1930.9 764.41,-1924.9 764.41,-1918.9 764.41,-1918.9 764.41,-1890.94 764.41,-1890.94 764.41,-1884.94 770.41,-1878.94 776.41,-1878.94 776.41,-1878.94 951.59,-1878.94 951.59,-1878.94 957.59,-1878.94 963.59,-1884.94 963.59,-1890.94 963.59,-1890.94 963.59,-1918.9 963.59,-1918.9 963.59,-1924.9 957.59,-1930.9 951.59,-1930.9" class="f-hum s-hum"/>
-<text xml:space="preserve" text-anchor="middle" x="864" y="-1915.87" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink2">skip</text>
-<text xml:space="preserve" text-anchor="middle" x="864" y="-1906.12" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink2">re&#45;sending an unchanged bundle is cheap</text>
-<text xml:space="preserve" text-anchor="middle" x="864" y="-1896.37" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink2">— this is what lets provgate treat its</text>
-<text xml:space="preserve" text-anchor="middle" x="864" y="-1886.62" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink2">watermark as an optimisation</text>
+<path stroke-width="1.3" stroke-dasharray="5,2" d="M953.59,-1996.15C953.59,-1996.15 778.41,-1996.15 778.41,-1996.15 772.41,-1996.15 766.41,-1990.15 766.41,-1984.15 766.41,-1984.15 766.41,-1953.19 766.41,-1953.19 766.41,-1947.19 772.41,-1941.19 778.41,-1941.19 778.41,-1941.19 953.59,-1941.19 953.59,-1941.19 959.59,-1941.19 965.59,-1947.19 965.59,-1953.19 965.59,-1953.19 965.59,-1984.15 965.59,-1984.15 965.59,-1990.15 959.59,-1996.15 953.59,-1996.15" class="f-hum s-hum"/>
+<text xml:space="preserve" text-anchor="middle" x="866" y="-1981.12" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink2">skip</text>
+<text xml:space="preserve" text-anchor="middle" x="866" y="-1970.62" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink2">re&#45;sending an unchanged bundle is cheap</text>
+<text xml:space="preserve" text-anchor="middle" x="866" y="-1960.12" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink2">— this is what lets provgate treat its</text>
+<text xml:space="preserve" text-anchor="middle" x="866" y="-1949.62" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink2">watermark as an optimisation</text>
 </g>
 
 <g id="edge12" class="edge">
 
-<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M864,-2015.53C864,-1990.4 864,-1961.19 864,-1939.25" class="s-hum"/>
-<polygon stroke-width="1.15" points="866.1,-1939.26 864,-1933.26 861.9,-1939.26 866.1,-1939.26" class="a-hum s-hum"/>
-<text xml:space="preserve" text-anchor="middle" x="870" y="-1970.11" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">yes</text>
+<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M866,-2081.25C866,-2055.97 866,-2026.53 866,-2004.25" class="s-hum"/>
+<polygon stroke-width="1.15" points="868.1,-2004.42 866,-1998.42 863.9,-2004.42 868.1,-2004.42" class="a-hum s-hum"/>
+<text xml:space="preserve" text-anchor="middle" x="872" y="-2036.11" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">yes</text>
 </g>
 
 <g id="node14" class="node">
 <title>roster</title>
-<path stroke-width="1.3" d="M1222.05,-1917.16C1222.05,-1917.16 1063.95,-1917.16 1063.95,-1917.16 1059.87,-1917.16 1055.79,-1913.08 1055.79,-1909 1055.79,-1909 1055.79,-1900.84 1055.79,-1900.84 1055.79,-1896.76 1059.87,-1892.68 1063.95,-1892.68 1063.95,-1892.68 1222.05,-1892.68 1222.05,-1892.68 1226.13,-1892.68 1230.21,-1896.76 1230.21,-1900.84 1230.21,-1900.84 1230.21,-1909 1230.21,-1909 1230.21,-1913.08 1226.13,-1917.16 1222.05,-1917.16" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="1143" y="-1900.77" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">upsert roster from export metadata</text>
+<path stroke-width="1.3" d="M1227.05,-1980.91C1227.05,-1980.91 1068.95,-1980.91 1068.95,-1980.91 1064.87,-1980.91 1060.79,-1976.83 1060.79,-1972.75 1060.79,-1972.75 1060.79,-1964.59 1060.79,-1964.59 1060.79,-1960.51 1064.87,-1956.43 1068.95,-1956.43 1068.95,-1956.43 1227.05,-1956.43 1227.05,-1956.43 1231.13,-1956.43 1235.21,-1960.51 1235.21,-1964.59 1235.21,-1964.59 1235.21,-1972.75 1235.21,-1972.75 1235.21,-1976.83 1231.13,-1980.91 1227.05,-1980.91" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="1148" y="-1965.27" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">upsert roster from export metadata</text>
 </g>
 
 <g id="edge14" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M922.83,-2034.54C982.44,-1999.71 1071.99,-1947.4 1116.26,-1921.54" class="s-srv"/>
-<polygon stroke-width="1.15" points="1117.09,-1923.49 1121.21,-1918.65 1114.97,-1919.86 1117.09,-1923.49" class="a-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="1032.99" y="-1970.11" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">no</text>
+<path fill="none" stroke-width="1.15" d="M925.12,-2100.26C985.49,-2064.89 1076.51,-2011.56 1121.25,-1985.34" class="s-srv"/>
+<polygon stroke-width="1.15" points="1122.15,-1987.25 1126.26,-1982.41 1120.02,-1983.63 1122.15,-1987.25" class="a-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="1036.76" y="-2036.11" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">no</text>
 </g>
 
 <g id="node13" class="node">
 <title>ddrefresh</title>
-<path stroke-width="1.3" d="M981.96,-1784.94C981.96,-1784.94 746.04,-1784.94 746.04,-1784.94 740.04,-1784.94 734.04,-1778.94 734.04,-1772.94 734.04,-1772.94 734.04,-1715.73 734.04,-1715.73 734.04,-1709.73 740.04,-1703.73 746.04,-1703.73 746.04,-1703.73 981.96,-1703.73 981.96,-1703.73 987.96,-1703.73 993.96,-1709.73 993.96,-1715.73 993.96,-1715.73 993.96,-1772.94 993.96,-1772.94 993.96,-1778.94 987.96,-1784.94 981.96,-1784.94" class="f-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="864" y="-1769.91" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">REFRESH a pre&#45;shas row</text>
-<text xml:space="preserve" text-anchor="middle" x="864" y="-1760.16" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">only if the existing submission has no stored</text>
-<text xml:space="preserve" text-anchor="middle" x="864" y="-1750.41" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">submitted shas, and only once the upload is PROVEN the</text>
-<text xml:space="preserve" text-anchor="middle" x="864" y="-1740.66" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">same artifact: provenance entries byte&#45;identical to the</text>
-<text xml:space="preserve" text-anchor="middle" x="864" y="-1730.91" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">stored blob&#39;s (never the zip bytes). Then restore the</text>
-<text xml:space="preserve" text-anchor="middle" x="864" y="-1721.16" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">shas, re&#45;run validation + heuristics + score, write</text>
-<text xml:space="preserve" text-anchor="middle" x="864" y="-1711.41" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">an audit row and settle duplicate — one transaction</text>
+<path stroke-width="1.3" d="M983.96,-1845.69C983.96,-1845.69 748.04,-1845.69 748.04,-1845.69 742.04,-1845.69 736.04,-1839.69 736.04,-1833.69 736.04,-1833.69 736.04,-1771.23 736.04,-1771.23 736.04,-1765.23 742.04,-1759.23 748.04,-1759.23 748.04,-1759.23 983.96,-1759.23 983.96,-1759.23 989.96,-1759.23 995.96,-1765.23 995.96,-1771.23 995.96,-1771.23 995.96,-1833.69 995.96,-1833.69 995.96,-1839.69 989.96,-1845.69 983.96,-1845.69" class="f-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="866" y="-1830.66" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">REFRESH a pre&#45;shas row</text>
+<text xml:space="preserve" text-anchor="middle" x="866" y="-1820.16" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">only if the existing submission has no stored</text>
+<text xml:space="preserve" text-anchor="middle" x="866" y="-1809.66" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">submitted shas, and only once the upload is PROVEN the</text>
+<text xml:space="preserve" text-anchor="middle" x="866" y="-1799.16" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">same artifact: provenance entries byte&#45;identical to the</text>
+<text xml:space="preserve" text-anchor="middle" x="866" y="-1788.66" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">stored blob&#39;s (never the zip bytes). Then restore the</text>
+<text xml:space="preserve" text-anchor="middle" x="866" y="-1778.16" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">shas, re&#45;run validation + heuristics + score, write</text>
+<text xml:space="preserve" text-anchor="middle" x="866" y="-1767.66" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">an audit row and settle duplicate — one transaction</text>
 </g>
 
 <g id="edge13" class="edge">
 
-<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M864,-1878.44C864,-1855.47 864,-1821.1 864,-1793.03" class="s-fmt"/>
-<polygon stroke-width="1.15" points="866.1,-1793.04 864,-1787.04 861.9,-1793.04 866.1,-1793.04" class="a-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="914.62" y="-1833.15" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">re&#45;upload of an export</text>
-<text xml:space="preserve" text-anchor="middle" x="914.62" y="-1824.15" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">ingested before shas existed</text>
+<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M866,-1940.55C866,-1916.97 866,-1882.19 866,-1853.56" class="s-fmt"/>
+<polygon stroke-width="1.15" points="868.1,-1853.79 866,-1847.79 863.9,-1853.79 868.1,-1853.79" class="a-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="916.62" y="-1895.4" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">re&#45;upload of an export</text>
+<text xml:space="preserve" text-anchor="middle" x="916.62" y="-1885.65" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">ingested before shas existed</text>
 </g>
 
 <g id="node15" class="node">
 <title>match</title>
-<path stroke-width="1.3" d="M1134.67,-1772.78C1134.67,-1772.78 1064.46,-1748.29 1064.46,-1748.29 1058.8,-1746.31 1058.8,-1742.36 1064.46,-1740.38 1064.46,-1740.38 1134.67,-1715.89 1134.67,-1715.89 1140.33,-1713.91 1151.67,-1713.91 1157.33,-1715.89 1157.33,-1715.89 1227.54,-1740.38 1227.54,-1740.38 1233.2,-1742.36 1233.2,-1746.31 1227.54,-1748.29 1227.54,-1748.29 1157.33,-1772.78 1157.33,-1772.78 1151.67,-1774.76 1140.33,-1774.76 1134.67,-1772.78" class="f-panel s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="1146" y="-1745.54" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">does this bundle map</text>
-<text xml:space="preserve" text-anchor="middle" x="1146" y="-1735.79" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">to a roster entry?</text>
+<path stroke-width="1.3" d="M1140.65,-1830.96C1140.65,-1830.96 1068.97,-1806.36 1068.97,-1806.36 1063.3,-1804.41 1063.3,-1800.51 1068.97,-1798.56 1068.97,-1798.56 1140.65,-1773.96 1140.65,-1773.96 1146.33,-1772.01 1157.67,-1772.01 1163.35,-1773.96 1163.35,-1773.96 1235.03,-1798.56 1235.03,-1798.56 1240.7,-1800.51 1240.7,-1804.41 1235.03,-1806.36 1235.03,-1806.36 1163.35,-1830.96 1163.35,-1830.96 1157.67,-1832.91 1146.33,-1832.91 1140.65,-1830.96" class="f-panel s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="1152" y="-1804.41" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">does this bundle map</text>
+<text xml:space="preserve" text-anchor="middle" x="1152" y="-1793.91" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">to a roster entry?</text>
 </g>
 
 <g id="edge15" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M1143.22,-1892.26C1143.65,-1869.82 1144.59,-1819.73 1145.26,-1784.29" class="s-edge"/>
-<polygon stroke-width="1.15" points="1147.35,-1784.74 1145.37,-1778.7 1143.16,-1784.66 1147.35,-1784.74" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.15" d="M1148.29,-1955.86C1148.86,-1932.52 1150.15,-1879.54 1151.05,-1842.65" class="s-edge"/>
+<polygon stroke-width="1.15" points="1153.14,-1842.83 1151.19,-1836.78 1148.94,-1842.72 1153.14,-1842.83" class="a-edge s-edge"/>
 </g>
 
 <g id="node16" class="node">
 <title>unm</title>
-<path stroke-width="1.3" d="M1213.71,-1618.73C1213.71,-1618.73 1078.29,-1618.73 1078.29,-1618.73 1072.29,-1618.73 1066.29,-1612.73 1066.29,-1606.73 1066.29,-1606.73 1066.29,-1588.52 1066.29,-1588.52 1066.29,-1582.52 1072.29,-1576.52 1078.29,-1576.52 1078.29,-1576.52 1213.71,-1576.52 1213.71,-1576.52 1219.71,-1576.52 1225.71,-1582.52 1225.71,-1588.52 1225.71,-1588.52 1225.71,-1606.73 1225.71,-1606.73 1225.71,-1612.73 1219.71,-1618.73 1213.71,-1618.73" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="1146" y="-1603.7" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">unmatched queue</text>
-<text xml:space="preserve" text-anchor="middle" x="1146" y="-1593.95" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">surfaced in its own triage view —</text>
-<text xml:space="preserve" text-anchor="middle" x="1146" y="-1584.2" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">never silently dropped</text>
+<path stroke-width="1.3" d="M1219.71,-1673.48C1219.71,-1673.48 1084.29,-1673.48 1084.29,-1673.48 1078.29,-1673.48 1072.29,-1667.48 1072.29,-1661.48 1072.29,-1661.48 1072.29,-1641.02 1072.29,-1641.02 1072.29,-1635.02 1078.29,-1629.02 1084.29,-1629.02 1084.29,-1629.02 1219.71,-1629.02 1219.71,-1629.02 1225.71,-1629.02 1231.71,-1635.02 1231.71,-1641.02 1231.71,-1641.02 1231.71,-1661.48 1231.71,-1661.48 1231.71,-1667.48 1225.71,-1673.48 1219.71,-1673.48" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="1152" y="-1658.45" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">unmatched queue</text>
+<text xml:space="preserve" text-anchor="middle" x="1152" y="-1647.95" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">surfaced in its own triage view —</text>
+<text xml:space="preserve" text-anchor="middle" x="1152" y="-1637.45" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">never silently dropped</text>
 </g>
 
 <g id="edge16" class="edge">
 
-<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M1146,-1711.58C1146,-1686.2 1146,-1650.98 1146,-1626.64" class="s-rec"/>
-<polygon stroke-width="1.15" points="1148.1,-1626.89 1146,-1620.89 1143.9,-1626.89 1148.1,-1626.89" class="a-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="1150.5" y="-1657.94" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">no</text>
+<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M1152,-1769.45C1152,-1743.38 1152,-1706.86 1152,-1681.55" class="s-rec"/>
+<polygon stroke-width="1.15" points="1154.1,-1681.82 1152,-1675.82 1149.9,-1681.82 1154.1,-1681.82" class="a-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="1156.5" y="-1713.44" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">no</text>
 </g>
 
 <g id="node17" class="node">
 <title>stats</title>
-<path stroke-width="1.3" d="M1385.92,-1609.87C1385.92,-1609.87 1308.08,-1609.87 1308.08,-1609.87 1303.99,-1609.87 1299.91,-1605.79 1299.91,-1601.71 1299.91,-1601.71 1299.91,-1593.55 1299.91,-1593.55 1299.91,-1589.47 1303.99,-1585.39 1308.08,-1585.39 1308.08,-1585.39 1385.92,-1585.39 1385.92,-1585.39 1390.01,-1585.39 1394.09,-1589.47 1394.09,-1593.55 1394.09,-1593.55 1394.09,-1601.71 1394.09,-1601.71 1394.09,-1605.79 1390.01,-1609.87 1385.92,-1609.87" class="f-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="1347" y="-1593.48" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">per&#45;file statistics</text>
+<path stroke-width="1.3" d="M1394.3,-1663.49C1394.3,-1663.49 1315.7,-1663.49 1315.7,-1663.49 1311.62,-1663.49 1307.54,-1659.41 1307.54,-1655.33 1307.54,-1655.33 1307.54,-1647.17 1307.54,-1647.17 1307.54,-1643.09 1311.62,-1639.01 1315.7,-1639.01 1315.7,-1639.01 1394.3,-1639.01 1394.3,-1639.01 1398.38,-1639.01 1402.46,-1643.09 1402.46,-1647.17 1402.46,-1647.17 1402.46,-1655.33 1402.46,-1655.33 1402.46,-1659.41 1398.38,-1663.49 1394.3,-1663.49" class="f-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="1355" y="-1647.85" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">per&#45;file statistics</text>
 </g>
 
 <g id="edge17" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M1175.66,-1721.98C1216.23,-1692.77 1288.13,-1641.01 1324.54,-1614.79" class="s-srv"/>
-<polygon stroke-width="1.15" points="1325.44,-1616.74 1329.08,-1611.53 1322.98,-1613.33 1325.44,-1616.74" class="a-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="1270.5" y="-1657.94" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">yes</text>
+<path fill="none" stroke-width="1.15" d="M1181.52,-1779.76C1222.68,-1749.51 1296.39,-1695.33 1333.05,-1668.38" class="s-srv"/>
+<polygon stroke-width="1.15" points="1334.03,-1670.27 1337.62,-1665.02 1331.55,-1666.88 1334.03,-1670.27" class="a-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="1277.68" y="-1713.44" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">yes</text>
 </g>
 
 <g id="node18" class="node">
 <title>val</title>
-<path stroke-width="1.3" d="M1481.34,-1499.52C1481.34,-1499.52 1274.66,-1499.52 1274.66,-1499.52 1268.66,-1499.52 1262.66,-1493.52 1262.66,-1487.52 1262.66,-1487.52 1262.66,-1438.56 1262.66,-1438.56 1262.66,-1432.56 1268.66,-1426.56 1274.66,-1426.56 1274.66,-1426.56 1481.34,-1426.56 1481.34,-1426.56 1487.34,-1426.56 1493.34,-1432.56 1493.34,-1438.56 1493.34,-1438.56 1493.34,-1487.52 1493.34,-1487.52 1493.34,-1493.52 1487.34,-1499.52 1481.34,-1499.52" class="f-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-1484.02" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">8 validation checks</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-1474.27" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">check 2 walks the trust chain against the</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-1464.52" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">configured ROOT public key — unset ⇒ skipped</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-1453.27" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">check 8 needs the submitted bytes —</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-1443.52" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">and records their sha256s, so a later</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-1433.77" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">re&#45;run on the stripped blob agrees</text>
+<path stroke-width="1.3" d="M1496.46,-1552.02C1496.46,-1552.02 1281.54,-1552.02 1281.54,-1552.02 1275.54,-1552.02 1269.54,-1546.02 1269.54,-1540.02 1269.54,-1540.02 1269.54,-1483.56 1269.54,-1483.56 1269.54,-1477.56 1275.54,-1471.56 1281.54,-1471.56 1281.54,-1471.56 1496.46,-1471.56 1496.46,-1471.56 1502.46,-1471.56 1508.46,-1477.56 1508.46,-1483.56 1508.46,-1483.56 1508.46,-1540.02 1508.46,-1540.02 1508.46,-1546.02 1502.46,-1552.02 1496.46,-1552.02" class="f-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1536.52" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">8 validation checks</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1525.27" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">check 2 walks the trust chain against the</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1514.02" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">configured ROOT public key — unset ⇒ skipped</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1502.77" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">check 8 needs the submitted bytes —</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1491.52" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">and records their sha256s, so a later</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1480.27" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">re&#45;run on the stripped blob agrees</text>
 </g>
 
 <g id="edge18" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M1349.75,-1584.86C1353.77,-1567.65 1361.47,-1534.73 1367.82,-1507.59" class="s-edge"/>
-<polygon stroke-width="1.15" points="1369.85,-1508.12 1369.17,-1501.8 1365.76,-1507.16 1369.85,-1508.12" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.15" d="M1357.9,-1638.53C1362.17,-1621.25 1370.41,-1587.94 1377.33,-1559.95" class="s-edge"/>
+<polygon stroke-width="1.15" points="1379.34,-1560.61 1378.74,-1554.28 1375.26,-1559.6 1379.34,-1560.61" class="a-edge s-edge"/>
 </g>
 
 <g id="node19" class="node">
 <title>heur</title>
-<path stroke-width="1.3" d="M1440.52,-1349.56C1440.52,-1349.56 1315.48,-1349.56 1315.48,-1349.56 1310.08,-1349.56 1304.66,-1344.15 1304.66,-1338.74 1304.66,-1338.74 1304.66,-1327.92 1304.66,-1327.92 1304.66,-1322.51 1310.08,-1317.1 1315.48,-1317.1 1315.48,-1317.1 1440.52,-1317.1 1440.52,-1317.1 1445.92,-1317.1 1451.34,-1322.51 1451.34,-1327.92 1451.34,-1327.92 1451.34,-1338.74 1451.34,-1338.74 1451.34,-1344.15 1445.92,-1349.56 1440.52,-1349.56" class="f-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-1334.06" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">18 heuristics + integrity flags</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-1324.31" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">lifted from failed checks</text>
+<path stroke-width="1.3" d="M1450.89,-1394.56C1450.89,-1394.56 1327.11,-1394.56 1327.11,-1394.56 1321.2,-1394.56 1315.29,-1388.65 1315.29,-1382.74 1315.29,-1382.74 1315.29,-1370.92 1315.29,-1370.92 1315.29,-1365.01 1321.2,-1359.1 1327.11,-1359.1 1327.11,-1359.1 1450.89,-1359.1 1450.89,-1359.1 1456.8,-1359.1 1462.71,-1365.01 1462.71,-1370.92 1462.71,-1370.92 1462.71,-1382.74 1462.71,-1382.74 1462.71,-1388.65 1456.8,-1394.56 1450.89,-1394.56" class="f-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1379.06" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">18 heuristics + integrity flags</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1367.81" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">lifted from failed checks</text>
 </g>
 
 <g id="edge19" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M1378,-1426.13C1378,-1404.18 1378,-1376.74 1378,-1357.61" class="s-edge"/>
-<polygon stroke-width="1.15" points="1380.1,-1357.7 1378,-1351.7 1375.9,-1357.7 1380.1,-1357.7" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.15" d="M1389,-1471.26C1389,-1448.92 1389,-1421.7 1389,-1402.41" class="s-edge"/>
+<polygon stroke-width="1.15" points="1391.1,-1402.67 1389,-1396.67 1386.9,-1402.67 1391.1,-1402.67" class="a-edge s-edge"/>
 </g>
 
 <g id="node26" class="node">
 <title>lock</title>
-<path stroke-width="1.3" d="M1497.46,-1232.1C1497.46,-1232.1 1258.54,-1232.1 1258.54,-1232.1 1252.54,-1232.1 1246.54,-1226.1 1246.54,-1220.1 1246.54,-1220.1 1246.54,-1143.39 1246.54,-1143.39 1246.54,-1137.39 1252.54,-1131.39 1258.54,-1131.39 1258.54,-1131.39 1497.46,-1131.39 1497.46,-1131.39 1503.46,-1131.39 1509.46,-1137.39 1509.46,-1143.39 1509.46,-1143.39 1509.46,-1220.1 1509.46,-1220.1 1509.46,-1226.1 1503.46,-1232.1 1497.46,-1232.1" class="f-bad s-bad"/>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-1217.07" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">pg_advisory_xact_lock — TWO of them</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-1207.32" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">(semester_id, blob_sha256), then, for a grouped file only,</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-1197.57" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">(semester_id, &#39;group:&#39; + source_group_key). Always in that</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-1187.82" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">order, so two writers can never hold them crosswise and</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-1178.07" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">deadlock; a file with no group key takes exactly one.</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-1168.32" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">Two co&#45;submitters carry byte&#45;identical bundles, so both</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-1158.57" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">cleared dedup before either committed and both created a</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-1148.82" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">submission. Serial execution looked perfect; only</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-1139.07" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">concurrency reinstated the fan&#45;out.</text>
+<path stroke-width="1.3" d="M1508.46,-1273.35C1508.46,-1273.35 1269.54,-1273.35 1269.54,-1273.35 1263.54,-1273.35 1257.54,-1267.35 1257.54,-1261.35 1257.54,-1261.35 1257.54,-1177.89 1257.54,-1177.89 1257.54,-1171.89 1263.54,-1165.89 1269.54,-1165.89 1269.54,-1165.89 1508.46,-1165.89 1508.46,-1165.89 1514.46,-1165.89 1520.46,-1171.89 1520.46,-1177.89 1520.46,-1177.89 1520.46,-1261.35 1520.46,-1261.35 1520.46,-1267.35 1514.46,-1273.35 1508.46,-1273.35" class="f-bad s-bad"/>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1258.32" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">pg_advisory_xact_lock — TWO of them</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1247.82" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">(semester_id, blob_sha256), then, for a grouped file only,</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1237.32" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">(semester_id, &#39;group:&#39; + source_group_key). Always in that</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1226.82" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">order, so two writers can never hold them crosswise and</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1216.32" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">deadlock; a file with no group key takes exactly one.</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1205.82" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">Two co&#45;submitters carry byte&#45;identical bundles, so both</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1195.32" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">cleared dedup before either committed and both created a</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1184.82" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">submission. Serial execution looked perfect; only</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1174.32" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">concurrency reinstated the fan&#45;out.</text>
 </g>
 
 <g id="edge20" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M1378,-1316.6C1378,-1298.5 1378,-1267.73 1378,-1240.25" class="s-srv"/>
-<polygon stroke-width="1.15" points="1380.1,-1240.34 1378,-1234.34 1375.9,-1240.34 1380.1,-1240.34" class="a-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="1414.75" y="-1271.31" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">all computation done</text>
+<path fill="none" stroke-width="1.15" d="M1389,-1358.63C1389,-1340.01 1389,-1309.27 1389,-1281.52" class="s-srv"/>
+<polygon stroke-width="1.15" points="1391.1,-1281.52 1389,-1275.52 1386.9,-1281.52 1391.1,-1281.52" class="a-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="1425.75" y="-1313.31" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">all computation done</text>
 </g>
 
 <g id="node20" class="node">
 <title>upa</title>
-<path stroke-width="1.3" d="M1479.84,-1028.39C1479.84,-1028.39 1276.16,-1028.39 1276.16,-1028.39 1270.16,-1028.39 1264.16,-1022.39 1264.16,-1016.39 1264.16,-1016.39 1264.16,-988.43 1264.16,-988.43 1264.16,-982.43 1270.16,-976.43 1276.16,-976.43 1276.16,-976.43 1479.84,-976.43 1479.84,-976.43 1485.84,-976.43 1491.84,-982.43 1491.84,-988.43 1491.84,-988.43 1491.84,-1016.39 1491.84,-1016.39 1491.84,-1022.39 1485.84,-1028.39 1479.84,-1028.39" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-1012.89" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">upsert assignment</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-1003.14" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">ON CONFLICT DO NOTHING RETURNING id,</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-993.39" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">falling back to SELECT — avoids a write</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-983.64" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">lock on the conflicting row</text>
+<path stroke-width="1.3" d="M1491.21,-1060.64C1491.21,-1060.64 1286.79,-1060.64 1286.79,-1060.64 1280.79,-1060.64 1274.79,-1054.64 1274.79,-1048.64 1274.79,-1048.64 1274.79,-1014.68 1274.79,-1014.68 1274.79,-1008.68 1280.79,-1002.68 1286.79,-1002.68 1286.79,-1002.68 1491.21,-1002.68 1491.21,-1002.68 1497.21,-1002.68 1503.21,-1008.68 1503.21,-1014.68 1503.21,-1014.68 1503.21,-1048.64 1503.21,-1048.64 1503.21,-1054.64 1497.21,-1060.64 1491.21,-1060.64" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1045.13" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">upsert assignment</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1033.88" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">ON CONFLICT DO NOTHING RETURNING id,</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1022.64" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">falling back to SELECT — avoids a write</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-1011.39" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">lock on the conflicting row</text>
 </g>
 
 <g id="node21" class="node">
 <title>ver</title>
-<path stroke-width="1.3" d="M1480.96,-899.43C1480.96,-899.43 1275.04,-899.43 1275.04,-899.43 1269.04,-899.43 1263.04,-893.43 1263.04,-887.43 1263.04,-887.43 1263.04,-869.22 1263.04,-869.22 1263.04,-863.22 1269.04,-857.22 1275.04,-857.22 1275.04,-857.22 1480.96,-857.22 1480.96,-857.22 1486.96,-857.22 1492.96,-863.22 1492.96,-869.22 1492.96,-869.22 1492.96,-887.43 1492.96,-887.43 1492.96,-893.43 1486.96,-899.43 1480.96,-899.43" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-883.93" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">allocate version_index</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-874.18" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">raw FOR UPDATE over the cohort&#39;s rows so two</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-864.43" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">workers cannot claim the same index</text>
+<path stroke-width="1.3" d="M1492.34,-925.68C1492.34,-925.68 1285.66,-925.68 1285.66,-925.68 1279.66,-925.68 1273.66,-919.68 1273.66,-913.68 1273.66,-913.68 1273.66,-890.97 1273.66,-890.97 1273.66,-884.97 1279.66,-878.97 1285.66,-878.97 1285.66,-878.97 1492.34,-878.97 1492.34,-878.97 1498.34,-878.97 1504.34,-884.97 1504.34,-890.97 1504.34,-890.97 1504.34,-913.68 1504.34,-913.68 1504.34,-919.68 1498.34,-925.68 1492.34,-925.68" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-910.18" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">allocate version_index</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-898.93" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">raw FOR UPDATE over the cohort&#39;s rows so two</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-887.68" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">workers cannot claim the same index</text>
 </g>
 
 <g id="edge22" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M1378,-975.82C1378,-955.85 1378,-928.15 1378,-907.54" class="s-edge"/>
-<polygon stroke-width="1.15" points="1380.1,-907.77 1378,-901.77 1375.9,-907.77 1380.1,-907.77" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.15" d="M1389,-1002.08C1389,-981.8 1389,-954.6 1389,-933.88" class="s-edge"/>
+<polygon stroke-width="1.15" points="1391.1,-934.03 1389,-928.03 1386.9,-934.03 1391.1,-934.03" class="a-edge s-edge"/>
 </g>
 
 <g id="node22" class="node">
 <title>mv</title>
-<path stroke-width="1.3" d="M1451.34,-780.22C1451.34,-780.22 1304.66,-780.22 1304.66,-780.22 1298.66,-780.22 1292.66,-774.22 1292.66,-768.22 1292.66,-768.22 1292.66,-747.76 1292.66,-747.76 1292.66,-741.76 1298.66,-735.76 1304.66,-735.76 1304.66,-735.76 1451.34,-735.76 1451.34,-735.76 1457.34,-735.76 1463.34,-741.76 1463.34,-747.76 1463.34,-747.76 1463.34,-768.22 1463.34,-768.22 1463.34,-774.22 1457.34,-780.22 1451.34,-780.22" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-764.72" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">move blob</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-754.97" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">staging key → final key, inside the</text>
-<text xml:space="preserve" text-anchor="middle" x="1378" y="-742.97" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">transaction</text>
+<path stroke-width="1.3" d="M1462.71,-801.97C1462.71,-801.97 1315.29,-801.97 1315.29,-801.97 1309.29,-801.97 1303.29,-795.97 1303.29,-789.97 1303.29,-789.97 1303.29,-767.26 1303.29,-767.26 1303.29,-761.26 1309.29,-755.26 1315.29,-755.26 1315.29,-755.26 1462.71,-755.26 1462.71,-755.26 1468.71,-755.26 1474.71,-761.26 1474.71,-767.26 1474.71,-767.26 1474.71,-789.97 1474.71,-789.97 1474.71,-795.97 1468.71,-801.97 1462.71,-801.97" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-786.47" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">move blob</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-775.22" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">staging key → final key, inside the</text>
+<text xml:space="preserve" text-anchor="middle" x="1389" y="-763.97" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">transaction</text>
 </g>
 
 <g id="edge23" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M1378,-856.71C1378,-837.72 1378,-809.35 1378,-788.06" class="s-edge"/>
-<polygon stroke-width="1.15" points="1380.1,-788.31 1378,-782.31 1375.9,-788.31 1380.1,-788.31" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.15" d="M1389,-878.43C1389,-859.05 1389,-831.12 1389,-809.89" class="s-edge"/>
+<polygon stroke-width="1.15" points="1391.1,-810.15 1389,-804.15 1386.9,-810.15 1391.1,-810.15" class="a-edge s-edge"/>
 </g>
 
 <g id="node23" class="node">
 <title>strip</title>
-<path stroke-width="2" d="M1356.64,-645.89C1356.64,-645.89 1175.36,-645.89 1175.36,-645.89 1169.95,-645.89 1164.54,-640.48 1164.54,-635.07 1164.54,-635.07 1164.54,-624.25 1164.54,-624.25 1164.54,-618.84 1169.95,-613.43 1175.36,-613.43 1175.36,-613.43 1356.64,-613.43 1356.64,-613.43 1362.05,-613.43 1367.46,-618.84 1367.46,-624.25 1367.46,-624.25 1367.46,-635.07 1367.46,-635.07 1367.46,-640.48 1362.05,-645.89 1356.64,-645.89" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="1266" y="-630.38" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">STRIP student source</text>
-<text xml:space="preserve" text-anchor="middle" x="1266" y="-620.63" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">the stored blob becomes provenance&#45;only</text>
+<path stroke-width="2" d="M1364.64,-665.01C1364.64,-665.01 1185.36,-665.01 1185.36,-665.01 1179.45,-665.01 1173.54,-659.1 1173.54,-653.19 1173.54,-653.19 1173.54,-641.37 1173.54,-641.37 1173.54,-635.46 1179.45,-629.55 1185.36,-629.55 1185.36,-629.55 1364.64,-629.55 1364.64,-629.55 1370.55,-629.55 1376.46,-635.46 1376.46,-641.37 1376.46,-641.37 1376.46,-653.19 1376.46,-653.19 1376.46,-659.1 1370.55,-665.01 1364.64,-665.01" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="1275" y="-649.51" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">STRIP student source</text>
+<text xml:space="preserve" text-anchor="middle" x="1275" y="-638.26" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">the stored blob becomes provenance&#45;only</text>
 </g>
 
 <g id="edge25" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M1358.75,-735.27C1338.22,-712.12 1305.9,-675.66 1285.34,-652.47" class="s-edge"/>
-<polygon stroke-width="1.15" points="1287.09,-651.28 1281.54,-648.18 1283.95,-654.06 1287.09,-651.28" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.15" d="M1368.88,-754.79C1348.26,-731.39 1316.34,-695.18 1295.56,-671.61" class="s-edge"/>
+<polygon stroke-width="1.15" points="1297.22,-670.32 1291.68,-667.2 1294.07,-673.09 1297.22,-670.32" class="a-edge s-edge"/>
 </g>
 
 <g id="node27" class="node">
 <title>fail</title>
-<path stroke-width="1.3" d="M1553.84,-650.76C1553.84,-650.76 1422.16,-650.76 1422.16,-650.76 1416.16,-650.76 1410.16,-644.76 1410.16,-638.76 1410.16,-638.76 1410.16,-620.55 1410.16,-620.55 1410.16,-614.55 1416.16,-608.55 1422.16,-608.55 1422.16,-608.55 1553.84,-608.55 1553.84,-608.55 1559.84,-608.55 1565.84,-614.55 1565.84,-620.55 1565.84,-620.55 1565.84,-638.76 1565.84,-638.76 1565.84,-644.76 1559.84,-650.76 1553.84,-650.76" class="f-bad s-bad"/>
-<text xml:space="preserve" text-anchor="middle" x="1488" y="-635.73" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">rollback</text>
-<text xml:space="preserve" text-anchor="middle" x="1488" y="-625.98" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">blob orphan left for the retention</text>
-<text xml:space="preserve" text-anchor="middle" x="1488" y="-616.23" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">sweep — non&#45;fatal by design</text>
+<path stroke-width="1.3" d="M1562.84,-669.51C1562.84,-669.51 1431.16,-669.51 1431.16,-669.51 1425.16,-669.51 1419.16,-663.51 1419.16,-657.51 1419.16,-657.51 1419.16,-637.05 1419.16,-637.05 1419.16,-631.05 1425.16,-625.05 1431.16,-625.05 1431.16,-625.05 1562.84,-625.05 1562.84,-625.05 1568.84,-625.05 1574.84,-631.05 1574.84,-637.05 1574.84,-637.05 1574.84,-657.51 1574.84,-657.51 1574.84,-663.51 1568.84,-669.51 1562.84,-669.51" class="f-bad s-bad"/>
+<text xml:space="preserve" text-anchor="middle" x="1497" y="-654.48" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">rollback</text>
+<text xml:space="preserve" text-anchor="middle" x="1497" y="-643.98" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">blob orphan left for the retention</text>
+<text xml:space="preserve" text-anchor="middle" x="1497" y="-633.48" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">sweep — non&#45;fatal by design</text>
 </g>
 
 <g id="edge24" class="edge">
 
-<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M1396.91,-735.27C1415.82,-713.55 1444.93,-680.12 1465.13,-656.92" class="s-bad"/>
-<polygon stroke-width="1.15" points="1466.57,-658.47 1468.92,-652.57 1463.4,-655.71 1466.57,-658.47" class="a-bad s-bad"/>
-<text xml:space="preserve" text-anchor="middle" x="1461.42" y="-689.97" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">blob write fails</text>
+<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M1408.06,-754.79C1426.48,-732.73 1454.41,-699.28 1474.05,-675.77" class="s-bad"/>
+<polygon stroke-width="1.15" points="1475.5,-677.3 1477.73,-671.35 1472.28,-674.61 1475.5,-677.3" class="a-bad s-bad"/>
+<text xml:space="preserve" text-anchor="middle" x="1471.36" y="-709.47" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">blob write fails</text>
 </g>
 
 <g id="node24" class="node">
 <title>ins</title>
-<path stroke-width="1.3" d="M1379.52,-531.55C1379.52,-531.55 1194.48,-531.55 1194.48,-531.55 1189.08,-531.55 1183.66,-526.14 1183.66,-520.73 1183.66,-520.73 1183.66,-509.91 1183.66,-509.91 1183.66,-504.5 1189.08,-499.09 1194.48,-499.09 1194.48,-499.09 1379.52,-499.09 1379.52,-499.09 1384.92,-499.09 1390.34,-504.5 1390.34,-509.91 1390.34,-509.91 1390.34,-520.73 1390.34,-520.73 1390.34,-526.14 1384.92,-531.55 1379.52,-531.55" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="1287" y="-516.05" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">insert submission, per_file_stats,</text>
-<text xml:space="preserve" text-anchor="middle" x="1287" y="-506.3" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">validation_results (+ submitted shas), flags</text>
+<path stroke-width="1.3" d="M1387.89,-548.05C1387.89,-548.05 1204.11,-548.05 1204.11,-548.05 1198.2,-548.05 1192.29,-542.14 1192.29,-536.23 1192.29,-536.23 1192.29,-524.41 1192.29,-524.41 1192.29,-518.5 1198.2,-512.59 1204.11,-512.59 1204.11,-512.59 1387.89,-512.59 1387.89,-512.59 1393.8,-512.59 1399.71,-518.5 1399.71,-524.41 1399.71,-524.41 1399.71,-536.23 1399.71,-536.23 1399.71,-542.14 1393.8,-548.05 1387.89,-548.05" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="1296" y="-532.55" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">insert submission, per_file_stats,</text>
+<text xml:space="preserve" text-anchor="middle" x="1296" y="-521.3" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">validation_results (+ submitted shas), flags</text>
 </g>
 
 <g id="edge26" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M1269.01,-612.56C1272.58,-593.43 1278.58,-561.37 1282.66,-539.55" class="s-edge"/>
-<polygon stroke-width="1.15" points="1284.71,-540.02 1283.74,-533.73 1280.58,-539.25 1284.71,-540.02" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.15" d="M1278.19,-628.82C1281.73,-609.46 1287.46,-578.09 1291.46,-556.17" class="s-edge"/>
+<polygon stroke-width="1.15" points="1293.52,-556.56 1292.54,-550.28 1289.39,-555.8 1293.52,-556.56" class="a-edge s-edge"/>
 </g>
 
 <g id="node25" class="node">
 <title>contrib</title>
-<path stroke-width="1.3" d="M1435.21,-422.09C1435.21,-422.09 1176.79,-422.09 1176.79,-422.09 1170.79,-422.09 1164.79,-416.09 1164.79,-410.09 1164.79,-410.09 1164.79,-362.63 1164.79,-362.63 1164.79,-356.63 1170.79,-350.63 1176.79,-350.63 1176.79,-350.63 1435.21,-350.63 1435.21,-350.63 1441.21,-350.63 1447.21,-356.63 1447.21,-362.63 1447.21,-362.63 1447.21,-410.09 1447.21,-410.09 1447.21,-416.09 1441.21,-422.09 1435.21,-422.09" class="f-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="1306" y="-407.06" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">finalizeContributors — AFTER heuristics, deliberately</text>
-<text xml:space="preserve" text-anchor="middle" x="1306" y="-397.31" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">establishBundleContributors MUTATES the bundle and several</text>
-<text xml:space="preserve" text-anchor="middle" x="1306" y="-387.56" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">heuristics read that stamp, so stamping earlier would change</text>
-<text xml:space="preserve" text-anchor="middle" x="1306" y="-377.81" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">which flags an ingest produces. Roster side and bundle side</text>
-<text xml:space="preserve" text-anchor="middle" x="1306" y="-368.06" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">reconcile onto ONE row per person; unattributed and</text>
-<text xml:space="preserve" text-anchor="middle" x="1306" y="-358.31" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">unverifiable sessions get NO row.</text>
+<path stroke-width="1.3" d="M1443.84,-435.59C1443.84,-435.59 1186.16,-435.59 1186.16,-435.59 1180.16,-435.59 1174.16,-429.59 1174.16,-423.59 1174.16,-423.59 1174.16,-371.63 1174.16,-371.63 1174.16,-365.63 1180.16,-359.63 1186.16,-359.63 1186.16,-359.63 1443.84,-359.63 1443.84,-359.63 1449.84,-359.63 1455.84,-365.63 1455.84,-371.63 1455.84,-371.63 1455.84,-423.59 1455.84,-423.59 1455.84,-429.59 1449.84,-435.59 1443.84,-435.59" class="f-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="1315" y="-420.56" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">finalizeContributors — AFTER heuristics, deliberately</text>
+<text xml:space="preserve" text-anchor="middle" x="1315" y="-410.06" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">establishBundleContributors MUTATES the bundle and several</text>
+<text xml:space="preserve" text-anchor="middle" x="1315" y="-399.56" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">heuristics read that stamp, so stamping earlier would change</text>
+<text xml:space="preserve" text-anchor="middle" x="1315" y="-389.06" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">which flags an ingest produces. Roster side and bundle side</text>
+<text xml:space="preserve" text-anchor="middle" x="1315" y="-378.56" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">reconcile onto ONE row per person; unattributed and</text>
+<text xml:space="preserve" text-anchor="middle" x="1315" y="-368.06" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">unverifiable sessions get NO row.</text>
 </g>
 
 <g id="edge27" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M1289.37,-498.5C1291.92,-481.46 1296.08,-453.64 1299.6,-430.09" class="s-edge"/>
-<polygon stroke-width="1.15" points="1301.65,-430.58 1300.47,-424.34 1297.5,-429.96 1301.65,-430.58" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.15" d="M1298.52,-511.96C1301.05,-494.61 1305.03,-467.18 1308.45,-443.65" class="s-edge"/>
+<polygon stroke-width="1.15" points="1310.5,-444.13 1309.29,-437.89 1306.35,-443.53 1310.5,-444.13" class="a-edge s-edge"/>
 </g>
 
 <g id="node28" class="node">
 <title>xf</title>
-<path stroke-width="1.3" d="M1383.52,-265.63C1383.52,-265.63 1228.48,-265.63 1228.48,-265.63 1223.08,-265.63 1217.66,-260.22 1217.66,-254.81 1217.66,-254.81 1217.66,-243.99 1217.66,-243.99 1217.66,-238.58 1223.08,-233.17 1228.48,-233.17 1228.48,-233.17 1383.52,-233.17 1383.52,-233.17 1388.92,-233.17 1394.34,-238.58 1394.34,-243.99 1394.34,-243.99 1394.34,-254.81 1394.34,-254.81 1394.34,-260.22 1388.92,-265.63 1383.52,-265.63" class="f-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="1306" y="-250.13" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">cohort&#45;wide correlation</text>
-<text xml:space="preserve" text-anchor="middle" x="1306" y="-240.38" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">shared paste · editing&#45;pattern clone</text>
+<path stroke-width="1.3" d="M1391.52,-273.88C1391.52,-273.88 1238.48,-273.88 1238.48,-273.88 1232.58,-273.88 1226.66,-267.97 1226.66,-262.06 1226.66,-262.06 1226.66,-250.24 1226.66,-250.24 1226.66,-244.33 1232.58,-238.42 1238.48,-238.42 1238.48,-238.42 1391.52,-238.42 1391.52,-238.42 1397.42,-238.42 1403.34,-244.33 1403.34,-250.24 1403.34,-250.24 1403.34,-262.06 1403.34,-262.06 1403.34,-267.97 1397.42,-273.88 1391.52,-273.88" class="f-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="1315" y="-258.38" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">cohort&#45;wide correlation</text>
+<text xml:space="preserve" text-anchor="middle" x="1315" y="-247.13" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">shared paste · editing&#45;pattern clone</text>
 </g>
 
 <g id="edge28" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M1306,-350.25C1306,-326.15 1306,-294.83 1306,-273.75" class="s-ana"/>
-<polygon stroke-width="1.15" points="1308.1,-273.95 1306,-267.95 1303.9,-273.95 1308.1,-273.95" class="a-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="1318.75" y="-304.84" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">commit</text>
+<path fill="none" stroke-width="1.15" d="M1315,-359.24C1315,-334.77 1315,-303.47 1315,-282.02" class="s-ana"/>
+<polygon stroke-width="1.15" points="1317.1,-282.05 1315,-276.05 1312.9,-282.05 1317.1,-282.05" class="a-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="1327.75" y="-313.84" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">commit</text>
 </g>
 
 <g id="edge21" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M1378,-1130.88C1378,-1100.67 1378,-1062.97 1378,-1036.44" class="s-bad"/>
-<polygon stroke-width="1.15" points="1380.1,-1036.66 1378,-1030.66 1375.9,-1036.66 1380.1,-1036.66" class="a-bad s-bad"/>
-<text xml:space="preserve" text-anchor="middle" x="1454.12" y="-1085.6" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">RE&#45;CHECK each key inside its own lock —</text>
-<text xml:space="preserve" text-anchor="middle" x="1454.12" y="-1076.6" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">a hit here is handled exactly as a</text>
-<text xml:space="preserve" text-anchor="middle" x="1454.12" y="-1067.6" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">phase&#45;2 hit: attach, do not create</text>
+<path fill="none" stroke-width="1.15" d="M1389,-1165.33C1389,-1134.33 1389,-1096.08 1389,-1068.63" class="s-bad"/>
+<polygon stroke-width="1.15" points="1391.1,-1068.93 1389,-1062.93 1386.9,-1068.93 1391.1,-1068.93" class="a-bad s-bad"/>
+<text xml:space="preserve" text-anchor="middle" x="1465.12" y="-1120.1" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">RE&#45;CHECK each key inside its own lock —</text>
+<text xml:space="preserve" text-anchor="middle" x="1465.12" y="-1110.35" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">a hit here is handled exactly as a</text>
+<text xml:space="preserve" text-anchor="middle" x="1465.12" y="-1100.6" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">phase&#45;2 hit: attach, do not create</text>
 </g>
 
 <g id="node29" class="node">
 <title>xp</title>
-<path stroke-width="1.3" d="M1361.39,-156.17C1361.39,-156.17 1250.61,-156.17 1250.61,-156.17 1245.2,-156.17 1239.79,-150.76 1239.79,-145.35 1239.79,-145.35 1239.79,-134.53 1239.79,-134.53 1239.79,-129.12 1245.2,-123.71 1250.61,-123.71 1250.61,-123.71 1361.39,-123.71 1361.39,-123.71 1366.8,-123.71 1372.21,-129.12 1372.21,-134.53 1372.21,-134.53 1372.21,-145.35 1372.21,-145.35 1372.21,-150.76 1366.8,-156.17 1361.39,-156.17" class="f-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="1306" y="-140.66" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">cross_flags + participants</text>
-<text xml:space="preserve" text-anchor="middle" x="1306" y="-130.91" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">+ exclusion register</text>
+<path stroke-width="1.3" d="M1369.77,-161.42C1369.77,-161.42 1260.23,-161.42 1260.23,-161.42 1254.33,-161.42 1248.41,-155.51 1248.41,-149.6 1248.41,-149.6 1248.41,-137.78 1248.41,-137.78 1248.41,-131.87 1254.33,-125.96 1260.23,-125.96 1260.23,-125.96 1369.77,-125.96 1369.77,-125.96 1375.67,-125.96 1381.59,-131.87 1381.59,-137.78 1381.59,-137.78 1381.59,-149.6 1381.59,-149.6 1381.59,-155.51 1375.67,-161.42 1369.77,-161.42" class="f-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="1315" y="-145.91" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">cross_flags + participants</text>
+<text xml:space="preserve" text-anchor="middle" x="1315" y="-134.66" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">+ exclusion register</text>
 </g>
 
 <g id="edge29" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M1306,-232.54C1306,-214.5 1306,-184.88 1306,-164.22" class="s-edge"/>
-<polygon stroke-width="1.15" points="1308.1,-164.25 1306,-158.25 1303.9,-164.25 1308.1,-164.25" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.15" d="M1315,-237.89C1315,-219.49 1315,-190.19 1315,-169.36" class="s-edge"/>
+<polygon stroke-width="1.15" points="1317.1,-169.57 1315,-163.57 1312.9,-169.57 1317.1,-169.57" class="a-edge s-edge"/>
 </g>
 
 <g id="node30" class="node">
 <title>done</title>
-<path stroke-width="2" d="M1407.46,-46.71C1407.46,-46.71 1204.54,-46.71 1204.54,-46.71 1198.54,-46.71 1192.54,-40.71 1192.54,-34.71 1192.54,-34.71 1192.54,-12 1192.54,-12 1192.54,-6 1198.54,0 1204.54,0 1204.54,0 1407.46,0 1407.46,0 1413.46,0 1419.46,-6 1419.46,-12 1419.46,-12 1419.46,-34.71 1419.46,-34.71 1419.46,-40.71 1413.46,-46.71 1407.46,-46.71" class="f-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="1306" y="-30.73" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">cohort is ready</text>
-<text xml:space="preserve" text-anchor="middle" x="1306" y="-19.48" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">a retry of this whole pipeline produces</text>
-<text xml:space="preserve" text-anchor="middle" x="1306" y="-8.23" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">byte&#45;identical flags and stats — tests assert it</text>
+<path stroke-width="2" d="M1416.46,-48.96C1416.46,-48.96 1213.54,-48.96 1213.54,-48.96 1207.54,-48.96 1201.54,-42.96 1201.54,-36.96 1201.54,-36.96 1201.54,-12 1201.54,-12 1201.54,-6 1207.54,0 1213.54,0 1213.54,0 1416.46,0 1416.46,0 1422.46,0 1428.46,-6 1428.46,-12 1428.46,-12 1428.46,-36.96 1428.46,-36.96 1428.46,-42.96 1422.46,-48.96 1416.46,-48.96" class="f-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="1315" y="-32.98" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">cohort is ready</text>
+<text xml:space="preserve" text-anchor="middle" x="1315" y="-20.98" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">a retry of this whole pipeline produces</text>
+<text xml:space="preserve" text-anchor="middle" x="1315" y="-8.98" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">byte&#45;identical flags and stats — tests assert it</text>
 </g>
 
 <g id="edge30" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M1306,-123.49C1306,-106 1306,-77.08 1306,-54.98" class="s-edge"/>
-<polygon stroke-width="1.15" points="1308.1,-55.21 1306,-49.21 1303.9,-55.21 1308.1,-55.21" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.15" d="M1315,-125.4C1315,-107.51 1315,-79.18 1315,-57.24" class="s-edge"/>
+<polygon stroke-width="1.15" points="1317.1,-57.52 1315,-51.52 1312.9,-57.52 1317.1,-57.52" class="a-edge s-edge"/>
 </g>
 </g>
 </svg>
