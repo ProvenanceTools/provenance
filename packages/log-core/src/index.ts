@@ -228,12 +228,15 @@ export {
   ipynbSourceView,
   ipynbSourceViewOf,
   notebookCells,
+  parseIpynbSourceView,
 } from './notebook-view.js';
 export type {
   DocView,
   NotebookCell,
   NotebookCellType,
   NotebookViewProblem,
+  NotebookViewParseProblem,
+  ParsedNotebookCell,
 } from './notebook-view.js';
 
 // Events

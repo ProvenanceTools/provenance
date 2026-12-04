@@ -74,6 +74,7 @@ import {
   resolveCapturePolicy,
   validatePeerObservedPayload,
   PEER_OBSERVED_STATES,
+  parseIpynbSourceView,
   readRepositoryDiscriminator,
   REPOSITORY_DISCRIMINATOR_FIELD,
   readGitCapture,
@@ -3142,6 +3143,9 @@ async function main(): Promise<void> {
   // --- 13b. Tier 4.1 peer.observed: peer witnessing (reader half) ---
   writeJson(outDir, 'peer-observed.json', buildPeerObservedVectors());
 
+  // --- 13b4. request 5 ipynb-source-v1 view parser: cell boundaries ---
+  writeJson(outDir, 'notebook-view-parse.json', buildNotebookViewParseVectors());
+
   // --- 13c. §5.6 session.start capability reports (reader + VS Code writer) ---
   writeJson(outDir, 'session-capabilities.json', buildSessionCapabilityVectors());
 
@@ -3163,6 +3167,67 @@ async function main(): Promise<void> {
  * this guard that import would execute `main()`, which reads `process.argv`,
  * finds vitest's flags instead of `--out`, and calls `process.exit(1)`.
  */
+/**
+ * Parsing an `ipynb-source-v1` view back into cells (request 5): where each
+ * cell starts, so a viewer and the recorder agree on boundaries.
+ */
+export function buildNotebookViewParseVectors(): unknown {
+  const parseCase = (name: string, note: string, view: string): unknown => {
+    const r = parseIpynbSourceView(view);
+    return { name, note, view, ...(r.ok ? { cells: r.value } : { error: r.error }) };
+  };
+  return {
+    note:
+      'The inverse of the ipynb-source-v1 projection. Whenever cells come back, projecting ' +
+      'them again gives the view byte for byte. header_line is the 0-based line of the ' +
+      "cell's header; its source starts on the next line.",
+    rules_note:
+      'Lines split on \\n only; \\r is an ordinary character. A header is a whole line ' +
+      'matching "# %% [code|markdown|raw] id=<rest of line>". The FIRST line after a header is ' +
+      'always source, whatever it looks like (the projection always writes at least one line ' +
+      'after a header). A header-shaped line later in a source starts a new cell: nothing is ' +
+      'escaped, so it cannot be told apart, and a viewer shows that cell as two. Duplicate ids ' +
+      'are therefore not an error.',
+    cases: [
+      parseCase('empty', 'A notebook with no cells.', ''),
+      parseCase(
+        'readme_example',
+        'Two cells.',
+        '# %% [code] id=a1b2c3\nimport numpy as np\nx = np.arange(10)\n' +
+          '# %% [markdown] id=d4e5f6\n## Question 2\n',
+      ),
+      parseCase(
+        'empty_and_trailing_newline_sources',
+        'An empty source is one empty line; a source ending in \\n gives two.',
+        '# %% [raw] id=r1\n\n# %% [code] id=c1\nx\n\n',
+      ),
+      parseCase(
+        'carriage_returns',
+        '\\r is kept as a character.',
+        '# %% [code] id=crlf\na = 1\r\nb = 2\rc = 3\n',
+      ),
+      parseCase(
+        'lookalike_first_line',
+        'A header-shaped first source line is source.',
+        '# %% [markdown] id=a\n# %% [code] id=b\nmore\n',
+      ),
+      parseCase(
+        'lookalike_later_line',
+        'One markdown cell whose source has a header-shaped third line, read as two cells.',
+        '# %% [markdown] id=m\nintro\n# %% [code] id=x\ny\n',
+      ),
+      parseCase(
+        'not_a_header',
+        'An unknown cell type is source.',
+        '# %% [code] id=a\nx\n# %% [heading] id=h\n',
+      ),
+      parseCase('no_leading_header', 'Text before the first header.', 'x\n# %% [code] id=a\n\n'),
+      parseCase('missing_final_newline', 'Every source is followed by \\n.', '# %% [code] id=a\nx'),
+      parseCase('missing_cell_body', 'Ends straight after a header.', '# %% [code] id=a\n'),
+    ],
+  };
+}
+
 const isEntryPoint =
   process.argv[1] !== undefined &&
   path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url));

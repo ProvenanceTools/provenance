@@ -152,3 +152,90 @@ export function ipynbSourceViewOf(
   const view = ipynbSourceView(cells.value);
   return ok({ view, sha256: sha256Hex(view) });
 }
+
+// ---------------------------------------------------------------------------
+// Parsing a view back into cells (request 5)
+// ---------------------------------------------------------------------------
+
+/** A cell read back out of a view, with where its header sits. */
+export type ParsedNotebookCell = NotebookCell & {
+  /**
+   * 0-based line of the cell's header in the view. The cell's source starts on
+   * the next line, so view line `header_line + 1 + n` is source line `n`.
+   */
+  header_line: number;
+};
+
+/**
+ * Why a string is not a view.
+ *
+ * - `no_leading_header`: non-empty text whose first line is not a header.
+ * - `missing_final_newline`: the text does not end in `\n`; every cell's
+ *   source is followed by one.
+ * - `missing_cell_body`: the text ends straight after a header; even an empty
+ *   source is followed by a `\n`, so a cell always has at least one line.
+ */
+export type NotebookViewParseProblem =
+  | 'no_leading_header'
+  | 'missing_final_newline'
+  | 'missing_cell_body';
+
+/**
+ * A header line, without its newline: the whole line, exactly. The id is the
+ * rest of the line (`[^\n]`, not `.`, which would stop at a `\r`), so any id
+ * the projection can write parses back.
+ */
+const HEADER_RE = /^# %% \[(code|markdown|raw)\] id=([^\n]+)$/;
+
+/**
+ * The cells of an `ipynb-source-v1` view: the inverse of
+ * {@link ipynbSourceView}, so the analyzer and the recorder agree on where
+ * each cell starts.
+ *
+ * Lines are split on `\n` only; a `\r` is an ordinary character, as in the
+ * projection. A line is a header only when it matches the header format
+ * exactly AND is not the first line after a header: the projection always
+ * writes at least one line (the source's terminating `\n`) after a header, so
+ * that line is always source, whatever it looks like. A header-shaped line
+ * further into a source still starts a new cell; nothing is escaped, so that
+ * case cannot be told apart, and the viewer shows such a cell as two (the
+ * request 2 decision). Duplicate ids are therefore not an error here.
+ *
+ * Whenever this returns cells, `ipynbSourceView(cells)` is exactly `view`.
+ */
+export function parseIpynbSourceView(
+  view: string,
+): Result<ParsedNotebookCell[], NotebookViewParseProblem> {
+  if (view === '') return ok([]);
+  if (!view.endsWith('\n')) return err('missing_final_newline');
+
+  const lines = view.slice(0, -1).split('\n');
+  const cells: ParsedNotebookCell[] = [];
+  let current: { cell: ParsedNotebookCell; body: string[] } | null = null;
+
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i] as string;
+    const header = HEADER_RE.exec(line);
+    const startsCell = header !== null && (current === null || current.body.length > 0);
+    if (startsCell) {
+      if (current !== null) cells.push({ ...current.cell, source: current.body.join('\n') });
+      current = {
+        cell: {
+          id: header[2] as string,
+          cell_type: header[1] as NotebookCellType,
+          source: '',
+          header_line: i,
+        },
+        body: [],
+      };
+    } else if (current === null) {
+      return err('no_leading_header');
+    } else {
+      current.body.push(line);
+    }
+  }
+
+  if (current === null || current.body.length === 0) return err('missing_cell_body');
+  cells.push({ ...current.cell, source: current.body.join('\n') });
+  return ok(cells);
+}
