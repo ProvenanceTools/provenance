@@ -5,6 +5,11 @@
  * no display name (recorder PRD §4.6) — so detection is id-based: a curated set
  * of known ids plus token-pattern matching on the id.
  *
+ * Ids come in more than one shape. VS Code is `publisher.name`; the JupyterLab
+ * recorder (provjup) records labextensions by npm name (`@scope/name`) and server
+ * extensions by Python module name (`snake_case`), because a JupyterLab AI tool
+ * usually ships one of each.
+ *
  * Display-only. This deliberately does NOT feed the `ai_extension_active`
  * scoring heuristic, which has its own course-maintained list
  * (`heuristics/config/ai-extension-list.json`). Keeping the two separate means
@@ -73,6 +78,13 @@ const CURATED_AI_IDS = new Set<string>([
   'mutable-ai.mutable-ai',
   // IntelliCode
   'visualstudioexptteam.vscodeintellicode',
+  // --- JupyterLab (provjup): npm labextension name + Python server extension ---
+  // Jupyter AI
+  '@jupyter-ai/core',
+  'jupyter_ai',
+  // Notebook Intelligence (no AI token in either id, so curation is the only way)
+  '@notebook-intelligence/notebook-intelligence',
+  'notebook_intelligence',
 ]);
 
 /**
@@ -100,11 +112,15 @@ const AI_TOKENS = new Set<string>([
   'llm',
 ]);
 
-/** Split an id into lowercase tokens on `.`, `-`, and `_`. */
+/**
+ * Split an id into lowercase tokens on `.`, `-`, `_`, `/` and `@`. The last two
+ * matter only for npm-scoped ids (`@jupyter-ai/core` → `jupyter`, `ai`, `core`);
+ * no VS Code, JetBrains or Neovim id contains them, so those classify as before.
+ */
 function tokenize(id: string): string[] {
   return id
     .toLowerCase()
-    .split(/[.\-_]/)
+    .split(/[.\-_/@]/)
     .filter((t) => t.length > 0);
 }
 

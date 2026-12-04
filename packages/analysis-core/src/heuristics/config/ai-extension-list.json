@@ -17,6 +17,10 @@
     "Blackboxapp.blackbox",
     "AidaFlow.aida",
     "mutable-ai.mutable-ai",
-    "WasmCloud.vscode-ai-assistant"
+    "WasmCloud.vscode-ai-assistant",
+    "@jupyter-ai/core",
+    "jupyter_ai",
+    "@notebook-intelligence/notebook-intelligence",
+    "notebook_intelligence"
   ]
 }

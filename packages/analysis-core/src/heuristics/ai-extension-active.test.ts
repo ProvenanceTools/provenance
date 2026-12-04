@@ -299,7 +299,52 @@ describe('ai_extension_active — config JSON defaults', () => {
     expect(DEFAULT_AI_EXTENSION_IDS).toContain('TabNine.tabnine-vscode');
   });
 
+  it('DEFAULT_AI_EXTENSION_IDS includes the JupyterLab AI tools, both halves', () => {
+    for (const id of [
+      '@jupyter-ai/core',
+      'jupyter_ai',
+      '@notebook-intelligence/notebook-intelligence',
+      'notebook_intelligence',
+    ]) {
+      expect(DEFAULT_AI_EXTENSION_IDS).toContain(id);
+    }
+  });
+
   it('DEFAULT_AI_EXTENSION_IDS is a non-empty array', () => {
     expect(DEFAULT_AI_EXTENSION_IDS.length).toBeGreaterThan(0);
+  });
+});
+
+describe('ai_extension_active — JupyterLab (provjup) snapshot', () => {
+  it('flags both halves of Jupyter AI at the curated tier, one flag each', async () => {
+    // provjup lists labextensions by npm name and server extensions by Python
+    // name; Jupyter AI ships one of each.
+    const { index, bundle } = await buildAndIndex({
+      sessions: [
+        {
+          events: [
+            {
+              kind: 'ext.snapshot',
+              data: {
+                extensions: [
+                  { id: '@jupyter-ai/core', version: '2.31.5', enabled: true },
+                  { id: 'jupyter_ai', version: '2.31.5', enabled: true },
+                  { id: '@jupyterlab/git', version: '0.51.0', enabled: true },
+                ],
+              },
+            },
+          ],
+        },
+      ],
+    });
+    const flags = aiExtensionActiveHeuristic.run(index, bundle, testConfig);
+    expect(flags.map((f) => f.detail!['extensionId']).sort()).toEqual([
+      '@jupyter-ai/core',
+      'jupyter_ai',
+    ]);
+    for (const f of flags) {
+      expect(f.confidence).toBe(0.9);
+      expect(f.detail!['matchTier']).toBe('curated');
+    }
   });
 });

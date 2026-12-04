@@ -90,6 +90,38 @@ describe('detectAiExtension', () => {
     it('tokenizes on dots, dashes, and underscores', () => {
       expect(detectAiExtension('pub.foo_ai_bar').isAi).toBe(true);
     });
+
+    it('tokenizes npm-scoped ids on @ and /', () => {
+      // Before the split on '/' this was '@jupyter' + 'ai/core' and matched nothing.
+      expect(detectAiExtension('@jupyter-ai/chat')).toEqual({
+        isAi: true,
+        reason: "id contains 'ai'",
+      });
+      expect(detectAiExtension('@someone/copilot-lab').reason).toBe("id contains 'copilot'");
+    });
+  });
+
+  describe('JupyterLab (provjup) ids', () => {
+    it.each([
+      '@jupyter-ai/core',
+      'jupyter_ai',
+      '@notebook-intelligence/notebook-intelligence',
+      'notebook_intelligence',
+    ])('%s is a known AI extension', (id) => {
+      expect(detectAiExtension(id)).toEqual({ isAi: true, reason: 'known AI extension' });
+    });
+
+    it.each([
+      '@jupyterlab/git',
+      '@jupyter-widgets/jupyterlab-manager',
+      '@jupyter/collaboration-extension',
+      'jupyterlab_git',
+      'jupyter_server_terminals',
+      'nbgitpuller',
+      'otter_grader',
+    ])('does not flag %s', (id) => {
+      expect(detectAiExtension(id)).toEqual({ isAi: false });
+    });
   });
 
   describe('no false positives on common non-AI extensions', () => {
