@@ -14,6 +14,17 @@ import knownGoodHashes from './known-good-extension-hashes.json' with { type: 'j
 // ai-extension-list.json
 // ---------------------------------------------------------------------------
 
+/**
+ * Extension-id shapes some recorder records: VS Code `publisher.name`, and the
+ * JupyterLab recorder's scoped npm names (labextensions) and Python module
+ * names (server extensions).
+ */
+const ID_SHAPES = [
+  /^[A-Za-z0-9][A-Za-z0-9-]*\.[A-Za-z0-9][A-Za-z0-9._-]*$/, // publisher.name
+  /^@[a-z0-9][a-z0-9._-]*\/[a-z0-9][a-z0-9._-]*$/, // @scope/name (npm)
+  /^[A-Za-z_][A-Za-z0-9_]*$/, // python_module
+];
+
 describe('ai-extension-list.json — schema', () => {
   it('has an extensionIds field that is an array', () => {
     expect(Array.isArray(aiExtensionList.extensionIds)).toBe(true);
@@ -30,9 +41,30 @@ describe('ai-extension-list.json — schema', () => {
     }
   });
 
-  it('all extension IDs contain a dot (publisher.name format)', () => {
+  it('every extension ID has a shape some recorder records', () => {
+    // An id matching none of ID_SHAPES is a typo or a stray value that could
+    // never equal a recorded id.
     for (const id of aiExtensionList.extensionIds) {
-      expect(id).toContain('.');
+      expect(
+        ID_SHAPES.some((re) => re.test(id)),
+        id,
+      ).toBe(true);
+    }
+  });
+
+  it('the id shapes reject whitespace, empty scopes and path-like values', () => {
+    for (const bad of [
+      ' GitHub.copilot',
+      'GitHub.copilot ',
+      '@/core',
+      '@jupyter-ai/',
+      'a/b',
+      'jupyter-ai',
+    ]) {
+      expect(
+        ID_SHAPES.some((re) => re.test(bad)),
+        bad,
+      ).toBe(false);
     }
   });
 
