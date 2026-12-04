@@ -15,7 +15,15 @@
     "lint": "eslint src && prettier --check ."
   },
   "dependencies": {
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.44.2",
     "@hookform/resolvers": "^3.10.0",
+    "@jupyterlab/cells": "4.6.7",
+    "@jupyterlab/codemirror": "4.6.7",
+    "@jupyterlab/notebook": "4.6.7",
+    "@jupyterlab/rendermime": "4.6.7",
+    "@jupyterlab/theme-light-extension": "4.6.7",
+    "@lumino/widgets": "2.11.0",
     "@monaco-editor/react": "^4.7.0",
     "@provenance/analysis-core": "*",
     "@provenance/log-core": "*",
@@ -41,6 +49,7 @@
     "jspdf": "^4.2.1",
     "jszip": "^3.10.1",
     "lucide-react": "^0.511.0",
+    "marked": "^17.0.6",
     "monaco-editor": "^0.52.2",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",

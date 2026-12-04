@@ -5,6 +5,7 @@
 
 import type { Manifest } from './manifest.js';
 import type { SessionIdentity } from './enrollment.js';
+import type { DocView } from './notebook-view.js';
 
 // ---------------------------------------------------------------------------
 // Shared geometry types
@@ -214,6 +215,18 @@ export type DocOpenPayload = {
    * Absent (not false) when the file was small enough to inline.
    */
   truncated?: boolean;
+  /**
+   * Set when the recorder records this path as a text VIEW of the file rather
+   * than its bytes. Absent means the file's own bytes (every recorder before
+   * this field existed).
+   *
+   * Under a view, every hash and every offset logged for the path refers to
+   * the view text: this payload's `sha256`, `line_count` and `content`, each
+   * `doc.change` delta, each `doc.save` `sha256`, and the hashes in
+   * `fs.external_change`. The only view is `'ipynb-source-v1'`, the cell
+   * sources of a Jupyter notebook (`notebook-view.ts`).
+   */
+  view?: DocView;
 };
 
 export type DocChangeDelta = {
