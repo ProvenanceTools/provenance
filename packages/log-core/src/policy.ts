@@ -211,6 +211,13 @@ export const HEARTBEAT_INTERVAL_MAX_MS = 120_000;
  * so negligible privacy exposure: a knob governing a bare path is surface for
  * nothing. Both are floor.
  *
+ * `doc.language` (a notebook's kernel switch) is here on a looser footing than
+ * the rule below: reconstruction and validation do not read it. It is floor
+ * because it is document state of the same kind as the `doc.open` it amends,
+ * it carries nothing sensitive, and a knob for it could only switch off syntax
+ * highlighting after a kernel switch — surface for nothing, as with
+ * `doc.close`.
+ *
  * `peer.observed` is here, and it is the one entry on this list that the "where
  * the floor is drawn" test below does NOT obviously reach — so it is spelled out
  * rather than left to be inferred.
@@ -260,6 +267,7 @@ export const FLOOR_EVENT_KINDS = [
   'session.heartbeat',
   'doc.open',
   'doc.close',
+  'doc.language',
   'doc.change',
   'doc.save',
   'paste',

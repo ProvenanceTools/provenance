@@ -241,6 +241,7 @@ export type {
   DocChangePayload,
   DocSavePayload,
   DocClosePayload,
+  DocLanguagePayload,
   PastePayload,
   SelectionChangePayload,
   FocusChangePayload,

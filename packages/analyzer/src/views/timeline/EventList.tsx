@@ -102,7 +102,12 @@ export function payloadSummary(event: IndexedEvent): string {
     }
     case 'doc.open': {
       const path = typeof p['path'] === 'string' ? p['path'] : '';
-      return path;
+      return typeof p['language'] === 'string' ? `${path} · ${p['language']}` : path;
+    }
+    case 'doc.language': {
+      const path = typeof p['path'] === 'string' ? p['path'] : '';
+      const language = typeof p['language'] === 'string' ? p['language'] : 'unknown';
+      return `${path} · kernel language → ${language}`;
     }
     case 'terminal.open': {
       const shell = typeof p['shell'] === 'string' ? p['shell'] : '';

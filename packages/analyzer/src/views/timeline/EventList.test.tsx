@@ -133,6 +133,27 @@ describe('payloadSummary', () => {
     expect(result).toContain('diff_size 42');
   });
 
+  it('doc.open: appends a notebook language when recorded', () => {
+    const event = makeEvent({
+      kind: 'doc.open',
+      payload: { path: 'hw1.ipynb', sha256: 'a', line_count: 1, language: 'R' },
+    });
+    expect(payloadSummary(event)).toBe('hw1.ipynb · R');
+  });
+
+  it('doc.language: shows the new language, or unknown for null', () => {
+    const named = makeEvent({
+      kind: 'doc.language',
+      payload: { path: 'hw1.ipynb', language: 'julia' },
+    });
+    expect(payloadSummary(named)).toBe('hw1.ipynb · kernel language → julia');
+    const none = makeEvent({
+      kind: 'doc.language',
+      payload: { path: 'hw1.ipynb', language: null },
+    });
+    expect(payloadSummary(none)).toBe('hw1.ipynb · kernel language → unknown');
+  });
+
   it('terminal.command: shows command', () => {
     const event = makeEvent({
       kind: 'terminal.command',
