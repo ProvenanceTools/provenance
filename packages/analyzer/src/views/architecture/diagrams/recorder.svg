@@ -1,537 +1,538 @@
-<svg width="2522pt" height="1775pt"
- viewBox="0.00 0.00 2522.00 1775.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(21.6 1753.69)">
+<svg width="2522pt" height="1831pt"
+ viewBox="0.00 0.00 2522.00 1831.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(21.6 1809.19)">
 <title>recorder</title>
 <g id="clust1" class="cluster">
 
-<path stroke-width="1.5" d="M20,-1599.38C20,-1599.38 2142,-1599.38 2142,-1599.38 2148,-1599.38 2154,-1605.38 2154,-1611.38 2154,-1611.38 2154,-1712.09 2154,-1712.09 2154,-1718.09 2148,-1724.09 2142,-1724.09 2142,-1724.09 20,-1724.09 20,-1724.09 14,-1724.09 8,-1718.09 8,-1712.09 8,-1712.09 8,-1611.38 8,-1611.38 8,-1605.38 14,-1599.38 20,-1599.38" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="219.25" y="-1711.07" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-rec"> &#160;HOST EVENT SOURCES — the only layer that differs between VS Code, IntelliJ and Neovim &#160;</text>
+<path stroke-width="1.5" d="M20,-1641.38C20,-1641.38 2143,-1641.38 2143,-1641.38 2149,-1641.38 2155,-1647.38 2155,-1653.38 2155,-1653.38 2155,-1767.59 2155,-1767.59 2155,-1773.59 2149,-1779.59 2143,-1779.59 2143,-1779.59 20,-1779.59 20,-1779.59 14,-1779.59 8,-1773.59 8,-1767.59 8,-1767.59 8,-1653.38 8,-1653.38 8,-1647.38 14,-1641.38 20,-1641.38" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="220.38" y="-1766.57" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-rec"> &#160;HOST EVENT SOURCES — the only layer that differs between VS Code, IntelliJ and Neovim &#160;</text>
 </g>
 <g id="clust2" class="cluster">
 
-<path stroke-width="1.5" d="M631,-956.27C631,-956.27 1310,-956.27 1310,-956.27 1316,-956.27 1322,-962.27 1322,-968.27 1322,-968.27 1322,-1527.13 1322,-1527.13 1322,-1533.13 1316,-1539.13 1310,-1539.13 1310,-1539.13 631,-1539.13 631,-1539.13 625,-1539.13 619,-1533.13 619,-1527.13 619,-1527.13 619,-968.27 619,-968.27 619,-962.27 625,-956.27 631,-956.27" class="f-uix s-uix"/>
-<text xml:space="preserve" text-anchor="middle" x="705" y="-1526.11" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-uix"> &#160;DETECTION &amp; CLASSIFICATION &#160;</text>
+<path stroke-width="1.5" d="M625,-978.77C625,-978.77 1304,-978.77 1304,-978.77 1310,-978.77 1316,-984.77 1316,-990.77 1316,-990.77 1316,-1569.13 1316,-1569.13 1316,-1575.13 1310,-1581.13 1304,-1581.13 1304,-1581.13 625,-1581.13 625,-1581.13 619,-1581.13 613,-1575.13 613,-1569.13 613,-1569.13 613,-990.77 613,-990.77 613,-984.77 619,-978.77 625,-978.77" class="f-uix s-uix"/>
+<text xml:space="preserve" text-anchor="middle" x="699.38" y="-1568.11" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-uix"> &#160;DETECTION &amp; CLASSIFICATION &#160;</text>
 </g>
 <g id="clust3" class="cluster">
 
-<path stroke-width="1.5" d="M1238,-804.57C1238,-804.57 1450,-804.57 1450,-804.57 1456,-804.57 1462,-810.57 1462,-816.57 1462,-816.57 1462,-880.53 1462,-880.53 1462,-886.53 1456,-892.53 1450,-892.53 1450,-892.53 1238,-892.53 1238,-892.53 1232,-892.53 1226,-886.53 1226,-880.53 1226,-880.53 1226,-816.57 1226,-816.57 1226,-810.57 1232,-804.57 1238,-804.57" class="f-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="1286.88" y="-879.5" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ana"> &#160;PURE TRANSFORMS &#160;</text>
+<path stroke-width="1.5" d="M1239,-823.69C1239,-823.69 1451,-823.69 1451,-823.69 1457,-823.69 1463,-829.69 1463,-835.69 1463,-835.69 1463,-904.9 1463,-904.9 1463,-910.9 1457,-916.9 1451,-916.9 1451,-916.9 1239,-916.9 1239,-916.9 1233,-916.9 1227,-910.9 1227,-904.9 1227,-904.9 1227,-835.69 1227,-835.69 1227,-829.69 1233,-823.69 1239,-823.69" class="f-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="1287.88" y="-903.88" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ana"> &#160;PURE TRANSFORMS &#160;</text>
 </g>
 <g id="clust4" class="cluster">
 
-<path stroke-width="1.5" d="M1877,-324.94C1877,-324.94 2376,-324.94 2376,-324.94 2382,-324.94 2388,-330.94 2388,-336.94 2388,-336.94 2388,-1095.28 2388,-1095.28 2388,-1101.28 2382,-1107.28 2376,-1107.28 2376,-1107.28 1877,-1107.28 1877,-1107.28 1871,-1107.28 1865,-1101.28 1865,-1095.28 1865,-1095.28 1865,-336.94 1865,-336.94 1865,-330.94 1871,-324.94 1877,-324.94" class="f-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="1940.88" y="-1094.25" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-fmt"> &#160;CORE — the format contract &#160;</text>
+<path stroke-width="1.5" d="M1878,-334.69C1878,-334.69 2357,-334.69 2357,-334.69 2363,-334.69 2369,-340.69 2369,-346.69 2369,-346.69 2369,-1121.15 2369,-1121.15 2369,-1127.15 2363,-1133.15 2357,-1133.15 2357,-1133.15 1878,-1133.15 1878,-1133.15 1872,-1133.15 1866,-1127.15 1866,-1121.15 1866,-1121.15 1866,-346.69 1866,-346.69 1866,-340.69 1872,-334.69 1878,-334.69" class="f-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="1941.88" y="-1120.12" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-fmt"> &#160;CORE — the format contract &#160;</text>
 </g>
 <g id="clust5" class="cluster">
 
-<path stroke-width="1.5" d="M1784,-8C1784,-8 2390,-8 2390,-8 2396,-8 2402,-14 2402,-20 2402,-20 2402,-250.92 2402,-250.92 2402,-256.92 2396,-262.92 2390,-262.92 2390,-262.92 1784,-262.92 1784,-262.92 1778,-262.92 1772,-256.92 1772,-250.92 1772,-250.92 1772,-20 1772,-20 1772,-14 1778,-8 1784,-8" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="1813.38" y="-249.89" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-srv"> &#160;DURABILITY &#160;</text>
+<path stroke-width="1.5" d="M1774,-8C1774,-8 2380,-8 2380,-8 2386,-8 2392,-14 2392,-20 2392,-20 2392,-260.67 2392,-260.67 2392,-266.67 2386,-272.67 2380,-272.67 2380,-272.67 1774,-272.67 1774,-272.67 1768,-272.67 1762,-266.67 1762,-260.67 1762,-260.67 1762,-20 1762,-20 1762,-14 1768,-8 1774,-8" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="1803.75" y="-259.64" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-srv"> &#160;DURABILITY &#160;</text>
 </g>
 
 <g id="node1" class="node">
 <title>h_doc</title>
-<path stroke-width="1.3" d="M591.64,-1669.09C591.64,-1669.09 338.36,-1669.09 338.36,-1669.09 332.95,-1669.09 327.54,-1663.68 327.54,-1658.27 327.54,-1658.27 327.54,-1647.45 327.54,-1647.45 327.54,-1642.04 332.95,-1636.63 338.36,-1636.63 338.36,-1636.63 591.64,-1636.63 591.64,-1636.63 597.05,-1636.63 602.46,-1642.04 602.46,-1647.45 602.46,-1647.45 602.46,-1658.27 602.46,-1658.27 602.46,-1663.68 597.05,-1669.09 591.64,-1669.09" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="465" y="-1653.59" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">document change</text>
-<text xml:space="preserve" text-anchor="middle" x="465" y="-1643.84" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">onDidChangeTextDocument · DocumentListener · on_lines</text>
+<path stroke-width="1.3" d="M590.64,-1718.59C590.64,-1718.59 339.36,-1718.59 339.36,-1718.59 333.45,-1718.59 327.54,-1712.68 327.54,-1706.77 327.54,-1706.77 327.54,-1694.95 327.54,-1694.95 327.54,-1689.04 333.45,-1683.13 339.36,-1683.13 339.36,-1683.13 590.64,-1683.13 590.64,-1683.13 596.55,-1683.13 602.46,-1689.04 602.46,-1694.95 602.46,-1694.95 602.46,-1706.77 602.46,-1706.77 602.46,-1712.68 596.55,-1718.59 590.64,-1718.59" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="465" y="-1703.09" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">document change</text>
+<text xml:space="preserve" text-anchor="middle" x="465" y="-1691.84" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">onDidChangeTextDocument · DocumentListener · on_lines</text>
 </g>
 
 <g id="node9" class="node">
 <title>reconcile</title>
-<path stroke-width="1.3" d="M1038.34,-1488.26C1038.34,-1488.26 819.66,-1488.26 819.66,-1488.26 813.66,-1488.26 807.66,-1482.26 807.66,-1476.26 807.66,-1476.26 807.66,-1455.8 807.66,-1455.8 807.66,-1449.8 813.66,-1443.8 819.66,-1443.8 819.66,-1443.8 1038.34,-1443.8 1038.34,-1443.8 1044.34,-1443.8 1050.34,-1449.8 1050.34,-1455.8 1050.34,-1455.8 1050.34,-1476.26 1050.34,-1476.26 1050.34,-1482.26 1044.34,-1488.26 1038.34,-1488.26" class="f-uix s-uix"/>
-<text xml:space="preserve" text-anchor="middle" x="929" y="-1472.75" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">per&#45;event join (doc&#45;wiring)</text>
-<text xml:space="preserve" text-anchor="middle" x="929" y="-1463" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">signal 1 insert shape + signal 2 command intercept</text>
-<text xml:space="preserve" text-anchor="middle" x="929" y="-1453.25" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">→ exactly one paste per change</text>
+<path stroke-width="1.3" d="M1032.34,-1523.13C1032.34,-1523.13 813.66,-1523.13 813.66,-1523.13 807.66,-1523.13 801.66,-1517.13 801.66,-1511.13 801.66,-1511.13 801.66,-1488.42 801.66,-1488.42 801.66,-1482.42 807.66,-1476.42 813.66,-1476.42 813.66,-1476.42 1032.34,-1476.42 1032.34,-1476.42 1038.34,-1476.42 1044.34,-1482.42 1044.34,-1488.42 1044.34,-1488.42 1044.34,-1511.13 1044.34,-1511.13 1044.34,-1517.13 1038.34,-1523.13 1032.34,-1523.13" class="f-uix s-uix"/>
+<text xml:space="preserve" text-anchor="middle" x="923" y="-1507.62" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">per&#45;event join (doc&#45;wiring)</text>
+<text xml:space="preserve" text-anchor="middle" x="923" y="-1496.38" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">signal 1 insert shape + signal 2 command intercept</text>
+<text xml:space="preserve" text-anchor="middle" x="923" y="-1485.12" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">→ exactly one paste per change</text>
 </g>
 
 <g id="edge1" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M512.54,-1636.01C588.91,-1610.4 735.46,-1560.64 786,-1539.13 819.04,-1525.07 855.14,-1506.84 882.8,-1492.23" class="s-edge"/>
-<polygon stroke-width="1.1" points="883.5,-1494.24 887.81,-1489.58 881.53,-1490.53 883.5,-1494.24" class="a-edge s-edge"/>
-<text xml:space="preserve" text-anchor="middle" x="779.72" y="-1561.59" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">insertion</text>
-<text xml:space="preserve" text-anchor="middle" x="779.72" y="-1552.59" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">shape + timing</text>
+<path fill="none" stroke-width="1.1" d="M512,-1682.59C593.51,-1652.58 754.84,-1592.86 780,-1581.13 814.29,-1565.15 851.5,-1544.11 879.37,-1527.57" class="s-edge"/>
+<polygon stroke-width="1.1" points="880.38,-1529.42 884.45,-1524.54 878.22,-1525.81 880.38,-1529.42" class="a-edge s-edge"/>
+<text xml:space="preserve" text-anchor="middle" x="778.55" y="-1603.59" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">insertion</text>
+<text xml:space="preserve" text-anchor="middle" x="778.55" y="-1593.84" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">shape + timing</text>
 </g>
 
 <g id="node11" class="node">
 <title>expected</title>
-<path stroke-width="1.3" d="M752.84,-1487.13C752.84,-1487.13 639.16,-1487.13 639.16,-1487.13 633.16,-1487.13 627.16,-1481.13 627.16,-1475.13 627.16,-1475.13 627.16,-1456.92 627.16,-1456.92 627.16,-1450.92 633.16,-1444.92 639.16,-1444.92 639.16,-1444.92 752.84,-1444.92 752.84,-1444.92 758.84,-1444.92 764.84,-1450.92 764.84,-1456.92 764.84,-1456.92 764.84,-1475.13 764.84,-1475.13 764.84,-1481.13 758.84,-1487.13 752.84,-1487.13" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="696" y="-1471.62" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">expected&#45;content registry</text>
-<text xml:space="preserve" text-anchor="middle" x="696" y="-1461.88" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">what the recorder believes</text>
-<text xml:space="preserve" text-anchor="middle" x="696" y="-1452.12" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">each file contains</text>
+<path stroke-width="1.3" d="M746.84,-1523.13C746.84,-1523.13 633.16,-1523.13 633.16,-1523.13 627.16,-1523.13 621.16,-1517.13 621.16,-1511.13 621.16,-1511.13 621.16,-1488.42 621.16,-1488.42 621.16,-1482.42 627.16,-1476.42 633.16,-1476.42 633.16,-1476.42 746.84,-1476.42 746.84,-1476.42 752.84,-1476.42 758.84,-1482.42 758.84,-1488.42 758.84,-1488.42 758.84,-1511.13 758.84,-1511.13 758.84,-1517.13 752.84,-1523.13 746.84,-1523.13" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="690" y="-1507.62" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">expected&#45;content registry</text>
+<text xml:space="preserve" text-anchor="middle" x="690" y="-1496.38" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">what the recorder believes</text>
+<text xml:space="preserve" text-anchor="middle" x="690" y="-1485.12" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">each file contains</text>
 </g>
 
 <g id="edge13" class="edge">
 
-<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M454.95,-1636C442.89,-1614.76 426.46,-1576.81 444.75,-1551.38 484.17,-1496.57 560.93,-1476.88 619.29,-1470.05" class="s-rec"/>
-<polygon stroke-width="1.1" points="619.28,-1472.17 625.02,-1469.43 618.82,-1467.99 619.28,-1472.17" class="a-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="471.38" y="-1561.59" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">update model</text>
-<text xml:space="preserve" text-anchor="middle" x="471.38" y="-1552.59" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">after every edit</text>
+<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M449.87,-1682.78C431.85,-1660.28 406.56,-1620.23 426.75,-1591.88 468.74,-1532.92 551.61,-1511.76 613.21,-1504.35" class="s-rec"/>
+<polygon stroke-width="1.1" points="613.23,-1506.47 618.96,-1503.71 612.76,-1502.29 613.23,-1506.47" class="a-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="453.38" y="-1603.59" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">update model</text>
+<text xml:space="preserve" text-anchor="middle" x="453.38" y="-1593.84" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">after every edit</text>
 </g>
 
 <g id="node2" class="node">
 <title>h_cmd</title>
-<path stroke-width="1.3" d="M865.51,-1669.09C865.51,-1669.09 656.49,-1669.09 656.49,-1669.09 651.07,-1669.09 645.66,-1663.68 645.66,-1658.27 645.66,-1658.27 645.66,-1647.45 645.66,-1647.45 645.66,-1642.04 651.07,-1636.63 656.49,-1636.63 656.49,-1636.63 865.51,-1636.63 865.51,-1636.63 870.93,-1636.63 876.34,-1642.04 876.34,-1647.45 876.34,-1647.45 876.34,-1658.27 876.34,-1658.27 876.34,-1663.68 870.93,-1669.09 865.51,-1669.09" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="761" y="-1653.59" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">paste command</text>
-<text xml:space="preserve" text-anchor="middle" x="761" y="-1643.84" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">command intercept · $Paste action · vim.paste()</text>
+<path stroke-width="1.3" d="M864.51,-1718.59C864.51,-1718.59 657.48,-1718.59 657.48,-1718.59 651.58,-1718.59 645.66,-1712.68 645.66,-1706.77 645.66,-1706.77 645.66,-1694.95 645.66,-1694.95 645.66,-1689.04 651.57,-1683.13 657.49,-1683.13 657.49,-1683.13 864.52,-1683.13 864.52,-1683.13 870.42,-1683.13 876.34,-1689.04 876.34,-1694.95 876.34,-1694.95 876.34,-1706.77 876.34,-1706.77 876.34,-1712.68 870.43,-1718.59 864.51,-1718.59" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="761" y="-1703.09" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">paste command</text>
+<text xml:space="preserve" text-anchor="middle" x="761" y="-1691.84" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">command intercept · $Paste action · vim.paste()</text>
 </g>
 
 <g id="edge2" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M775.32,-1636.1C803.99,-1604.56 868.7,-1533.37 904.33,-1494.17" class="s-edge"/>
-<polygon stroke-width="1.1" points="905.76,-1495.71 908.25,-1489.86 902.66,-1492.89 905.76,-1495.71" class="a-edge s-edge"/>
-<text xml:space="preserve" text-anchor="middle" x="868.04" y="-1561.59" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">a paste</text>
-<text xml:space="preserve" text-anchor="middle" x="868.04" y="-1552.59" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">happened</text>
+<path fill="none" stroke-width="1.1" d="M775.09,-1682.54C802.97,-1648.28 865.42,-1571.53 899.58,-1529.55" class="s-edge"/>
+<polygon stroke-width="1.1" points="901.2,-1530.89 903.36,-1524.91 897.94,-1528.24 901.2,-1530.89" class="a-edge s-edge"/>
+<text xml:space="preserve" text-anchor="middle" x="864.86" y="-1603.59" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">a paste</text>
+<text xml:space="preserve" text-anchor="middle" x="864.86" y="-1593.84" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">happened</text>
 </g>
 
 <g id="node3" class="node">
 <title>h_clip</title>
-<path stroke-width="1.3" d="M1112.59,-1678.84C1112.59,-1678.84 931.41,-1678.84 931.41,-1678.84 925.41,-1678.84 919.41,-1672.84 919.41,-1666.84 919.41,-1666.84 919.41,-1638.88 919.41,-1638.88 919.41,-1632.88 925.41,-1626.88 931.41,-1626.88 931.41,-1626.88 1112.59,-1626.88 1112.59,-1626.88 1118.59,-1626.88 1124.59,-1632.88 1124.59,-1638.88 1124.59,-1638.88 1124.59,-1666.84 1124.59,-1666.84 1124.59,-1672.84 1118.59,-1678.84 1112.59,-1678.84" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="1022" y="-1663.34" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">clipboard read — JetBrains &amp; Neovim only</text>
-<text xml:space="preserve" text-anchor="middle" x="1022" y="-1653.59" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">CopyPasteManager · + / * registers</text>
-<text xml:space="preserve" text-anchor="middle" x="1022" y="-1643.84" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">VS Code never reads the clipboard;</text>
-<text xml:space="preserve" text-anchor="middle" x="1022" y="-1634.09" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">its signal 3 is the count reconciler</text>
+<path stroke-width="1.3" d="M1112.59,-1729.84C1112.59,-1729.84 931.41,-1729.84 931.41,-1729.84 925.41,-1729.84 919.41,-1723.84 919.41,-1717.84 919.41,-1717.84 919.41,-1683.88 919.41,-1683.88 919.41,-1677.88 925.41,-1671.88 931.41,-1671.88 931.41,-1671.88 1112.59,-1671.88 1112.59,-1671.88 1118.59,-1671.88 1124.59,-1677.88 1124.59,-1683.88 1124.59,-1683.88 1124.59,-1717.84 1124.59,-1717.84 1124.59,-1723.84 1118.59,-1729.84 1112.59,-1729.84" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="1022" y="-1714.34" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">clipboard read — JetBrains &amp; Neovim only</text>
+<text xml:space="preserve" text-anchor="middle" x="1022" y="-1703.09" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">CopyPasteManager · + / * registers</text>
+<text xml:space="preserve" text-anchor="middle" x="1022" y="-1691.84" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">VS Code never reads the clipboard;</text>
+<text xml:space="preserve" text-anchor="middle" x="1022" y="-1680.59" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">its signal 3 is the count reconciler</text>
 </g>
 
 <g id="edge3" class="edge">
 
-<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M1009.26,-1626.55C992.05,-1592.34 961.46,-1531.54 943.42,-1495.69" class="s-edge"/>
-<polygon stroke-width="1.1" points="945.31,-1494.77 940.74,-1490.35 941.56,-1496.66 945.31,-1494.77" class="a-edge s-edge"/>
-<text xml:space="preserve" text-anchor="middle" x="1007.16" y="-1561.59" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">clipboard text —</text>
-<text xml:space="preserve" text-anchor="middle" x="1007.16" y="-1552.59" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">other hosts only</text>
+<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M1007.82,-1671.34C989.19,-1633.89 956.65,-1568.45 937.75,-1530.44" class="s-edge"/>
+<polygon stroke-width="1.1" points="939.68,-1529.6 935.13,-1525.17 935.92,-1531.47 939.68,-1529.6" class="a-edge s-edge"/>
+<text xml:space="preserve" text-anchor="middle" x="1004.34" y="-1603.59" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">clipboard text —</text>
+<text xml:space="preserve" text-anchor="middle" x="1004.34" y="-1593.84" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">other hosts only</text>
 </g>
 
 <g id="node4" class="node">
 <title>h_fs</title>
-<path stroke-width="1.3" d="M273.64,-1669.09C273.64,-1669.09 26.36,-1669.09 26.36,-1669.09 20.95,-1669.09 15.54,-1663.68 15.54,-1658.27 15.54,-1658.27 15.54,-1647.45 15.54,-1647.45 15.54,-1642.04 20.95,-1636.63 26.36,-1636.63 26.36,-1636.63 273.64,-1636.63 273.64,-1636.63 279.05,-1636.63 284.46,-1642.04 284.46,-1647.45 284.46,-1647.45 284.46,-1658.27 284.46,-1658.27 284.46,-1663.68 279.05,-1669.09 273.64,-1669.09" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="150" y="-1653.59" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">filesystem watcher</text>
-<text xml:space="preserve" text-anchor="middle" x="150" y="-1643.84" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">FileSystemWatcher · BulkFileListener · FileChangedShell</text>
+<path stroke-width="1.3" d="M272.27,-1718.59C272.27,-1718.59 27.74,-1718.59 27.74,-1718.59 21.82,-1718.59 15.91,-1712.68 15.91,-1706.77 15.91,-1706.77 15.91,-1694.95 15.91,-1694.95 15.91,-1689.04 21.82,-1683.13 27.74,-1683.13 27.74,-1683.13 272.26,-1683.13 272.26,-1683.13 278.18,-1683.13 284.09,-1689.04 284.09,-1694.95 284.09,-1694.95 284.09,-1706.77 284.09,-1706.77 284.09,-1712.68 278.18,-1718.59 272.27,-1718.59" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="150" y="-1703.09" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">filesystem watcher</text>
+<text xml:space="preserve" text-anchor="middle" x="150" y="-1691.84" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">FileSystemWatcher · BulkFileListener · FileChangedShell</text>
 </g>
 
 <g id="node12" class="node">
 <title>cmp</title>
-<path stroke-width="1.3" d="M691.87,-1303.99C691.87,-1303.99 638.09,-1282.35 638.09,-1282.35 632.52,-1280.11 632.52,-1275.63 638.09,-1273.39 638.09,-1273.39 691.87,-1251.75 691.87,-1251.75 697.43,-1249.51 708.57,-1249.51 714.13,-1251.75 714.13,-1251.75 767.91,-1273.39 767.91,-1273.39 773.48,-1275.63 773.48,-1280.11 767.91,-1282.35 767.91,-1282.35 714.13,-1303.99 714.13,-1303.99 708.57,-1306.23 697.43,-1306.23 691.87,-1303.99" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="703" y="-1279.07" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">on&#45;disk hash ==</text>
-<text xml:space="preserve" text-anchor="middle" x="703" y="-1269.32" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">expected hash?</text>
+<path stroke-width="1.3" d="M686.84,-1328.81C686.84,-1328.81 631.67,-1307.03 631.67,-1307.03 626.09,-1304.82 626.09,-1300.42 631.67,-1298.21 631.67,-1298.21 686.84,-1276.43 686.84,-1276.43 692.42,-1274.22 703.58,-1274.22 709.16,-1276.43 709.16,-1276.43 764.33,-1298.21 764.33,-1298.21 769.91,-1300.42 769.91,-1304.82 764.33,-1307.03 764.33,-1307.03 709.16,-1328.81 709.16,-1328.81 703.58,-1331.02 692.42,-1331.02 686.84,-1328.81" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="698" y="-1304.57" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">on&#45;disk hash ==</text>
+<text xml:space="preserve" text-anchor="middle" x="698" y="-1294.07" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">expected hash?</text>
 </g>
 
 <g id="edge7" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M173.41,-1636.07C260.5,-1577.33 566.03,-1371.26 668.9,-1301.87" class="s-edge"/>
-<polygon stroke-width="1.1" points="669.91,-1303.72 673.71,-1298.63 667.56,-1300.24 669.91,-1303.72" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M173.9,-1682.58C261.37,-1619.33 564.22,-1400.35 665.05,-1327.44" class="s-edge"/>
+<polygon stroke-width="1.1" points="666.13,-1329.25 669.77,-1324.03 663.67,-1325.85 666.13,-1329.25" class="a-edge s-edge"/>
 </g>
 
 <g id="node5" class="node">
 <title>h_term</title>
-<path stroke-width="1.3" d="M1623.39,-1669.09C1623.39,-1669.09 1482.61,-1669.09 1482.61,-1669.09 1477.2,-1669.09 1471.79,-1663.68 1471.79,-1658.27 1471.79,-1658.27 1471.79,-1647.45 1471.79,-1647.45 1471.79,-1642.04 1477.2,-1636.63 1482.61,-1636.63 1482.61,-1636.63 1623.39,-1636.63 1623.39,-1636.63 1628.8,-1636.63 1634.21,-1642.04 1634.21,-1647.45 1634.21,-1647.45 1634.21,-1658.27 1634.21,-1658.27 1634.21,-1663.68 1628.8,-1669.09 1623.39,-1669.09" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="1553" y="-1653.59" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">terminal</text>
-<text xml:space="preserve" text-anchor="middle" x="1553" y="-1643.84" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">shell integration, when available</text>
+<path stroke-width="1.3" d="M1623.39,-1718.59C1623.39,-1718.59 1484.61,-1718.59 1484.61,-1718.59 1478.7,-1718.59 1472.79,-1712.68 1472.79,-1706.77 1472.79,-1706.77 1472.79,-1694.95 1472.79,-1694.95 1472.79,-1689.04 1478.7,-1683.13 1484.61,-1683.13 1484.61,-1683.13 1623.39,-1683.13 1623.39,-1683.13 1629.3,-1683.13 1635.21,-1689.04 1635.21,-1694.95 1635.21,-1694.95 1635.21,-1706.77 1635.21,-1706.77 1635.21,-1712.68 1629.3,-1718.59 1623.39,-1718.59" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="1554" y="-1703.09" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">terminal</text>
+<text xml:space="preserve" text-anchor="middle" x="1554" y="-1691.84" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">shell integration, when available</text>
 </g>
 
 <g id="node15" class="node">
 <title>tx</title>
-<path stroke-width="1.3" d="M1442.09,-866.78C1442.09,-866.78 1245.91,-866.78 1245.91,-866.78 1239.91,-866.78 1233.91,-860.78 1233.91,-854.78 1233.91,-854.78 1233.91,-824.57 1233.91,-824.57 1233.91,-818.57 1239.91,-812.57 1245.91,-812.57 1245.91,-812.57 1442.09,-812.57 1442.09,-812.57 1448.09,-812.57 1454.09,-818.57 1454.09,-824.57 1454.09,-824.57 1454.09,-854.78 1454.09,-854.78 1454.09,-860.78 1448.09,-866.78 1442.09,-866.78" class="f-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="1344" y="-851.27" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">event → log entry</text>
-<text xml:space="preserve" text-anchor="middle" x="1344" y="-839.27" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">unit&#45;tested with no editor present</text>
-<text xml:space="preserve" text-anchor="middle" x="1344" y="-829.52" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">relative paths · one inline content cap (64 KB)</text>
-<text xml:space="preserve" text-anchor="middle" x="1344" y="-819.77" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">monotonic t · fixed&#45;width wall clock</text>
+<path stroke-width="1.3" d="M1443.09,-889.65C1443.09,-889.65 1246.91,-889.65 1246.91,-889.65 1240.91,-889.65 1234.91,-883.65 1234.91,-877.65 1234.91,-877.65 1234.91,-843.69 1234.91,-843.69 1234.91,-837.69 1240.91,-831.69 1246.91,-831.69 1246.91,-831.69 1443.09,-831.69 1443.09,-831.69 1449.09,-831.69 1455.09,-837.69 1455.09,-843.69 1455.09,-843.69 1455.09,-877.65 1455.09,-877.65 1455.09,-883.65 1449.09,-889.65 1443.09,-889.65" class="f-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="1345" y="-874.15" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">event → log entry</text>
+<text xml:space="preserve" text-anchor="middle" x="1345" y="-862.9" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">unit&#45;tested with no editor present</text>
+<text xml:space="preserve" text-anchor="middle" x="1345" y="-851.65" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">relative paths · one inline content cap (64 KB)</text>
+<text xml:space="preserve" text-anchor="middle" x="1345" y="-840.4" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">monotonic t · fixed&#45;width wall clock</text>
 </g>
 
 <g id="edge14" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M1548.85,-1636.17C1540.83,-1604.45 1524,-1530.36 1524,-1467.03 1524,-1467.03 1524,-1467.03 1524,-1049.67 1524,-970.98 1449.84,-907.2 1396.72,-871.61" class="s-edge"/>
-<polygon stroke-width="1.1" points="1397.91,-869.88 1391.74,-868.33 1395.6,-873.38 1397.91,-869.88" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M1549.78,-1682.67C1541.74,-1648.34 1525,-1568.71 1525,-1500.78 1525,-1500.78 1525,-1500.78 1525,-1072.17 1525,-994.31 1452.99,-930.73 1400.06,-894.52" class="s-edge"/>
+<polygon stroke-width="1.1" points="1401.24,-892.78 1395.09,-891.17 1398.89,-896.26 1401.24,-892.78" class="a-edge s-edge"/>
 </g>
 
 <g id="node6" class="node">
 <title>h_git</title>
-<path stroke-width="1.3" d="M2135.64,-1669.09C2135.64,-1669.09 1918.36,-1669.09 1918.36,-1669.09 1912.95,-1669.09 1907.54,-1663.68 1907.54,-1658.27 1907.54,-1658.27 1907.54,-1647.45 1907.54,-1647.45 1907.54,-1642.04 1912.95,-1636.63 1918.36,-1636.63 1918.36,-1636.63 2135.64,-1636.63 2135.64,-1636.63 2141.05,-1636.63 2146.46,-1642.04 2146.46,-1647.45 2146.46,-1647.45 2146.46,-1658.27 2146.46,-1658.27 2146.46,-1663.68 2141.05,-1669.09 2135.64,-1669.09" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="2027" y="-1653.59" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">git</text>
-<text xml:space="preserve" text-anchor="middle" x="2027" y="-1643.84" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">built&#45;in API · Git4Idea · external — may be absent</text>
+<path stroke-width="1.3" d="M2135.64,-1718.59C2135.64,-1718.59 1920.36,-1718.59 1920.36,-1718.59 1914.45,-1718.59 1908.54,-1712.68 1908.54,-1706.77 1908.54,-1706.77 1908.54,-1694.95 1908.54,-1694.95 1908.54,-1689.04 1914.45,-1683.13 1920.36,-1683.13 1920.36,-1683.13 2135.64,-1683.13 2135.64,-1683.13 2141.55,-1683.13 2147.46,-1689.04 2147.46,-1694.95 2147.46,-1694.95 2147.46,-1706.77 2147.46,-1706.77 2147.46,-1712.68 2141.55,-1718.59 2135.64,-1718.59" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="2028" y="-1703.09" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">git</text>
+<text xml:space="preserve" text-anchor="middle" x="2028" y="-1691.84" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">built&#45;in API · Git4Idea · external — may be absent</text>
 </g>
 
 <g id="edge15" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M1979.75,-1636.03C1915.37,-1611.12 1808,-1556.21 1808,-1467.03 1808,-1467.03 1808,-1467.03 1808,-1049.67 1808,-897.99 1599.33,-855.76 1461.86,-844.39" class="s-edge"/>
-<polygon stroke-width="1.1" points="1462.36,-842.32 1456.21,-843.94 1462.02,-846.51 1462.36,-842.32" class="a-edge s-edge"/>
-<text xml:space="preserve" text-anchor="middle" x="1899.12" y="-1288.08" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">every git.event carrying a sha is labelled with its</text>
-<text xml:space="preserve" text-anchor="middle" x="1899.12" y="-1279.08" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">repository&#39;s ROOT&#45;COMMIT sha, derived once per</text>
-<text xml:space="preserve" text-anchor="middle" x="1899.12" y="-1270.08" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">repository at wiring setup. Omitted — never null,</text>
-<text xml:space="preserve" text-anchor="middle" x="1899.12" y="-1261.08" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">never guessed — on a shallow clone or any failure</text>
+<path fill="none" stroke-width="1.1" d="M1982.62,-1682.56C1918.48,-1654.79 1809,-1593.78 1809,-1500.78 1809,-1500.78 1809,-1500.78 1809,-1072.17 1809,-920.31 1600.33,-877.46 1462.86,-865.71" class="s-edge"/>
+<polygon stroke-width="1.1" points="1463.36,-863.64 1457.21,-865.25 1463.02,-867.83 1463.36,-863.64" class="a-edge s-edge"/>
+<text xml:space="preserve" text-anchor="middle" x="1900.12" y="-1314.33" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">every git.event carrying a sha is labelled with its</text>
+<text xml:space="preserve" text-anchor="middle" x="1900.12" y="-1304.58" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">repository&#39;s ROOT&#45;COMMIT sha, derived once per</text>
+<text xml:space="preserve" text-anchor="middle" x="1900.12" y="-1294.83" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">repository at wiring setup. Omitted — never null,</text>
+<text xml:space="preserve" text-anchor="middle" x="1900.12" y="-1285.08" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">never guessed — on a shallow clone or any failure</text>
 </g>
 
 <g id="node17" class="node">
 <title>cap</title>
-<path stroke-width="1.3" d="M2089.21,-1081.53C2089.21,-1081.53 1884.79,-1081.53 1884.79,-1081.53 1878.79,-1081.53 1872.79,-1075.53 1872.79,-1069.53 1872.79,-1069.53 1872.79,-1031.82 1872.79,-1031.82 1872.79,-1025.82 1878.79,-1019.82 1884.79,-1019.82 1884.79,-1019.82 2089.21,-1019.82 2089.21,-1019.82 2095.21,-1019.82 2101.21,-1025.82 2101.21,-1031.82 2101.21,-1031.82 2101.21,-1069.53 2101.21,-1069.53 2101.21,-1075.53 2095.21,-1081.53 2089.21,-1081.53" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="1987" y="-1066.5" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">§5.6 CAPABILITY REPORT — not a knob</text>
-<text xml:space="preserve" text-anchor="middle" x="1987" y="-1056.75" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">git_capture · witness_capture · file_scope.</text>
-<text xml:space="preserve" text-anchor="middle" x="1987" y="-1047" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">Resolved at activation, BEFORE seq 0 is chained,</text>
-<text xml:space="preserve" text-anchor="middle" x="1987" y="-1037.25" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">and OMITTED — never null — where it cannot be</text>
-<text xml:space="preserve" text-anchor="middle" x="1987" y="-1027.5" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">answered. Never gated by policy, never a finding.</text>
+<path stroke-width="1.3" d="M2090.21,-1105.9C2090.21,-1105.9 1885.79,-1105.9 1885.79,-1105.9 1879.79,-1105.9 1873.79,-1099.9 1873.79,-1093.9 1873.79,-1093.9 1873.79,-1052.44 1873.79,-1052.44 1873.79,-1046.44 1879.79,-1040.44 1885.79,-1040.44 1885.79,-1040.44 2090.21,-1040.44 2090.21,-1040.44 2096.21,-1040.44 2102.21,-1046.44 2102.21,-1052.44 2102.21,-1052.44 2102.21,-1093.9 2102.21,-1093.9 2102.21,-1099.9 2096.21,-1105.9 2090.21,-1105.9" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="1988" y="-1090.87" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">§5.6 CAPABILITY REPORT — not a knob</text>
+<text xml:space="preserve" text-anchor="middle" x="1988" y="-1080.37" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">git_capture · witness_capture · file_scope.</text>
+<text xml:space="preserve" text-anchor="middle" x="1988" y="-1069.87" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">Resolved at activation, BEFORE seq 0 is chained,</text>
+<text xml:space="preserve" text-anchor="middle" x="1988" y="-1059.37" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">and OMITTED — never null — where it cannot be</text>
+<text xml:space="preserve" text-anchor="middle" x="1988" y="-1048.87" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">answered. Never gated by policy, never a finding.</text>
 </g>
 
 <g id="edge18" class="edge">
 
-<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M2025.99,-1636.15C2022.47,-1581.48 2010.39,-1394.47 2000,-1240.07 1996.48,-1187.78 1992.29,-1127.34 1989.64,-1089.31" class="s-rec"/>
-<polygon stroke-width="1.1" points="1991.75,-1089.51 1989.24,-1083.67 1987.56,-1089.81 1991.75,-1089.51" class="a-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="2088.77" y="-1372.88" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">probeGitCapture — the SAME resolveGitApi</text>
-<text xml:space="preserve" text-anchor="middle" x="2088.77" y="-1363.88" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">the wiring routes on, so the report and the</text>
-<text xml:space="preserve" text-anchor="middle" x="2088.77" y="-1354.88" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">behaviour cannot drift apart</text>
+<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M2026.98,-1682.86C2023.49,-1624.59 2011.6,-1427.55 2001,-1264.82 1997.6,-1212.68 1993.47,-1152.53 1990.78,-1113.97" class="s-rec"/>
+<polygon stroke-width="1.1" points="1992.9,-1114.05 1990.38,-1108.21 1988.71,-1114.34 1992.9,-1114.05" class="a-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="2089.6" y="-1399.88" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">probeGitCapture — the SAME resolveGitApi</text>
+<text xml:space="preserve" text-anchor="middle" x="2089.6" y="-1390.13" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">the wiring routes on, so the report and the</text>
+<text xml:space="preserve" text-anchor="middle" x="2089.6" y="-1380.38" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">behaviour cannot drift apart</text>
 </g>
 
 <g id="node7" class="node">
 <title>h_win</title>
-<path stroke-width="1.3" d="M1854.14,-1669.09C1854.14,-1669.09 1687.86,-1669.09 1687.86,-1669.09 1682.45,-1669.09 1677.04,-1663.68 1677.04,-1658.27 1677.04,-1658.27 1677.04,-1647.45 1677.04,-1647.45 1677.04,-1642.04 1682.45,-1636.63 1687.86,-1636.63 1687.86,-1636.63 1854.14,-1636.63 1854.14,-1636.63 1859.55,-1636.63 1864.96,-1642.04 1864.96,-1647.45 1864.96,-1647.45 1864.96,-1658.27 1864.96,-1658.27 1864.96,-1663.68 1859.55,-1669.09 1854.14,-1669.09" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="1771" y="-1653.59" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">window</text>
-<text xml:space="preserve" text-anchor="middle" x="1771" y="-1643.84" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">focus · selection · extension activation</text>
+<path stroke-width="1.3" d="M1854.14,-1718.59C1854.14,-1718.59 1689.86,-1718.59 1689.86,-1718.59 1683.95,-1718.59 1678.04,-1712.68 1678.04,-1706.77 1678.04,-1706.77 1678.04,-1694.95 1678.04,-1694.95 1678.04,-1689.04 1683.95,-1683.13 1689.86,-1683.13 1689.86,-1683.13 1854.14,-1683.13 1854.14,-1683.13 1860.05,-1683.13 1865.96,-1689.04 1865.96,-1694.95 1865.96,-1694.95 1865.96,-1706.77 1865.96,-1706.77 1865.96,-1712.68 1860.05,-1718.59 1854.14,-1718.59" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="1772" y="-1703.09" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">window</text>
+<text xml:space="preserve" text-anchor="middle" x="1772" y="-1691.84" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">focus · selection · extension activation</text>
 </g>
 
 <g id="edge16" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M1770.11,-1636.12C1764.79,-1555.51 1731.29,-1183.82 1556,-956.27 1525.34,-916.47 1476.93,-888.6 1434.1,-870.21" class="s-edge"/>
-<polygon stroke-width="1.1" points="1435.16,-868.38 1428.82,-867.99 1433.53,-872.25 1435.16,-868.38" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M1771.21,-1682.74C1766.48,-1597.6 1735.68,-1214.62 1557,-978.77 1527.42,-939.72 1480.85,-911.96 1438.88,-893.3" class="s-edge"/>
+<polygon stroke-width="1.1" points="1439.79,-891.4 1433.45,-890.93 1438.11,-895.25 1439.79,-891.4" class="a-edge s-edge"/>
 </g>
 
 <g id="node8" class="node">
 <title>h_prov</title>
-<path stroke-width="1.3" d="M1416.71,-1698.34C1416.71,-1698.34 1179.29,-1698.34 1179.29,-1698.34 1173.29,-1698.34 1167.29,-1692.34 1167.29,-1686.34 1167.29,-1686.34 1167.29,-1619.38 1167.29,-1619.38 1167.29,-1613.38 1173.29,-1607.38 1179.29,-1607.38 1179.29,-1607.38 1416.71,-1607.38 1416.71,-1607.38 1422.71,-1607.38 1428.71,-1613.38 1428.71,-1619.38 1428.71,-1619.38 1428.71,-1686.34 1428.71,-1686.34 1428.71,-1692.34 1422.71,-1698.34 1416.71,-1698.34" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="1298" y="-1682.84" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">.provenance/ directory watcher</text>
-<text xml:space="preserve" text-anchor="middle" x="1298" y="-1673.09" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">ONE watcher on the DIRECTORY, not one per file, and</text>
-<text xml:space="preserve" text-anchor="middle" x="1298" y="-1663.34" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">distinct from the files_under_review watchers.</text>
-<text xml:space="preserve" text-anchor="middle" x="1298" y="-1653.59" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">Created BEFORE session.start is chained, and whether</text>
-<text xml:space="preserve" text-anchor="middle" x="1298" y="-1643.84" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">it could be created IS witness_capture — no second,</text>
-<text xml:space="preserve" text-anchor="middle" x="1298" y="-1634.09" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">throwaway probe that could disagree with the wiring.</text>
-<text xml:space="preserve" text-anchor="middle" x="1298" y="-1624.34" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">Callbacks enqueue a basename and return —</text>
-<text xml:space="preserve" text-anchor="middle" x="1298" y="-1614.59" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">no I/O, no hashing, no parsing on the callback</text>
+<path stroke-width="1.3" d="M1418.09,-1752.34C1418.09,-1752.34 1179.91,-1752.34 1179.91,-1752.34 1173.91,-1752.34 1167.91,-1746.34 1167.91,-1740.34 1167.91,-1740.34 1167.91,-1661.38 1167.91,-1661.38 1167.91,-1655.38 1173.91,-1649.38 1179.91,-1649.38 1179.91,-1649.38 1418.09,-1649.38 1418.09,-1649.38 1424.09,-1649.38 1430.09,-1655.38 1430.09,-1661.38 1430.09,-1661.38 1430.09,-1740.34 1430.09,-1740.34 1430.09,-1746.34 1424.09,-1752.34 1418.09,-1752.34" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="1299" y="-1736.84" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">.provenance/ directory watcher</text>
+<text xml:space="preserve" text-anchor="middle" x="1299" y="-1725.59" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">ONE watcher on the DIRECTORY, not one per file, and</text>
+<text xml:space="preserve" text-anchor="middle" x="1299" y="-1714.34" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">distinct from the files_under_review watchers.</text>
+<text xml:space="preserve" text-anchor="middle" x="1299" y="-1703.09" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">Created BEFORE session.start is chained, and whether</text>
+<text xml:space="preserve" text-anchor="middle" x="1299" y="-1691.84" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">it could be created IS witness_capture — no second,</text>
+<text xml:space="preserve" text-anchor="middle" x="1299" y="-1680.59" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">throwaway probe that could disagree with the wiring.</text>
+<text xml:space="preserve" text-anchor="middle" x="1299" y="-1669.34" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">Callbacks enqueue a basename and return —</text>
+<text xml:space="preserve" text-anchor="middle" x="1299" y="-1658.09" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">no I/O, no hashing, no parsing on the callback</text>
 </g>
 
 <g id="node14" class="node">
 <title>drain</title>
-<path stroke-width="1.3" d="M1302.46,-1513.38C1302.46,-1513.38 1105.54,-1513.38 1105.54,-1513.38 1099.54,-1513.38 1093.54,-1507.38 1093.54,-1501.38 1093.54,-1501.38 1093.54,-1430.67 1093.54,-1430.67 1093.54,-1424.67 1099.54,-1418.67 1105.54,-1418.67 1105.54,-1418.67 1302.46,-1418.67 1302.46,-1418.67 1308.46,-1418.67 1314.46,-1424.67 1314.46,-1430.67 1314.46,-1430.67 1314.46,-1501.38 1314.46,-1501.38 1314.46,-1507.38 1308.46,-1513.38 1302.46,-1513.38" class="f-uix s-uix"/>
-<text xml:space="preserve" text-anchor="middle" x="1204" y="-1498.83" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">peer&#45;observation drain</text>
-<text xml:space="preserve" text-anchor="middle" x="1204" y="-1489.83" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">every 100 entries and at dispose — never on the</text>
-<text xml:space="preserve" text-anchor="middle" x="1204" y="-1480.83" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">watcher callback. An unchanged file is NOT</text>
-<text xml:space="preserve" text-anchor="middle" x="1204" y="-1471.83" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">re&#45;emitted. Own files excluded by name.</text>
-<text xml:space="preserve" text-anchor="middle" x="1204" y="-1462.83" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">A LOCAL read failure (EACCES/EIO) is a fact about</text>
-<text xml:space="preserve" text-anchor="middle" x="1204" y="-1453.83" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">THIS machine, not the partner&#39;s file: emit nothing.</text>
-<text xml:space="preserve" text-anchor="middle" x="1204" y="-1444.83" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">An unreadable chain ⇒ state unparseable, with all</text>
-<text xml:space="preserve" text-anchor="middle" x="1204" y="-1435.08" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">three chain fields null.</text>
-<text xml:space="preserve" text-anchor="middle" x="1204" y="-1426.08" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">Never rename, rewrite or delete a foreign file.</text>
+<path stroke-width="1.3" d="M1296.46,-1553.88C1296.46,-1553.88 1099.54,-1553.88 1099.54,-1553.88 1093.54,-1553.88 1087.54,-1547.88 1087.54,-1541.88 1087.54,-1541.88 1087.54,-1457.67 1087.54,-1457.67 1087.54,-1451.67 1093.54,-1445.67 1099.54,-1445.67 1099.54,-1445.67 1296.46,-1445.67 1296.46,-1445.67 1302.46,-1445.67 1308.46,-1451.67 1308.46,-1457.67 1308.46,-1457.67 1308.46,-1541.88 1308.46,-1541.88 1308.46,-1547.88 1302.46,-1553.88 1296.46,-1553.88" class="f-uix s-uix"/>
+<text xml:space="preserve" text-anchor="middle" x="1198" y="-1539.33" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">peer&#45;observation drain</text>
+<text xml:space="preserve" text-anchor="middle" x="1198" y="-1528.83" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">every 100 entries and at dispose — never on the</text>
+<text xml:space="preserve" text-anchor="middle" x="1198" y="-1518.33" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">watcher callback. An unchanged file is NOT</text>
+<text xml:space="preserve" text-anchor="middle" x="1198" y="-1507.83" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">re&#45;emitted. Own files excluded by name.</text>
+<text xml:space="preserve" text-anchor="middle" x="1198" y="-1497.33" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">A LOCAL read failure (EACCES/EIO) is a fact about</text>
+<text xml:space="preserve" text-anchor="middle" x="1198" y="-1486.83" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">THIS machine, not the partner&#39;s file: emit nothing.</text>
+<text xml:space="preserve" text-anchor="middle" x="1198" y="-1476.33" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">An unreadable chain ⇒ state unparseable, with all</text>
+<text xml:space="preserve" text-anchor="middle" x="1198" y="-1465.08" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">three chain fields null.</text>
+<text xml:space="preserve" text-anchor="middle" x="1198" y="-1454.58" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">Never rename, rewrite or delete a foreign file.</text>
 </g>
 
 <g id="edge17" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M1275.25,-1607.12C1261.97,-1581 1245.13,-1547.9 1231.16,-1520.43" class="s-edge"/>
-<polygon stroke-width="1.1" points="1233.2,-1519.82 1228.61,-1515.42 1229.46,-1521.72 1233.2,-1519.82" class="a-edge s-edge"/>
-<text xml:space="preserve" text-anchor="middle" x="1293.19" y="-1561.59" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">a basename on a Set,</text>
-<text xml:space="preserve" text-anchor="middle" x="1293.19" y="-1552.59" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">nothing more</text>
+<path fill="none" stroke-width="1.1" d="M1273.12,-1648.85C1259.54,-1622.08 1242.81,-1589.11 1228.59,-1561.08" class="s-edge"/>
+<polygon stroke-width="1.1" points="1230.56,-1560.32 1225.98,-1555.92 1226.82,-1562.22 1230.56,-1560.32" class="a-edge s-edge"/>
+<text xml:space="preserve" text-anchor="middle" x="1290.9" y="-1603.59" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">a basename on a Set,</text>
+<text xml:space="preserve" text-anchor="middle" x="1290.9" y="-1593.84" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">nothing more</text>
 </g>
 
 <g id="edge19" class="edge">
 
-<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M1341.53,-1606.97C1399.99,-1547.33 1507.85,-1439.49 1605.75,-1353.67 1721.86,-1251.88 1866.61,-1141.42 1939.85,-1086.61" class="s-rec"/>
-<polygon stroke-width="1.1" points="1940.98,-1088.4 1944.52,-1083.12 1938.46,-1085.03 1940.98,-1088.4" class="a-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="1647.38" y="-1368.38" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">could the ONE watcher</text>
-<text xml:space="preserve" text-anchor="middle" x="1647.38" y="-1359.38" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">be created?</text>
+<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M1343.96,-1648.83C1402.22,-1583.68 1508.08,-1468.58 1606.75,-1378.42 1719.7,-1275.22 1863.11,-1166.14 1937.73,-1110.89" class="s-rec"/>
+<polygon stroke-width="1.1" points="1938.95,-1112.6 1942.52,-1107.35 1936.45,-1109.23 1938.95,-1112.6" class="a-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="1648.38" y="-1395.01" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">could the ONE watcher</text>
+<text xml:space="preserve" text-anchor="middle" x="1648.38" y="-1385.26" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">be created?</text>
 </g>
 
 <g id="node10" class="node">
 <title>anomaly</title>
-<path stroke-width="1.3" d="M921.64,-1311.8C921.64,-1311.8 833.43,-1281.74 833.43,-1281.74 827.75,-1279.81 827.75,-1275.93 833.43,-1274 833.43,-1274 921.64,-1243.94 921.64,-1243.94 927.32,-1242.01 938.68,-1242.01 944.36,-1243.94 944.36,-1243.94 1032.57,-1274 1032.57,-1274 1038.25,-1275.93 1038.25,-1279.81 1032.57,-1281.74 1032.57,-1281.74 944.36,-1311.8 944.36,-1311.8 938.68,-1313.73 927.32,-1313.73 921.64,-1311.8" class="f-uix s-uix"/>
-<text xml:space="preserve" text-anchor="middle" x="933" y="-1283.3" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">paste reconciler — every 5 s</text>
-<text xml:space="preserve" text-anchor="middle" x="933" y="-1274.3" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">intercepted vs large&#45;insert</text>
-<text xml:space="preserve" text-anchor="middle" x="933" y="-1265.3" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">counts differ by &gt; 1?</text>
+<path stroke-width="1.3" d="M923.59,-1336.71C923.59,-1336.71 829.99,-1306.33 829.99,-1306.33 824.28,-1304.47 824.28,-1300.77 829.99,-1298.91 829.99,-1298.91 923.59,-1268.53 923.59,-1268.53 929.29,-1266.67 940.71,-1266.67 946.41,-1268.53 946.41,-1268.53 1040.01,-1298.91 1040.01,-1298.91 1045.72,-1300.77 1045.72,-1304.47 1040.01,-1306.33 1040.01,-1306.33 946.41,-1336.71 946.41,-1336.71 940.71,-1338.57 929.29,-1338.57 923.59,-1336.71" class="f-uix s-uix"/>
+<text xml:space="preserve" text-anchor="middle" x="935" y="-1310.3" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">paste reconciler — every 5 s</text>
+<text xml:space="preserve" text-anchor="middle" x="935" y="-1299.8" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">intercepted vs large&#45;insert</text>
+<text xml:space="preserve" text-anchor="middle" x="935" y="-1289.3" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">counts differ by &gt; 1?</text>
 </g>
 
 <g id="edge5" class="edge">
 
-<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M929.47,-1443.31C930.1,-1413.99 931.23,-1361.08 932.05,-1323.19" class="s-hum"/>
-<polygon stroke-width="1.1" points="934.14,-1323.54 932.17,-1317.49 929.94,-1323.45 934.14,-1323.54" class="a-hum s-hum"/>
-<text xml:space="preserve" text-anchor="middle" x="949.73" y="-1368.38" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">counters,</text>
-<text xml:space="preserve" text-anchor="middle" x="949.73" y="-1359.38" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">not events</text>
+<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M924.4,-1476.01C926.33,-1444.58 929.86,-1387.28 932.31,-1347.41" class="s-hum"/>
+<polygon stroke-width="1.1" points="934.38,-1347.96 932.65,-1341.84 930.19,-1347.7 934.38,-1347.96" class="a-hum s-hum"/>
+<text xml:space="preserve" text-anchor="middle" x="948.45" y="-1395.01" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">counters,</text>
+<text xml:space="preserve" text-anchor="middle" x="948.45" y="-1385.26" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">not events</text>
 </g>
 
 <g id="edge4" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M950.95,-1443.27C978.9,-1415.05 1028,-1363.75 1065,-1315.67 1110.36,-1256.73 1103.5,-1228 1155.75,-1175.07 1177.21,-1153.34 1193.31,-1160.42 1213,-1137.07 1248.69,-1094.74 1306.94,-942.29 1331.96,-874.07" class="s-ana"/>
-<polygon stroke-width="1.1" points="1333.9,-874.88 1333.99,-868.52 1329.96,-873.44 1333.9,-874.88" class="a-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="1221.38" y="-1189.78" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">one paste event — or doc.change</text>
-<text xml:space="preserve" text-anchor="middle" x="1221.38" y="-1180.78" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">source=paste_likely if it cannot replay</text>
+<path fill="none" stroke-width="1.1" d="M947.94,-1475.89C979.3,-1446.39 1033.77,-1392.65 1073,-1340.42 1117.2,-1281.58 1105.97,-1250.84 1156.75,-1197.57 1178.08,-1175.2 1195.04,-1183.17 1215,-1159.57 1250.59,-1117.5 1307.53,-966.25 1332.54,-896.88" class="s-ana"/>
+<polygon stroke-width="1.1" points="1334.38,-897.96 1334.44,-891.6 1330.43,-896.54 1334.38,-897.96" class="a-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="1222.38" y="-1214.16" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">one paste event — or doc.change</text>
+<text xml:space="preserve" text-anchor="middle" x="1222.38" y="-1204.41" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">source=paste_likely if it cannot replay</text>
 </g>
 
 <g id="edge6" class="edge">
 
-<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M882.38,-1256.84C857.97,-1244.62 830.49,-1226.57 814,-1202.07 776.04,-1145.66 778.87,-985.48 802.5,-956.27 854.7,-891.75 1082.81,-861.68 1225.8,-848.93" class="s-bad"/>
-<polygon stroke-width="1.1" points="1225.94,-851.03 1231.73,-848.41 1225.57,-846.85 1225.94,-851.03" class="a-bad s-bad"/>
-<text xml:space="preserve" text-anchor="middle" x="840.75" y="-1048.13" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">yes → paste.anomaly</text>
+<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M883.82,-1280.89C857.88,-1268.34 827.42,-1250.2 806,-1226.82 730.93,-1144.88 704.26,-1064.89 774.5,-978.77 830.47,-910.14 1076.95,-880.61 1227.03,-868.8" class="s-bad"/>
+<polygon stroke-width="1.1" points="1227.06,-870.9 1232.88,-868.34 1226.74,-866.71 1227.06,-870.9" class="a-bad s-bad"/>
+<text xml:space="preserve" text-anchor="middle" x="812.75" y="-1070.26" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">yes → paste.anomaly</text>
 </g>
 
 <g id="edge8" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M696.78,-1444.39C697.94,-1413.42 700.16,-1354.44 701.61,-1315.89" class="s-rec"/>
-<polygon stroke-width="1.1" points="703.7,-1316.21 701.82,-1310.13 699.5,-1316.05 703.7,-1316.21" class="a-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="726" y="-1363.88" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">source of truth</text>
+<path fill="none" stroke-width="1.1" d="M690.93,-1476.01C692.3,-1442.69 694.86,-1380.29 696.49,-1340.41" class="s-rec"/>
+<polygon stroke-width="1.1" points="698.57,-1340.98 696.72,-1334.9 694.37,-1340.81 698.57,-1340.98" class="a-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="720.59" y="-1390.13" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">source of truth</text>
 </g>
 
 <g id="node13" class="node">
 <title>explain</title>
-<path stroke-width="1.3" d="M1035.68,-1130.95C1035.68,-1130.95 910.67,-1056.79 910.67,-1056.79 905.51,-1053.73 905.51,-1047.61 910.67,-1044.55 910.67,-1044.55 1035.68,-970.39 1035.68,-970.39 1040.84,-967.33 1051.16,-967.33 1056.32,-970.39 1056.32,-970.39 1181.33,-1044.55 1181.33,-1044.55 1186.49,-1047.61 1186.49,-1053.73 1181.33,-1056.79 1181.33,-1056.79 1056.32,-1130.95 1056.32,-1130.95 1051.16,-1134.01 1040.84,-1134.01 1035.68,-1130.95" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="1046" y="-1087.6" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">does the live mark explain</text>
-<text xml:space="preserve" text-anchor="middle" x="1046" y="-1078.6" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">this PATH?</text>
-<text xml:space="preserve" text-anchor="middle" x="1046" y="-1069.6" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">one mark · 2 s window · a Set of up to</text>
-<text xml:space="preserve" text-anchor="middle" x="1046" y="-1060.6" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">64 distinct paths, not a single slot —</text>
-<text xml:space="preserve" text-anchor="middle" x="1046" y="-1051.6" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">so one git pull explains every file it</text>
-<text xml:space="preserve" text-anchor="middle" x="1046" y="-1042.6" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">rewrote, not just the first.</text>
-<text xml:space="preserve" text-anchor="middle" x="1046" y="-1033.6" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">KEPT, not a bridge: it is the only</text>
-<text xml:space="preserve" text-anchor="middle" x="1046" y="-1024.6" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">mitigation for a solo, 1.x or unenrolled</text>
-<text xml:space="preserve" text-anchor="middle" x="1046" y="-1015.6" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">scope. Where content disagrees,</text>
-<text xml:space="preserve" text-anchor="middle" x="1046" y="-1006.6" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">CONTENT WINS.</text>
+<path stroke-width="1.3" d="M1022.44,-1153.87C1022.44,-1153.87 883.49,-1078.87 883.49,-1078.87 878.21,-1076.02 878.21,-1070.32 883.49,-1067.47 883.49,-1067.47 1022.44,-992.47 1022.44,-992.47 1027.72,-989.62 1038.28,-989.62 1043.56,-992.47 1043.56,-992.47 1182.51,-1067.47 1182.51,-1067.47 1187.79,-1070.32 1187.79,-1076.02 1182.51,-1078.87 1182.51,-1078.87 1043.56,-1153.87 1043.56,-1153.87 1038.28,-1156.72 1027.72,-1156.72 1022.44,-1153.87" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="1033" y="-1117.6" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">does the live mark explain</text>
+<text xml:space="preserve" text-anchor="middle" x="1033" y="-1107.1" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">this PATH?</text>
+<text xml:space="preserve" text-anchor="middle" x="1033" y="-1096.6" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">one mark · 2 s window · a Set of up to</text>
+<text xml:space="preserve" text-anchor="middle" x="1033" y="-1086.1" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">64 distinct paths, not a single slot —</text>
+<text xml:space="preserve" text-anchor="middle" x="1033" y="-1075.6" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">so one git pull explains every file it</text>
+<text xml:space="preserve" text-anchor="middle" x="1033" y="-1065.1" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">rewrote, not just the first.</text>
+<text xml:space="preserve" text-anchor="middle" x="1033" y="-1054.6" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">KEPT, not a bridge: it is the only</text>
+<text xml:space="preserve" text-anchor="middle" x="1033" y="-1044.1" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">mitigation for a solo, 1.x or unenrolled</text>
+<text xml:space="preserve" text-anchor="middle" x="1033" y="-1033.6" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">scope. Where content disagrees,</text>
+<text xml:space="preserve" text-anchor="middle" x="1033" y="-1023.1" font-family="Helvetica,sans-Serif" font-size="8.50" class="t-ink">CONTENT WINS.</text>
 </g>
 
 <g id="edge10" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M731.36,-1258.25C783.35,-1224.12 895.48,-1150.5 970.85,-1101.01" class="s-rec"/>
-<polygon stroke-width="1.1" points="971.86,-1102.86 975.72,-1097.81 969.56,-1099.35 971.86,-1102.86" class="a-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="862.96" y="-1185.28" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">differ</text>
+<path fill="none" stroke-width="1.1" d="M725.99,-1282.62C776.15,-1248.56 883,-1176.01 956.42,-1126.16" class="s-rec"/>
+<polygon stroke-width="1.1" points="957.37,-1128.06 961.15,-1122.95 955.01,-1124.58 957.37,-1128.06" class="a-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="854.44" y="-1209.28" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">differ</text>
 </g>
 
 <g id="edge9" class="edge">
 
-<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M692.52,-1250.97C670.61,-1192.19 627.17,-1046.82 692.5,-956.27 753.47,-871.76 1055.25,-848.98 1225.88,-842.87" class="s-hum"/>
-<polygon stroke-width="1.1" points="1225.82,-844.97 1231.74,-842.67 1225.67,-840.78 1225.82,-844.97" class="a-hum s-hum"/>
-<text xml:space="preserve" text-anchor="middle" x="733.75" y="-1048.13" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">match → ordinary save</text>
+<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M682.88,-1277.76C648.49,-1220.16 572.59,-1071.47 641.5,-978.77 709.62,-887.13 1044.77,-866.75 1226.8,-862.52" class="s-hum"/>
+<polygon stroke-width="1.1" points="1226.66,-864.63 1232.62,-862.39 1226.57,-860.43 1226.66,-864.63" class="a-hum s-hum"/>
+<text xml:space="preserve" text-anchor="middle" x="682.75" y="-1070.26" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">match → ordinary save</text>
 </g>
 
 <g id="edge11" class="edge">
 
-<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M1087.27,-988.41C1108.32,-960.89 1135.93,-929.84 1166.5,-908.27 1188.88,-892.48 1215.43,-879.81 1241.09,-869.91" class="s-hum"/>
-<polygon stroke-width="1.1" points="1241.51,-872 1246.38,-867.92 1240.03,-868.07 1241.51,-872" class="a-hum s-hum"/>
-<text xml:space="preserve" text-anchor="middle" x="1195.75" y="-914.73" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">yes → attributed</text>
+<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M1079.29,-1011.5C1103.17,-983.47 1134.23,-951.53 1167.5,-929.27 1189.29,-914.69 1214.67,-902.64 1239.31,-892.96" class="s-hum"/>
+<polygon stroke-width="1.1" points="1239.84,-895.01 1244.68,-890.89 1238.33,-891.09 1239.84,-895.01" class="a-hum s-hum"/>
+<text xml:space="preserve" text-anchor="middle" x="1196.75" y="-936.11" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">yes → attributed</text>
 </g>
 
 <g id="edge12" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M1029.81,-973.4C1029.12,-950.31 1033.17,-926.32 1047.75,-908.27 1070.42,-880.2 1153.46,-862.82 1225.88,-852.73" class="s-bad"/>
-<polygon stroke-width="1.1" points="1225.99,-854.84 1231.65,-851.94 1225.42,-850.67 1225.99,-854.84" class="a-bad s-bad"/>
-<text xml:space="preserve" text-anchor="middle" x="1092.38" y="-914.73" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">no → fs.external_change</text>
+<path fill="none" stroke-width="1.1" d="M1021.54,-992.37C1022.46,-969.71 1027.93,-946.53 1042.75,-929.27 1066.92,-901.12 1152.87,-883.67 1226.97,-873.57" class="s-bad"/>
+<polygon stroke-width="1.1" points="1227.24,-875.66 1232.91,-872.78 1226.68,-871.49 1227.24,-875.66" class="a-bad s-bad"/>
+<text xml:space="preserve" text-anchor="middle" x="1087.38" y="-936.11" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">no → fs.external_change</text>
 </g>
 
 <g id="edge21" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M1223.86,-1418.42C1245.16,-1366.55 1278.42,-1279.78 1297,-1202.07 1325.27,-1083.8 1337.58,-939.42 1341.96,-874.8" class="s-uix"/>
-<polygon stroke-width="1.1" points="1344.05,-875.1 1342.35,-868.98 1339.86,-874.83 1344.05,-875.1" class="a-uix s-uix"/>
-<text xml:space="preserve" text-anchor="middle" x="1379.34" y="-1194.28" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">peer.observed — a FILE and a</text>
-<text xml:space="preserve" text-anchor="middle" x="1379.34" y="-1185.28" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">CHAIN POSITION. No student ref, no key,</text>
-<text xml:space="preserve" text-anchor="middle" x="1379.34" y="-1176.28" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">no git author, no path outside .provenance/</text>
+<path fill="none" stroke-width="1.1" d="M1221.78,-1445.2C1244.79,-1391.14 1278.91,-1304.75 1298,-1226.82 1327.06,-1108.16 1338.93,-963.14 1343.07,-897.27" class="s-uix"/>
+<polygon stroke-width="1.1" points="1345.15,-897.79 1343.42,-891.67 1340.95,-897.53 1345.15,-897.79" class="a-uix s-uix"/>
+<text xml:space="preserve" text-anchor="middle" x="1380.52" y="-1219.03" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">peer.observed — a FILE and a</text>
+<text xml:space="preserve" text-anchor="middle" x="1380.52" y="-1209.28" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">CHAIN POSITION. No student ref, no key,</text>
+<text xml:space="preserve" text-anchor="middle" x="1380.52" y="-1199.53" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">no git author, no path outside .provenance/</text>
 </g>
 
 <g id="node18" class="node">
 <title>gate</title>
-<path stroke-width="1.3" d="M2037.92,-865.66C2037.92,-865.66 1986.54,-844.28 1986.54,-844.28 1981,-841.97 1981,-837.37 1986.54,-835.06 1986.54,-835.06 2037.92,-813.68 2037.92,-813.68 2043.46,-811.37 2054.54,-811.37 2060.08,-813.68 2060.08,-813.68 2111.46,-835.06 2111.46,-835.06 2117,-837.37 2117,-841.97 2111.46,-844.28 2111.46,-844.28 2060.08,-865.66 2060.08,-865.66 2054.54,-867.97 2043.46,-867.97 2037.92,-865.66" class="f-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="2049" y="-840.87" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">captured under</text>
-<text xml:space="preserve" text-anchor="middle" x="2049" y="-831.12" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">this policy?</text>
+<path stroke-width="1.3" d="M2126.89,-886.73C2126.89,-886.73 2074.17,-865.21 2074.17,-865.21 2068.61,-862.94 2068.61,-858.4 2074.17,-856.13 2074.17,-856.13 2126.89,-834.61 2126.89,-834.61 2132.45,-832.34 2143.55,-832.34 2149.11,-834.61 2149.11,-834.61 2201.83,-856.13 2201.83,-856.13 2207.39,-858.4 2207.39,-862.94 2201.83,-865.21 2201.83,-865.21 2149.11,-886.73 2149.11,-886.73 2143.55,-889 2132.45,-889 2126.89,-886.73" class="f-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="2138" y="-862.62" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">captured under</text>
+<text xml:space="preserve" text-anchor="middle" x="2138" y="-852.12" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">this policy?</text>
 </g>
 
 <g id="edge22" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M1454.5,-839.67C1625.07,-839.67 1795.64,-839.67 1966.21,-839.67" class="s-edge"/>
-<polygon stroke-width="1.1" points="1966.15,-841.77 1972.15,-839.67 1966.15,-837.57 1966.15,-841.77" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M1455.35,-860.67C1654.99,-860.67 1854.63,-860.67 2054.27,-860.67" class="s-edge"/>
+<polygon stroke-width="1.1" points="2054,-862.77 2060,-860.67 2054,-858.57 2054,-862.77" class="a-edge s-edge"/>
 </g>
 
 <g id="node16" class="node">
 <title>polic</title>
-<path stroke-width="1.3" d="M2367.59,-1076.65C2367.59,-1076.65 2156.41,-1076.65 2156.41,-1076.65 2150.41,-1076.65 2144.41,-1070.65 2144.41,-1064.65 2144.41,-1064.65 2144.41,-1036.69 2144.41,-1036.69 2144.41,-1030.69 2150.41,-1024.69 2156.41,-1024.69 2156.41,-1024.69 2367.59,-1024.69 2367.59,-1024.69 2373.59,-1024.69 2379.59,-1030.69 2379.59,-1036.69 2379.59,-1036.69 2379.59,-1064.65 2379.59,-1064.65 2379.59,-1070.65 2373.59,-1076.65 2367.59,-1076.65" class="f-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="2262" y="-1061.62" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">capture policy</text>
-<text xml:space="preserve" text-anchor="middle" x="2262" y="-1051.87" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">resolved once from the course&#45;signed manifest</text>
-<text xml:space="preserve" text-anchor="middle" x="2262" y="-1042.12" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">selection_change · focus_change · terminal ·</text>
-<text xml:space="preserve" text-anchor="middle" x="2262" y="-1032.37" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">heartbeat_interval_ms — everything else is FLOOR</text>
+<path stroke-width="1.3" d="M2349.21,-1105.9C2349.21,-1105.9 2156.79,-1105.9 2156.79,-1105.9 2150.79,-1105.9 2144.79,-1099.9 2144.79,-1093.9 2144.79,-1093.9 2144.79,-1052.44 2144.79,-1052.44 2144.79,-1046.44 2150.79,-1040.44 2156.79,-1040.44 2156.79,-1040.44 2349.21,-1040.44 2349.21,-1040.44 2355.21,-1040.44 2361.21,-1046.44 2361.21,-1052.44 2361.21,-1052.44 2361.21,-1093.9 2361.21,-1093.9 2361.21,-1099.9 2355.21,-1105.9 2349.21,-1105.9" class="f-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="2253" y="-1090.87" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">capture policy</text>
+<text xml:space="preserve" text-anchor="middle" x="2253" y="-1080.37" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">resolved once from the course&#45;signed manifest</text>
+<text xml:space="preserve" text-anchor="middle" x="2253" y="-1069.87" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">selection_change · focus_change · terminal ·</text>
+<text xml:space="preserve" text-anchor="middle" x="2253" y="-1059.37" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">cell_execute · heartbeat_interval_ms —</text>
+<text xml:space="preserve" text-anchor="middle" x="2253" y="-1048.87" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">everything else is FLOOR</text>
 </g>
 
 <g id="edge23" class="edge">
 
-<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M2235.99,-1024.12C2207.16,-995.79 2159.27,-948.75 2118,-908.27 2104.07,-894.6 2088.54,-879.39 2075.75,-866.87" class="s-fmt"/>
-<polygon stroke-width="1.1" points="2077.4,-865.54 2071.64,-862.84 2074.46,-868.54 2077.4,-865.54" class="a-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="2187.25" y="-918.48" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">one lookup in a frozen map —</text>
-<text xml:space="preserve" text-anchor="middle" x="2187.25" y="-909.48" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">cheap enough for the firehose</text>
+<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M2235.53,-1040.2C2213.74,-1000.3 2176.7,-932.5 2155.08,-892.93" class="s-fmt"/>
+<polygon stroke-width="1.1" points="2157.01,-892.08 2152.29,-887.82 2153.32,-894.09 2157.01,-892.08" class="a-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="2238.82" y="-940.98" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">one lookup in a frozen map —</text>
+<text xml:space="preserve" text-anchor="middle" x="2238.82" y="-931.23" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">cheap enough for the firehose</text>
 </g>
 
 <g id="edge20" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M1965.12,-1019.32C1939.29,-986.04 1893.07,-933.95 1840,-908.27 1775.28,-876.95 1587.04,-857.88 1461.97,-848.3" class="s-rec"/>
-<polygon stroke-width="1.1" points="1462.37,-846.23 1456.23,-847.87 1462.05,-850.42 1462.37,-846.23" class="a-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="1956.34" y="-918.48" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">rides in session.start at seq 0 — the WIRING that</text>
-<text xml:space="preserve" text-anchor="middle" x="1956.34" y="-909.48" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">consumes both signals only starts afterwards</text>
+<path fill="none" stroke-width="1.1" d="M1965.02,-1039.97C1939.04,-1006.29 1893.47,-954.84 1841,-929.27 1776.37,-897.78 1588.09,-878.76 1463,-869.24" class="s-rec"/>
+<polygon stroke-width="1.1" points="1463.4,-867.16 1457.26,-868.81 1463.09,-871.35 1463.4,-867.16" class="a-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="1957.43" y="-940.98" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">rides in session.start at seq 0 — the WIRING that</text>
+<text xml:space="preserve" text-anchor="middle" x="1957.43" y="-931.23" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">consumes both signals only starts afterwards</text>
 </g>
 
 <g id="node19" class="node">
 <title>drop</title>
-<path stroke-width="1.3" d="M2076.84,-724.07C2076.84,-724.07 1885.16,-724.07 1885.16,-724.07 1879.16,-724.07 1873.16,-718.07 1873.16,-712.07 1873.16,-712.07 1873.16,-684.11 1873.16,-684.11 1873.16,-678.11 1879.16,-672.11 1885.16,-672.11 1885.16,-672.11 2076.84,-672.11 2076.84,-672.11 2082.84,-672.11 2088.84,-678.11 2088.84,-684.11 2088.84,-684.11 2088.84,-712.07 2088.84,-712.07 2088.84,-718.07 2082.84,-724.07 2076.84,-724.07" class="f-hum s-hum"/>
-<text xml:space="preserve" text-anchor="middle" x="1981" y="-709.04" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink2">dropped at the ONE choke point —</text>
-<text xml:space="preserve" text-anchor="middle" x="1981" y="-699.29" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink2">and BEFORE chaining, so it consumes no seq.</text>
-<text xml:space="preserve" text-anchor="middle" x="1981" y="-689.54" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink2">Dropping after would leave a gap that</text>
-<text xml:space="preserve" text-anchor="middle" x="1981" y="-679.79" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink2">validation check 4 reads as a deletion.</text>
+<path stroke-width="1.3" d="M2077.84,-744.32C2077.84,-744.32 1886.16,-744.32 1886.16,-744.32 1880.16,-744.32 1874.16,-738.32 1874.16,-732.32 1874.16,-732.32 1874.16,-701.36 1874.16,-701.36 1874.16,-695.36 1880.16,-689.36 1886.16,-689.36 1886.16,-689.36 2077.84,-689.36 2077.84,-689.36 2083.84,-689.36 2089.84,-695.36 2089.84,-701.36 2089.84,-701.36 2089.84,-732.32 2089.84,-732.32 2089.84,-738.32 2083.84,-744.32 2077.84,-744.32" class="f-hum s-hum"/>
+<text xml:space="preserve" text-anchor="middle" x="1982" y="-729.29" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink2">dropped at the ONE choke point —</text>
+<text xml:space="preserve" text-anchor="middle" x="1982" y="-718.79" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink2">and BEFORE chaining, so it consumes no seq.</text>
+<text xml:space="preserve" text-anchor="middle" x="1982" y="-708.29" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink2">Dropping after would leave a gap that</text>
+<text xml:space="preserve" text-anchor="middle" x="1982" y="-697.79" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink2">validation check 4 reads as a deletion.</text>
 </g>
 
 <g id="edge24" class="edge">
 
-<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M2036.84,-813.72C2025.6,-790.64 2008.83,-756.21 1996.6,-731.11" class="s-hum"/>
-<polygon stroke-width="1.1" points="1998.53,-730.27 1994.01,-725.8 1994.75,-732.11 1998.53,-730.27" class="a-hum s-hum"/>
-<text xml:space="preserve" text-anchor="middle" x="2019.5" y="-763.28" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">no</text>
+<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M2115.32,-839.05C2089.54,-815.61 2047.16,-777.08 2017.11,-749.76" class="s-hum"/>
+<polygon stroke-width="1.1" points="2018.73,-748.4 2012.88,-745.92 2015.91,-751.51 2018.73,-748.4" class="a-hum s-hum"/>
+<text xml:space="preserve" text-anchor="middle" x="2064.5" y="-784.28" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">no</text>
 </g>
 
 <g id="node20" class="node">
 <title>env</title>
-<path stroke-width="1.3" d="M2253.39,-714.32C2253.39,-714.32 2142.61,-714.32 2142.61,-714.32 2137.2,-714.32 2131.79,-708.91 2131.79,-703.5 2131.79,-703.5 2131.79,-692.68 2131.79,-692.68 2131.79,-687.27 2137.2,-681.86 2142.61,-681.86 2142.61,-681.86 2253.39,-681.86 2253.39,-681.86 2258.8,-681.86 2264.21,-687.27 2264.21,-692.68 2264.21,-692.68 2264.21,-703.5 2264.21,-703.5 2264.21,-708.91 2258.8,-714.32 2253.39,-714.32" class="f-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="2198" y="-698.82" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">envelope</text>
-<text xml:space="preserve" text-anchor="middle" x="2198" y="-689.07" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">seq · t · wall · kind · data</text>
+<path stroke-width="1.3" d="M2253.39,-734.57C2253.39,-734.57 2144.61,-734.57 2144.61,-734.57 2138.7,-734.57 2132.79,-728.66 2132.79,-722.75 2132.79,-722.75 2132.79,-710.93 2132.79,-710.93 2132.79,-705.02 2138.7,-699.11 2144.61,-699.11 2144.61,-699.11 2253.39,-699.11 2253.39,-699.11 2259.3,-699.11 2265.21,-705.02 2265.21,-710.93 2265.21,-710.93 2265.21,-722.75 2265.21,-722.75 2265.21,-728.66 2259.3,-734.57 2253.39,-734.57" class="f-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="2199" y="-719.07" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">envelope</text>
+<text xml:space="preserve" text-anchor="middle" x="2199" y="-707.82" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">seq · t · wall · kind · data</text>
 </g>
 
 <g id="edge25" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M2071.31,-817.77C2099.47,-791.39 2147.62,-746.28 2175.75,-719.93" class="s-fmt"/>
-<polygon stroke-width="1.1" points="2176.94,-721.69 2179.89,-716.06 2174.07,-718.63 2176.94,-721.69" class="a-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="2133.97" y="-763.28" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">yes</text>
+<path fill="none" stroke-width="1.1" d="M2149.05,-833.99C2160.34,-807.72 2177.75,-767.24 2188.75,-741.67" class="s-fmt"/>
+<polygon stroke-width="1.1" points="2190.57,-742.74 2191.02,-736.4 2186.72,-741.08 2190.57,-742.74" class="a-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="2176.33" y="-784.28" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">yes</text>
 </g>
 
 <g id="node21" class="node">
 <title>jcs</title>
-<path stroke-width="1.3" d="M2159.14,-595.11C2159.14,-595.11 2082.86,-595.11 2082.86,-595.11 2077.45,-595.11 2072.04,-589.7 2072.04,-584.29 2072.04,-584.29 2072.04,-573.47 2072.04,-573.47 2072.04,-568.06 2077.45,-562.65 2082.86,-562.65 2082.86,-562.65 2159.14,-562.65 2159.14,-562.65 2164.55,-562.65 2169.96,-568.06 2169.96,-573.47 2169.96,-573.47 2169.96,-584.29 2169.96,-584.29 2169.96,-589.7 2164.55,-595.11 2159.14,-595.11" class="f-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="2121" y="-579.61" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">JCS canonicalize</text>
-<text xml:space="preserve" text-anchor="middle" x="2121" y="-569.86" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">RFC 8785</text>
+<path stroke-width="1.3" d="M2139.14,-612.36C2139.14,-612.36 2064.86,-612.36 2064.86,-612.36 2058.95,-612.36 2053.04,-606.45 2053.04,-600.54 2053.04,-600.54 2053.04,-588.72 2053.04,-588.72 2053.04,-582.81 2058.95,-576.9 2064.86,-576.9 2064.86,-576.9 2139.14,-576.9 2139.14,-576.9 2145.05,-576.9 2150.96,-582.81 2150.96,-588.72 2150.96,-588.72 2150.96,-600.54 2150.96,-600.54 2150.96,-606.45 2145.05,-612.36 2139.14,-612.36" class="f-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="2102" y="-596.86" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">JCS canonicalize</text>
+<text xml:space="preserve" text-anchor="middle" x="2102" y="-585.61" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">RFC 8785</text>
 </g>
 
 <g id="edge26" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M2187.62,-681.28C2174.11,-660.72 2150.45,-624.7 2135.26,-601.59" class="s-edge"/>
-<polygon stroke-width="1.1" points="2137.18,-600.69 2132.13,-596.83 2133.67,-603 2137.18,-600.69" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M2185.1,-698.62C2168.18,-677.64 2139.51,-642.12 2120.67,-618.77" class="s-edge"/>
+<polygon stroke-width="1.1" points="2122.32,-617.47 2116.92,-614.12 2119.05,-620.11 2122.32,-617.47" class="a-edge s-edge"/>
 </g>
 
 <g id="node22" class="node">
 <title>hash</title>
-<path stroke-width="1.3" d="M2221.43,-485.65C2221.43,-485.65 2050.57,-485.65 2050.57,-485.65 2046.49,-485.65 2042.41,-481.57 2042.41,-477.49 2042.41,-477.49 2042.41,-469.33 2042.41,-469.33 2042.41,-465.25 2046.49,-461.17 2050.57,-461.17 2050.57,-461.17 2221.43,-461.17 2221.43,-461.17 2225.51,-461.17 2229.59,-465.25 2229.59,-469.33 2229.59,-469.33 2229.59,-477.49 2229.59,-477.49 2229.59,-481.57 2225.51,-485.65 2221.43,-485.65" class="f-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="2136" y="-469.26" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">hash = sha256(prev_hash ‖ canonical)</text>
+<path stroke-width="1.3" d="M2218.43,-499.9C2218.43,-499.9 2047.58,-499.9 2047.58,-499.9 2043.49,-499.9 2039.41,-495.82 2039.41,-491.74 2039.41,-491.74 2039.41,-483.58 2039.41,-483.58 2039.41,-479.5 2043.49,-475.42 2047.58,-475.42 2047.58,-475.42 2218.43,-475.42 2218.43,-475.42 2222.51,-475.42 2226.59,-479.5 2226.59,-483.58 2226.59,-483.58 2226.59,-491.74 2226.59,-491.74 2226.59,-495.82 2222.51,-499.9 2218.43,-499.9" class="f-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="2133" y="-484.26" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">hash = sha256(prev_hash ‖ canonical)</text>
 </g>
 
 <g id="edge27" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M2123.28,-562.17C2125.94,-543.78 2130.36,-513.35 2133.22,-493.59" class="s-edge"/>
-<polygon stroke-width="1.1" points="2135.29,-493.98 2134.07,-487.74 2131.13,-493.37 2135.29,-493.98" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.1" d="M2107.12,-576.3C2112.71,-557.38 2121.62,-527.18 2127.39,-507.64" class="s-edge"/>
+<polygon stroke-width="1.1" points="2129.35,-508.42 2129.04,-502.07 2125.33,-507.23 2129.35,-508.42" class="a-edge s-edge"/>
 </g>
 
 <g id="edge29" class="edge">
 
-<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M2146.19,-486.27C2159.3,-502.35 2181.52,-532.51 2191,-562.65 2202.81,-600.19 2202.11,-646.51 2200.25,-673.82" class="s-fmt"/>
-<polygon stroke-width="1.1" points="2198.17,-673.52 2199.8,-679.66 2202.36,-673.84 2198.17,-673.52" class="a-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="2259.93" y="-584.59" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">prev_hash advances in memory —</text>
-<text xml:space="preserve" text-anchor="middle" x="2259.93" y="-575.59" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">the .slog is never re&#45;read to</text>
-<text xml:space="preserve" text-anchor="middle" x="2259.93" y="-566.59" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">continue a chain</text>
+<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M2139.17,-500.32C2147.71,-516.91 2163.07,-548.45 2172,-576.9 2184.31,-616.12 2192.06,-663.41 2195.95,-691.47" class="s-fmt"/>
+<polygon stroke-width="1.1" points="2193.84,-691.54 2196.73,-697.21 2198.01,-690.98 2193.84,-691.54" class="a-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="2243.42" y="-601.46" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">prev_hash advances in memory —</text>
+<text xml:space="preserve" text-anchor="middle" x="2243.42" y="-591.71" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">the .slog is never re&#45;read to</text>
+<text xml:space="preserve" text-anchor="middle" x="2243.42" y="-581.96" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">continue a chain</text>
 </g>
 
 <g id="node23" class="node">
 <title>buf</title>
-<path stroke-width="1.3" d="M2046.27,-365.4C2046.27,-365.4 1883.73,-365.4 1883.73,-365.4 1878.33,-365.4 1872.91,-359.99 1872.91,-354.58 1872.91,-354.58 1872.91,-343.76 1872.91,-343.76 1872.91,-338.35 1878.33,-332.94 1883.73,-332.94 1883.73,-332.94 2046.27,-332.94 2046.27,-332.94 2051.68,-332.94 2057.09,-338.35 2057.09,-343.76 2057.09,-343.76 2057.09,-354.58 2057.09,-354.58 2057.09,-359.99 2051.68,-365.4 2046.27,-365.4" class="f-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="1965" y="-349.89" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">buffer policy</text>
-<text xml:space="preserve" text-anchor="middle" x="1965" y="-340.14" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">the firehose must not block the editor</text>
+<path stroke-width="1.3" d="M2046.64,-378.15C2046.64,-378.15 1885.36,-378.15 1885.36,-378.15 1879.45,-378.15 1873.54,-372.24 1873.54,-366.33 1873.54,-366.33 1873.54,-354.51 1873.54,-354.51 1873.54,-348.6 1879.45,-342.69 1885.36,-342.69 1885.36,-342.69 2046.64,-342.69 2046.64,-342.69 2052.55,-342.69 2058.46,-348.6 2058.46,-354.51 2058.46,-354.51 2058.46,-366.33 2058.46,-366.33 2058.46,-372.24 2052.55,-378.15 2046.64,-378.15" class="f-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="1966" y="-362.64" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">buffer policy</text>
+<text xml:space="preserve" text-anchor="middle" x="1966" y="-351.39" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">the firehose must not block the editor</text>
 </g>
 
 <g id="edge28" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M2115.01,-460.58C2098.49,-451.03 2075.05,-436.95 2055.5,-423.17 2032.08,-406.66 2006.8,-386.02 1988.93,-370.9" class="s-fmt"/>
-<polygon stroke-width="1.1" points="1990.37,-369.36 1984.44,-367.07 1987.65,-372.56 1990.37,-369.36" class="a-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="2083.25" y="-415.38" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">hash only —</text>
-<text xml:space="preserve" text-anchor="middle" x="2083.25" y="-406.38" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">never sign here</text>
+<path fill="none" stroke-width="1.1" d="M2113.05,-474.78C2097.33,-465.19 2075.06,-451.1 2056.5,-437.42 2033.3,-420.32 2008.31,-399.1 1990.48,-383.44" class="s-fmt"/>
+<polygon stroke-width="1.1" points="1992.33,-382.26 1986.44,-379.87 1989.55,-385.41 1992.33,-382.26" class="a-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="2084.25" y="-429.63" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">hash only —</text>
+<text xml:space="preserve" text-anchor="middle" x="2084.25" y="-419.88" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">never sign here</text>
 </g>
 
 <g id="node24" class="node">
 <title>atomic</title>
-<path stroke-width="1.3" d="M2381.71,-70.21C2381.71,-70.21 2204.29,-70.21 2204.29,-70.21 2198.29,-70.21 2192.29,-64.21 2192.29,-58.21 2192.29,-58.21 2192.29,-28 2192.29,-28 2192.29,-22 2198.29,-16 2204.29,-16 2204.29,-16 2381.71,-16 2381.71,-16 2387.71,-16 2393.71,-22 2393.71,-28 2393.71,-28 2393.71,-58.21 2393.71,-58.21 2393.71,-64.21 2387.71,-70.21 2381.71,-70.21" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="2293" y="-54.71" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">atomic replace — WHOLE files only</text>
-<text xml:space="preserve" text-anchor="middle" x="2293" y="-44.96" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">*.slog.meta · manifest.json · manifest.sig</text>
-<text xml:space="preserve" text-anchor="middle" x="2293" y="-35.21" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">manifest&#45;&lt;session_id&gt;.json · .sig</text>
-<text xml:space="preserve" text-anchor="middle" x="2293" y="-25.46" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">temp → fsync → rename</text>
+<path stroke-width="1.3" d="M2371.71,-73.96C2371.71,-73.96 2194.29,-73.96 2194.29,-73.96 2188.29,-73.96 2182.29,-67.96 2182.29,-61.96 2182.29,-61.96 2182.29,-28 2182.29,-28 2182.29,-22 2188.29,-16 2194.29,-16 2194.29,-16 2371.71,-16 2371.71,-16 2377.71,-16 2383.71,-22 2383.71,-28 2383.71,-28 2383.71,-61.96 2383.71,-61.96 2383.71,-67.96 2377.71,-73.96 2371.71,-73.96" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="2283" y="-58.46" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">atomic replace — WHOLE files only</text>
+<text xml:space="preserve" text-anchor="middle" x="2283" y="-47.21" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">*.slog.meta · manifest.json · manifest.sig</text>
+<text xml:space="preserve" text-anchor="middle" x="2283" y="-35.96" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">manifest&#45;&lt;session_id&gt;.json · .sig</text>
+<text xml:space="preserve" text-anchor="middle" x="2283" y="-24.71" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">temp → fsync → rename</text>
 </g>
 
 <g id="edge33" class="edge">
 
-<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M2205.56,-460.54C2259.3,-447.43 2330.63,-420.64 2368,-367.17 2434.09,-272.61 2439.65,-210.35 2386,-108.21 2379.03,-94.93 2367.92,-83.87 2355.77,-74.87" class="s-fmt"/>
-<polygon stroke-width="1.1" points="2357.21,-73.32 2351.09,-71.59 2354.79,-76.76 2357.21,-73.32" class="a-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="2446.98" y="-285.38" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">every 100:</text>
-<text xml:space="preserve" text-anchor="middle" x="2446.98" y="-276.38" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">signed checkpoint</text>
+<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M2200.28,-474.78C2254.2,-461.46 2326.92,-434.17 2365,-379.92 2433.63,-282.14 2443.33,-216.76 2386,-111.96 2378.73,-98.67 2367.52,-87.66 2355.12,-78.7" class="s-fmt"/>
+<polygon stroke-width="1.1" points="2356.46,-77.07 2350.32,-75.41 2354.08,-80.54 2356.46,-77.07" class="a-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="2446.86" y="-295.13" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">every 100:</text>
+<text xml:space="preserve" text-anchor="middle" x="2446.86" y="-285.38" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">signed checkpoint</text>
 </g>
 
 <g id="node25" class="node">
 <title>roll</title>
-<path stroke-width="1.3" d="M2335.34,-237.17C2335.34,-237.17 2002.66,-237.17 2002.66,-237.17 1996.66,-237.17 1990.66,-231.17 1990.66,-225.17 1990.66,-225.17 1990.66,-177.71 1990.66,-177.71 1990.66,-171.71 1996.66,-165.71 2002.66,-165.71 2002.66,-165.71 2335.34,-165.71 2335.34,-165.71 2341.34,-165.71 2347.34,-171.71 2347.34,-177.71 2347.34,-177.71 2347.34,-225.17 2347.34,-225.17 2347.34,-231.17 2341.34,-237.17 2335.34,-237.17" class="f-tra s-tra"/>
-<text xml:space="preserve" text-anchor="middle" x="2169" y="-222.14" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">ROLLING SEAL — rewritten, not written once</text>
-<text xml:space="preserve" text-anchor="middle" x="2169" y="-212.39" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">manifest&#45;&lt;session_id&gt;.json + .sig, ONE session per file,</text>
-<text xml:space="preserve" text-anchor="middle" x="2169" y="-202.64" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">signed by that session&#39;s OWN ephemeral key.</text>
-<text xml:space="preserve" text-anchor="middle" x="2169" y="-192.89" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">At session start · after checkpoints (60 s floor, deferred) ·</text>
-<text xml:space="preserve" text-anchor="middle" x="2169" y="-183.14" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">~1 s after a save · once more at dispose, and ONLY that last one carries final: true.</text>
-<text xml:space="preserve" text-anchor="middle" x="2169" y="-173.39" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">The git path never runs seal — this IS its seal.</text>
+<path stroke-width="1.3" d="M2335.09,-245.42C2335.09,-245.42 2000.91,-245.42 2000.91,-245.42 1994.91,-245.42 1988.91,-239.42 1988.91,-233.42 1988.91,-233.42 1988.91,-181.46 1988.91,-181.46 1988.91,-175.46 1994.91,-169.46 2000.91,-169.46 2000.91,-169.46 2335.09,-169.46 2335.09,-169.46 2341.09,-169.46 2347.09,-175.46 2347.09,-181.46 2347.09,-181.46 2347.09,-233.42 2347.09,-233.42 2347.09,-239.42 2341.09,-245.42 2335.09,-245.42" class="f-tra s-tra"/>
+<text xml:space="preserve" text-anchor="middle" x="2168" y="-230.39" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">ROLLING SEAL — rewritten, not written once</text>
+<text xml:space="preserve" text-anchor="middle" x="2168" y="-219.89" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">manifest&#45;&lt;session_id&gt;.json + .sig, ONE session per file,</text>
+<text xml:space="preserve" text-anchor="middle" x="2168" y="-209.39" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">signed by that session&#39;s OWN ephemeral key.</text>
+<text xml:space="preserve" text-anchor="middle" x="2168" y="-198.89" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">At session start · after checkpoints (60 s floor, deferred) ·</text>
+<text xml:space="preserve" text-anchor="middle" x="2168" y="-188.39" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">~1 s after a save · once more at dispose, and ONLY that last one carries final: true.</text>
+<text xml:space="preserve" text-anchor="middle" x="2168" y="-177.89" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">The git path never runs seal — this IS its seal.</text>
 </g>
 
 <g id="edge34" class="edge">
 
-<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M2137.42,-460.81C2141.92,-423.96 2156.07,-308.25 2163.81,-244.91" class="s-tra"/>
-<polygon stroke-width="1.1" points="2165.87,-245.32 2164.52,-239.11 2161.71,-244.81 2165.87,-245.32" class="a-tra s-tra"/>
-<text xml:space="preserve" text-anchor="middle" x="2255.6" y="-359.38" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">at session start, after checkpoints (60 s floor),</text>
-<text xml:space="preserve" text-anchor="middle" x="2255.6" y="-350.38" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">shortly after a save, and once more at dispose — AFTER</text>
-<text xml:space="preserve" text-anchor="middle" x="2255.6" y="-341.38" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">the peer drain, so the observations land in</text>
-<text xml:space="preserve" text-anchor="middle" x="2255.6" y="-332.38" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">the bytes this seal is about to commit to</text>
+<path fill="none" stroke-width="1.1" stroke-dasharray="5,2" d="M2134.46,-475.06C2139.16,-437.68 2154.09,-318.99 2162.36,-253.29" class="s-tra"/>
+<polygon stroke-width="1.1" points="2164.41,-253.8 2163.08,-247.59 2160.24,-253.28 2164.41,-253.8" class="a-tra s-tra"/>
+<text xml:space="preserve" text-anchor="middle" x="2253.29" y="-372.13" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">at session start, after checkpoints (60 s floor),</text>
+<text xml:space="preserve" text-anchor="middle" x="2253.29" y="-362.38" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">shortly after a save, and once more at dispose — AFTER</text>
+<text xml:space="preserve" text-anchor="middle" x="2253.29" y="-352.63" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">the peer drain, so the observations land in</text>
+<text xml:space="preserve" text-anchor="middle" x="2253.29" y="-342.88" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">the bytes this seal is about to commit to</text>
 </g>
 
 <g id="node27" class="node">
 <title>full</title>
-<path stroke-width="1.3" d="M1889.57,-222.51C1889.57,-222.51 1862.94,-207.37 1862.94,-207.37 1857.73,-204.41 1857.73,-198.47 1862.94,-195.51 1862.94,-195.51 1889.57,-180.37 1889.57,-180.37 1894.78,-177.41 1905.22,-177.41 1910.43,-180.37 1910.43,-180.37 1937.06,-195.51 1937.06,-195.51 1942.27,-198.47 1942.27,-204.41 1937.06,-207.37 1937.06,-207.37 1910.43,-222.51 1910.43,-222.51 1905.22,-225.47 1894.78,-225.47 1889.57,-222.51" class="f-panel s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="1900" y="-202.64" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">write</text>
-<text xml:space="preserve" text-anchor="middle" x="1900" y="-192.89" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">failed?</text>
+<path stroke-width="1.3" d="M1886.5,-228.63C1886.5,-228.63 1858.69,-213.25 1858.69,-213.25 1853.44,-210.34 1853.44,-204.54 1858.69,-201.63 1858.69,-201.63 1886.5,-186.25 1886.5,-186.25 1891.75,-183.34 1902.25,-183.34 1907.5,-186.25 1907.5,-186.25 1935.31,-201.63 1935.31,-201.63 1940.56,-204.54 1940.56,-210.34 1935.31,-213.25 1935.31,-213.25 1907.5,-228.63 1907.5,-228.63 1902.25,-231.54 1891.75,-231.54 1886.5,-228.63" class="f-panel s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="1897" y="-209.39" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">write</text>
+<text xml:space="preserve" text-anchor="middle" x="1897" y="-198.89" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">failed?</text>
 </g>
 
 <g id="edge30" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M1957.92,-332.3C1947.01,-307.85 1925.96,-260.64 1912.46,-230.38" class="s-srv"/>
-<polygon stroke-width="1.1" points="1914.41,-229.59 1910.05,-224.97 1910.58,-231.3 1914.41,-229.59" class="a-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="1975.48" y="-285.38" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">flush: append to the</text>
-<text xml:space="preserve" text-anchor="middle" x="1975.48" y="-276.38" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">open handle</text>
+<path fill="none" stroke-width="1.1" d="M1958.08,-342.1C1946.27,-316.25 1923.9,-267.3 1909.76,-236.36" class="s-srv"/>
+<polygon stroke-width="1.1" points="1911.8,-235.76 1907.39,-231.18 1907.98,-237.51 1911.8,-235.76" class="a-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="1974.96" y="-295.13" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">flush: append to the</text>
+<text xml:space="preserve" text-anchor="middle" x="1974.96" y="-285.38" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">open handle</text>
 </g>
 
 <g id="edge35" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M2182.43,-165.12C2190.31,-147.03 2201.4,-125.28 2215,-108.21 2224.57,-96.19 2236.74,-84.89 2248.59,-75.22" class="s-tra"/>
-<polygon stroke-width="1.1" points="2249.69,-77.03 2253.07,-71.65 2247.07,-73.75 2249.69,-77.03" class="a-tra s-tra"/>
-<text xml:space="preserve" text-anchor="middle" x="2297.5" y="-119.17" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">a PAIR commit — a signature and the payload</text>
-<text xml:space="preserve" text-anchor="middle" x="2297.5" y="-110.17" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">it covers only mean anything together</text>
+<path fill="none" stroke-width="1.1" d="M2183.51,-168.94C2191.8,-150.91 2202.95,-129.47 2215.75,-111.96 2223.98,-100.71 2234.18,-89.64 2244.13,-79.87" class="s-tra"/>
+<polygon stroke-width="1.1" points="2245.55,-81.42 2248.42,-75.74 2242.64,-78.39 2245.55,-81.42" class="a-tra s-tra"/>
+<text xml:space="preserve" text-anchor="middle" x="2297.88" y="-123.67" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">a PAIR commit — a signature and the payload</text>
+<text xml:space="preserve" text-anchor="middle" x="2297.88" y="-113.92" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">it covers only mean anything together</text>
 </g>
 
 <g id="node26" class="node">
 <title>disk</title>
-<polygon stroke-width="1.3" points="1939.71,-64.21 1780.29,-64.21 1780.29,-22 1945.71,-22 1945.71,-58.21 1939.71,-64.21" class="f-srv s-srv"/>
-<polyline fill="none" stroke-width="1.3" points="1939.71,-64.21 1939.71,-58.21" class="s-srv"/>
-<polyline fill="none" stroke-width="1.3" points="1945.71,-58.21 1939.71,-58.21" class="s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="1863" y="-48.71" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">*.slog</text>
-<text xml:space="preserve" text-anchor="middle" x="1863" y="-38.96" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">append&#45;only, one handle open &#39;a&#39;</text>
-<text xml:space="preserve" text-anchor="middle" x="1863" y="-29.21" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">never rewritten</text>
+<polygon stroke-width="1.3" points="1929.71,-68.34 1770.29,-68.34 1770.29,-21.63 1935.71,-21.63 1935.71,-62.34 1929.71,-68.34" class="f-srv s-srv"/>
+<polyline fill="none" stroke-width="1.3" points="1929.71,-68.34 1929.71,-62.34" class="s-srv"/>
+<polyline fill="none" stroke-width="1.3" points="1935.71,-62.34 1929.71,-62.34" class="s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="1853" y="-52.83" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">*.slog</text>
+<text xml:space="preserve" text-anchor="middle" x="1853" y="-41.58" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">append&#45;only, one handle open &#39;a&#39;</text>
+<text xml:space="preserve" text-anchor="middle" x="1853" y="-30.33" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">never rewritten</text>
 </g>
 
 <g id="edge31" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M1894.46,-177.04C1887.81,-148.92 1876.66,-101.82 1869.58,-71.89" class="s-srv"/>
-<polygon stroke-width="1.1" points="1871.68,-71.65 1868.25,-66.29 1867.59,-72.61 1871.68,-71.65" class="a-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="1887.11" y="-114.67" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">no</text>
+<path fill="none" stroke-width="1.1" d="M1890.7,-183.45C1882.95,-155.21 1869.8,-107.23 1861.25,-76.08" class="s-srv"/>
+<polygon stroke-width="1.1" points="1863.34,-75.76 1859.73,-70.53 1859.29,-76.87 1863.34,-75.76" class="a-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="1880.82" y="-118.8" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">no</text>
 </g>
 
 <g id="node28" class="node">
 <title>degr</title>
-<path stroke-width="1.3" d="M2137.46,-64.21C2137.46,-64.21 2000.54,-64.21 2000.54,-64.21 1994.54,-64.21 1988.54,-58.21 1988.54,-52.21 1988.54,-52.21 1988.54,-34 1988.54,-34 1988.54,-28 1994.54,-22 2000.54,-22 2000.54,-22 2137.46,-22 2137.46,-22 2143.46,-22 2149.46,-28 2149.46,-34 2149.46,-34 2149.46,-52.21 2149.46,-52.21 2149.46,-58.21 2143.46,-64.21 2137.46,-64.21" class="f-bad s-bad"/>
-<text xml:space="preserve" text-anchor="middle" x="2069" y="-48.71" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">recorder.degraded</text>
-<text xml:space="preserve" text-anchor="middle" x="2069" y="-38.96" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">stop appending, tell the student</text>
-<text xml:space="preserve" text-anchor="middle" x="2069" y="-29.21" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">— never partial&#45;write</text>
+<path stroke-width="1.3" d="M2127.46,-68.34C2127.46,-68.34 1990.54,-68.34 1990.54,-68.34 1984.54,-68.34 1978.54,-62.34 1978.54,-56.34 1978.54,-56.34 1978.54,-33.62 1978.54,-33.62 1978.54,-27.62 1984.54,-21.63 1990.54,-21.63 1990.54,-21.63 2127.46,-21.63 2127.46,-21.63 2133.46,-21.63 2139.46,-27.63 2139.46,-33.62 2139.46,-33.62 2139.46,-56.34 2139.46,-56.34 2139.46,-62.34 2133.46,-68.34 2127.46,-68.34" class="f-bad s-bad"/>
+<text xml:space="preserve" text-anchor="middle" x="2059" y="-52.83" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">recorder.degraded</text>
+<text xml:space="preserve" text-anchor="middle" x="2059" y="-41.58" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">stop appending, tell the student</text>
+<text xml:space="preserve" text-anchor="middle" x="2059" y="-30.33" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">— never partial&#45;write</text>
 </g>
 
 <g id="edge32" class="edge">
 
-<path fill="none" stroke-width="1.1" d="M1917.77,-184C1947.21,-156.77 2006.33,-102.08 2041.29,-69.74" class="s-bad"/>
-<polygon stroke-width="1.1" points="2042.49,-71.49 2045.47,-65.88 2039.63,-68.41 2042.49,-71.49" class="a-bad s-bad"/>
-<text xml:space="preserve" text-anchor="middle" x="2020.26" y="-119.92" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">yes → drop</text>
-<text xml:space="preserve" text-anchor="middle" x="2020.26" y="-109.42" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">the buffer</text>
+<path fill="none" stroke-width="1.1" d="M1914.03,-189.57C1941.79,-162.08 1997.07,-107.32 2030.77,-73.94" class="s-bad"/>
+<polygon stroke-width="1.1" points="2032.02,-75.66 2034.81,-69.94 2029.06,-72.67 2032.02,-75.66" class="a-bad s-bad"/>
+<text xml:space="preserve" text-anchor="middle" x="2008.32" y="-123.67" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">yes → drop</text>
+<text xml:space="preserve" text-anchor="middle" x="2008.32" y="-113.92" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">the buffer</text>
 </g>
 </g>
 </svg>

@@ -27,6 +27,7 @@ describe('resolveCapturePolicy defaults', () => {
       selection_change: true,
       focus_change: true,
       terminal: true,
+      cell_execute: true,
       heartbeat_interval_ms: 30_000,
     });
   });
@@ -36,6 +37,7 @@ describe('resolveCapturePolicy defaults', () => {
     // the system see less. A key that should never have existed is removed, not
     // deprecated, so a manifest carrying it resolves as an unknown key.
     expect(Object.keys(DEFAULT_CAPTURE_POLICY).sort()).toEqual([
+      'cell_execute',
       'focus_change',
       'heartbeat_interval_ms',
       'selection_change',
@@ -81,12 +83,14 @@ describe('resolveCapturePolicy defaults', () => {
           selection_change: false,
           focus_change: false,
           terminal: false,
+          cell_execute: false,
         },
       }),
     ).toEqual({
       selection_change: false,
       focus_change: false,
       terminal: false,
+      cell_execute: false,
       heartbeat_interval_ms: 30_000,
     });
   });
@@ -185,7 +189,7 @@ describe('the hard floor', () => {
     // The stated property of the schema, exercised rather than asserted
     // structurally: drive every combination of every boolean knob and confirm no
     // floor kind ever reads as uncaptured.
-    const knobs = ['selection_change', 'focus_change', 'terminal'] as const;
+    const knobs = ['selection_change', 'focus_change', 'terminal', 'cell_execute'] as const;
     for (let mask = 0; mask < 1 << knobs.length; mask++) {
       const capture: Record<string, boolean> = {};
       knobs.forEach((knob, i) => {
@@ -253,6 +257,7 @@ describe('isEventKindCaptured', () => {
     selection_change: false,
     focus_change: false,
     terminal: false,
+    cell_execute: false,
     heartbeat_interval_ms: 5_000,
   };
 
@@ -267,16 +272,20 @@ describe('isEventKindCaptured', () => {
     ['focus.change', 'focus_change'],
     ['terminal.open', 'terminal'],
     ['terminal.command', 'terminal'],
+    ['cell.execute', 'cell_execute'],
+    ['cell.outputs_clear', 'cell_execute'],
   ] as const)('gates %s on %s', (kind, gate) => {
     expect(isEventKindCaptured(kind, allOff)).toBe(false);
     expect(isEventKindCaptured(kind, { ...allOff, [gate]: true })).toBe(true);
   });
 
-  it('gates exactly the four kinds in POLICY_GATED_EVENT_KINDS and nothing else', () => {
+  it('gates exactly the six kinds in POLICY_GATED_EVENT_KINDS and nothing else', () => {
     // The gated set is the complete list of what a course can switch off. Pinning
     // it here means removing a knob (or adding one) has to be a deliberate edit
     // to this expectation, not a silent widening of what a course may disable.
     expect(Object.keys(POLICY_GATED_EVENT_KINDS).sort()).toEqual([
+      'cell.execute',
+      'cell.outputs_clear',
       'focus.change',
       'selection.change',
       'terminal.command',

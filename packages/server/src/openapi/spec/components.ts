@@ -1062,7 +1062,7 @@ export const components = {
             'trust_chain_detail says which, and that they were refused.',
           items: {
             type: 'string',
-            enum: ['selection_change', 'focus_change', 'terminal'],
+            enum: ['selection_change', 'focus_change', 'terminal', 'cell_execute'],
           },
         },
         heartbeat_interval_ms: { type: 'integer' },

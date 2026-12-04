@@ -74,6 +74,9 @@ import {
   resolveCapturePolicy,
   validatePeerObservedPayload,
   PEER_OBSERVED_STATES,
+  cellOutputDigest,
+  cellOutputDigests,
+  CELL_EXECUTE_MAX_OUTPUTS,
   readRepositoryDiscriminator,
   REPOSITORY_DISCRIMINATOR_FIELD,
   readGitCapture,
@@ -1775,6 +1778,135 @@ function buildPeerObservedVectors(): unknown {
  * wrong: floor kinds have no key in `policy.capture` BY DESIGN, so the schema
  * itself is the enforcement mechanism and there is no "off" to express.
  */
+/**
+ * `cell.execute` / `cell.outputs_clear` (request 6). The digest is the one
+ * computation in the payload, so it gets per-output cases; the two envelopes pin
+ * the canonical form and chain hash of a whole event.
+ */
+function buildCellExecuteVectors(): unknown {
+  const digestCase = (name: string, note: string, output: unknown): unknown => {
+    const r = cellOutputDigest(output);
+    return { name, note, output, ...(r.ok ? { digest: r.value } : { error: r.error }) };
+  };
+  const eventCase = (name: string, note: string, kind: string, data: Record<string, unknown>) => {
+    const envelope = { seq: 0, t: 1500, wall: '2026-01-01T00:00:00.000Z', kind, data };
+    return {
+      name,
+      note,
+      data,
+      canonical_json: canonicalize(data),
+      envelope,
+      prev_hash: GENESIS_PREV_HASH,
+      hash: chainEntry(GENESIS_PREV_HASH, envelope as Parameters<typeof chainEntry>[1]).hash,
+    };
+  };
+  const forty = Array.from({ length: 40 }, (_, i) => ({
+    output_type: 'stream',
+    name: 'stdout',
+    text: `${i}\n`,
+  }));
+  const capped = cellOutputDigests(forty);
+  const errorOutput = {
+    output_type: 'error',
+    ename: 'ZeroDivisionError',
+    evalue: 'division by zero',
+    traceback: ['Traceback', 'ZeroDivisionError: division by zero'],
+  };
+  const errorDigest = cellOutputDigest(errorOutput);
+
+  return {
+    note:
+      'cell.execute — one notebook cell run, emitted when the run ends (envelope t); a run-all ' +
+      'emits one per cell. Output CONTENT is never recorded: each output is a digest of its ' +
+      'normalized nbformat JSON. cell.outputs_clear records outputs cleared without a run. Both ' +
+      'are gated by policy.capture.cell_execute (default true); see capture-policy.json.',
+    normalization_note:
+      'Before JCS: drop `transient`; on execute_result drop `execution_count` (it is the ' +
+      "event's own field, and keeping it would make every re-run look like a changed result); " +
+      'join nbformat multiline strings stored as line arrays — stream `text`, and each `data` ' +
+      'value whose MIME type is not application/json or application/*+json. An error ' +
+      '`traceback` stays a list. Everything else, unknown keys included, is kept. bytes = UTF-8 ' +
+      'length of the canonical JSON; sha256 = its hash; mime_types = sorted keys of `data`.',
+    source_sha256_note:
+      "source_sha256 is sha256 of the cell's source as UTF-8 (line arrays joined), the same " +
+      'text the ipynb-source-v1 view places under the cell header.',
+    error_name_note: 'error_name is present on status "error" only. Never the message.',
+    max_outputs: CELL_EXECUTE_MAX_OUTPUTS,
+    max_outputs_note:
+      'At most max_outputs digests, the first ones in output order. output_count is always ' +
+      'the full count, so truncation is output_count > outputs.length.',
+    digests: [
+      digestCase('stream_lines_joined', 'Stream text as a line array.', {
+        output_type: 'stream',
+        name: 'stdout',
+        text: ['1\n', '2\n'],
+      }),
+      digestCase(
+        'execute_result_count_and_transient_dropped',
+        'The same digest as any other run printing 42.',
+        {
+          output_type: 'execute_result',
+          execution_count: 7,
+          data: { 'text/plain': ['4', '2'] },
+          metadata: {},
+          transient: { display_id: 'x' },
+        },
+      ),
+      digestCase('display_data_json_mime_kept', 'application/json stays an array.', {
+        output_type: 'display_data',
+        data: {
+          'text/plain': ['<Figure>'],
+          'image/png': ['iVBORw0KGgo=\n'],
+          'application/json': ['a', 'b'],
+        },
+        metadata: { 'image/png': { width: 640 } },
+      }),
+      digestCase('error_traceback_list', 'The traceback is not joined.', errorOutput),
+      digestCase('non_ascii', 'bytes counts UTF-8.', {
+        output_type: 'stream',
+        name: 'stdout',
+        text: 'π ≈ 3.14\n',
+      }),
+      digestCase('not_an_output', 'No output_type.', { name: 'stdout', text: 'x' }),
+    ],
+    capped: {
+      note: '40 stream outputs: 32 digests, output_count 40.',
+      outputs: forty,
+      ...(capped.ok ? capped.value : { error: capped.error }),
+    },
+    source_sha256: [
+      { source: 'import numpy as np\nx = 1', sha256: sha256Hex('import numpy as np\nx = 1') },
+    ],
+    events: [
+      eventCase('execute_error', 'A run that raised.', 'cell.execute', {
+        path: 'hw1.ipynb',
+        cell_id: 'a1b2c3',
+        source_sha256: sha256Hex('1 / 0'),
+        execution_count: 3,
+        started_t: 1200,
+        status: 'error',
+        error_name: 'ZeroDivisionError',
+        outputs: errorDigest.ok ? [errorDigest.value] : [],
+        output_count: 1,
+      }),
+      eventCase('execute_aborted', 'Interrupted: no count, no outputs.', 'cell.execute', {
+        path: 'hw1.ipynb',
+        cell_id: 'd4e5f6',
+        source_sha256: sha256Hex('while True: pass'),
+        execution_count: null,
+        started_t: 200,
+        status: 'aborted',
+        outputs: [],
+        output_count: 0,
+      }),
+      eventCase('outputs_clear', 'Clear All Outputs over two cells.', 'cell.outputs_clear', {
+        path: 'hw1.ipynb',
+        cell_ids: ['a1b2c3', 'd4e5f6'],
+      }),
+    ],
+  };
+}
+
 function buildCapturePolicyVectors(): unknown {
   const policyCase = (name: string, note: string, input: unknown): unknown => ({
     name,
@@ -1830,6 +1962,7 @@ function buildCapturePolicyVectors(): unknown {
           selection_change: false,
           focus_change: false,
           terminal: false,
+          cell_execute: false,
         },
       }),
       policyCase(
@@ -3141,6 +3274,9 @@ async function main(): Promise<void> {
 
   // --- 13b. Tier 4.1 peer.observed: peer witnessing (reader half) ---
   writeJson(outDir, 'peer-observed.json', buildPeerObservedVectors());
+
+  // --- 13b2. request 6 cell.execute / cell.outputs_clear: output digests ---
+  writeJson(outDir, 'cell-execute.json', buildCellExecuteVectors());
 
   // --- 13c. §5.6 session.start capability reports (reader + VS Code writer) ---
   writeJson(outDir, 'session-capabilities.json', buildSessionCapabilityVectors());

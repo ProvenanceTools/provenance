@@ -97,16 +97,18 @@ describe('the policy floor', () => {
     }
   });
 
-  it('emits a fixed four-key capture block and nothing else', () => {
+  it('emits a fixed five-key capture block and nothing else', () => {
     const block = buildPolicyBlock({
       selection_change: false,
       focus_change: true,
       terminal: false,
+      cell_execute: false,
       heartbeat_interval_ms: 60_000,
       enrollment_required: true,
     });
     expect(Object.keys(block).sort()).toEqual(['capture', 'enrollment']);
     expect(Object.keys(block.capture ?? {}).sort()).toEqual([
+      'cell_execute',
       'focus_change',
       'heartbeat_interval_ms',
       'selection_change',
@@ -119,6 +121,7 @@ describe('the policy floor', () => {
       selection_change: false,
       focus_change: false,
       terminal: true,
+      cell_execute: true,
       heartbeat_interval_ms: 45_000,
     };
     expect(
@@ -127,13 +130,14 @@ describe('the policy floor', () => {
   });
 
   it('emits the enrollment key always, both ways round', () => {
-    // Same reason the four capture keys are always emitted: three hand-written
+    // Same reason the capture keys are always emitted: three hand-written
     // canonicalizers must agree, and "which optional keys were present" is a
     // divergence risk. A course that left enrollment required has said so.
     const base = {
       selection_change: true,
       focus_change: true,
       terminal: true,
+      cell_execute: true,
       heartbeat_interval_ms: 30_000,
     };
     expect(buildPolicyBlock({ ...base, enrollment_required: true }).enrollment).toEqual({
@@ -149,6 +153,7 @@ describe('the policy floor', () => {
       selection_change: true,
       focus_change: true,
       terminal: true,
+      cell_execute: true,
       heartbeat_interval_ms: 30_000,
     };
     expect(
@@ -173,6 +178,7 @@ describe('the policy floor', () => {
           selection_change: false,
           focus_change: false,
           terminal: false,
+          cell_execute: false,
           heartbeat_interval_ms: 5_000,
           enrollment_required: true,
         },
@@ -192,6 +198,7 @@ describe('the policy floor', () => {
     // resolves to captured, because there is no key that could say otherwise.
     const capture = (parsed.value.policy as { capture: Record<string, unknown> }).capture;
     expect(Object.keys(capture).sort()).toEqual([
+      'cell_execute',
       'focus_change',
       'heartbeat_interval_ms',
       'selection_change',
@@ -686,6 +693,7 @@ describe('validateComposerForm', () => {
             selection_change: true,
             focus_change: true,
             terminal: true,
+            cell_execute: true,
             heartbeat_interval_ms: ms,
             enrollment_required: true,
           },
@@ -705,6 +713,7 @@ describe('validateComposerForm', () => {
             selection_change: true,
             focus_change: true,
             terminal: true,
+            cell_execute: true,
             heartbeat_interval_ms: ms,
             enrollment_required: true,
           },
@@ -723,6 +732,7 @@ describe('validateComposerForm', () => {
           selection_change: true,
           focus_change: true,
           terminal: true,
+          cell_execute: true,
           heartbeat_interval_ms: Number.NaN,
           enrollment_required: true,
         },
