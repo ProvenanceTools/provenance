@@ -78,6 +78,30 @@ export default tseslint.config(
     },
   },
   {
+    // The recorder's pure helpers. The JupyterLab recorder (provjup) imports
+    // these files straight from this repo, so they must stay free of vscode and
+    // Node-only APIs. Their paths and exports are pinned by
+    // packages/recorder/src/shared-helpers.contract.test.ts.
+    files: [
+      'packages/recorder/src/events/paste-classifier.ts',
+      'packages/recorder/src/events/paste-payload.ts',
+      'packages/recorder/src/events/inline-content-limits.ts',
+      'packages/recorder/src/events/external-change-content.ts',
+      'packages/recorder/src/events/external-change-detector.ts',
+      'packages/recorder/src/events/explanation-tags.ts',
+      'packages/recorder/src/state/expected-content.ts',
+      'packages/recorder/src/state/expected-content-registry.ts',
+    ],
+    rules: {
+      'no-restricted-imports': [
+        'error',
+        {
+          patterns: ['vscode', 'node:*', 'fs', 'path', 'worker_threads', 'crypto'],
+        },
+      ],
+    },
+  },
+  {
     // The server is a Node process — forbid vscode and DOM-related imports.
     // vscode is a VS Code extension API and has no meaning in a server context.
     // DOM globals (document, window, etc.) are not available in Node; importing
