@@ -269,6 +269,53 @@ export type TerminalCommandPayload = {
   exit_code?: number;
 };
 
+/**
+ * The digest of one notebook output. Output content is never recorded; see
+ * `cell-execute.ts` for the canonical form `bytes` and `sha256` are taken over.
+ */
+export type CellOutputDigest = {
+  /** nbformat `output_type`: `stream`, `display_data`, `execute_result`, `error`. */
+  output_type: string;
+  /** The keys of the output's `data` bundle, sorted. Empty when it has none. */
+  mime_types: string[];
+  /** UTF-8 byte length of the output's canonical JSON. */
+  bytes: number;
+  /** sha256 (hex) of the output's canonical JSON. */
+  sha256: string;
+};
+
+/**
+ * One notebook cell run, emitted when the run ends (the envelope's `t`). A
+ * "run all" emits one per cell. Separate from `terminal.command` on purpose:
+ * `no_intermediate_errors` reads that kind as shell commands.
+ */
+export type CellExecutePayload = {
+  /** The notebook, relative to the assignment root. */
+  path: string;
+  /** The cell that ran; matches its header in the `ipynb-source-v1` view. */
+  cell_id: string;
+  /** sha256 (hex) of the cell's source, as UTF-8, when it ran. */
+  source_sha256: string;
+  /** The kernel's run counter, or `null` when the kernel gave none. */
+  execution_count: number | null;
+  /** Monotonic ms (same clock as `t`) when the run was scheduled. */
+  started_t: number;
+  /** `aborted`: interrupted, kernel restarted, or never finished. */
+  status: 'ok' | 'error' | 'aborted';
+  /** The exception name, on `error` only. Never the message, which can contain data. */
+  error_name?: string;
+  /** At most `CELL_EXECUTE_MAX_OUTPUTS` digests, in output order. */
+  outputs: CellOutputDigest[];
+  /** How many outputs the run produced; more than `outputs.length` when capped. */
+  output_count: number;
+};
+
+/** Outputs were cleared from these cells without a run (e.g. "Clear All Outputs"). */
+export type CellOutputsClearPayload = {
+  path: string;
+  cell_ids: string[];
+};
+
 export type ExtSnapshotPayload = {
   extensions: Array<{ id: string; version: string; enabled: boolean }>;
 };
@@ -571,6 +618,8 @@ export type EventKindMap = {
   'focus.change': FocusChangePayload;
   'terminal.open': TerminalOpenPayload;
   'terminal.command': TerminalCommandPayload;
+  'cell.execute': CellExecutePayload;
+  'cell.outputs_clear': CellOutputsClearPayload;
   'ext.snapshot': ExtSnapshotPayload;
   'ext.activate': ExtActivatePayload;
   'fs.external_change': FsExternalChangePayload;

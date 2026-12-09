@@ -508,6 +508,8 @@ describe('loadAndVerifyManifest — Manifest 2.0 trust chain', () => {
         selection_change: false,
         focus_change: false,
         terminal: false,
+        // Absent from the signed block, so the default.
+        cell_execute: true,
         // Clamped up from 1000 to the [5000, 120000] floor.
         heartbeat_interval_ms: 5_000,
       });

@@ -220,13 +220,14 @@ export function isManifest2Binding(
 // ---------------------------------------------------------------------------
 
 /** The boolean capture signals a course policy can switch off (spec §4). */
-export type CaptureSignal = 'selection_change' | 'focus_change' | 'terminal';
+export type CaptureSignal = 'selection_change' | 'focus_change' | 'terminal' | 'cell_execute';
 
 /** Fixed order, so `disabledSignals` is deterministic for snapshots and UI. */
 export const CAPTURE_SIGNALS: readonly CaptureSignal[] = [
   'selection_change',
   'focus_change',
   'terminal',
+  'cell_execute',
 ];
 
 export type BundleCapturePolicy = {

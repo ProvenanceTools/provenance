@@ -17,7 +17,7 @@ import { AssignmentManifestSchema } from '@provenance/shared/api-schemas';
 import { openApiSpec } from './spec/index.js';
 
 /** The single source of truth: what a course can actually switch off today. */
-const EXPECTED = ['selection_change', 'focus_change', 'terminal'];
+const EXPECTED = ['selection_change', 'focus_change', 'terminal', 'cell_execute'];
 
 function zodEnumValues(): string[] {
   const shape = AssignmentManifestSchema.shape.disabled_signals;

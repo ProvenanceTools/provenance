@@ -92,6 +92,22 @@ export function payloadSummary(event: IndexedEvent): string {
     }
     case 'terminal.command':
       return summarizeTerminalCommand(p);
+    case 'cell.execute': {
+      // e.g. "[3] cell a1b2c3 · error ZeroDivisionError · 1 output"
+      const count = typeof p['execution_count'] === 'number' ? `[${p['execution_count']}] ` : '';
+      const cell = typeof p['cell_id'] === 'string' ? `cell ${p['cell_id']}` : 'cell';
+      const status = typeof p['status'] === 'string' ? p['status'] : '';
+      const error =
+        status === 'error' && typeof p['error_name'] === 'string' ? ` ${p['error_name']}` : '';
+      const outputs = typeof p['output_count'] === 'number' ? p['output_count'] : 0;
+      const parts = [`${count}${cell}`, `${status}${error}`];
+      if (outputs > 0) parts.push(`${outputs} output${outputs !== 1 ? 's' : ''}`);
+      return parts.filter((part) => part.length > 0).join(' · ');
+    }
+    case 'cell.outputs_clear': {
+      const cells = Array.isArray(p['cell_ids']) ? p['cell_ids'].length : 0;
+      return `outputs cleared in ${cells} cell${cells !== 1 ? 's' : ''}`;
+    }
     case 'session.start': {
       const sid = typeof p['session_id'] === 'string' ? p['session_id'].slice(0, 8) : '';
       return sid ? `session ${sid}…` : '';
@@ -136,6 +152,8 @@ const KIND_CHIP_CLASSES: Partial<Record<EventKind, string>> = {
   'session.heartbeat': 'bg-blue-100 text-blue-700 border-blue-200',
   'terminal.command': 'bg-purple-100 text-purple-700 border-purple-200',
   'terminal.open': 'bg-purple-100 text-purple-700 border-purple-200',
+  'cell.execute': 'bg-teal-100 text-teal-700 border-teal-200',
+  'cell.outputs_clear': 'bg-teal-100 text-teal-700 border-teal-200',
 };
 
 const DEFAULT_KIND_CHIP = 'bg-gray-100 text-gray-700 border-gray-200';

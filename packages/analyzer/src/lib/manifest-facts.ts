@@ -29,6 +29,7 @@ export const CAPTURE_SIGNAL_LABELS: Record<string, string> = {
   selection_change: 'Cursor & selection',
   focus_change: 'Window focus',
   terminal: 'Terminal',
+  cell_execute: 'Notebook cell runs',
 };
 
 export function captureSignalLabel(signal: string): string {

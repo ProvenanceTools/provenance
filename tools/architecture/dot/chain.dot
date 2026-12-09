@@ -46,7 +46,7 @@ digraph chain {
     amf   [label=".provenance-manifest — Manifest 2.0\ncourse_id · assignment_id · semester · issued_at\nfiles_under_review (exact · dir/ · *.suffix)\nignore · attachments · collaboration · submission\nscope · policy   ← all of it covered by sig" shape=note]
     averify [label="walk the chain\nroot → cert → manifest\nformat_version must be 2.0\nBEFORE any of it" shape=diamond fillcolor="#1c1712" fontsize=9
              height=1.35 width=2.4]
-    pol   [label="capture policy — signed, so a professor can\nturn capture DOWN and a student cannot turn it OFF\nselection_change · focus_change · terminal ·\nheartbeat_interval_ms. EVERYTHING else is floor:\nthe schema has no key that could disable it."
+    pol   [label="capture policy — signed, so a professor can\nturn capture DOWN and a student cannot turn it OFF\nselection_change · focus_change · terminal ·\ncell_execute · heartbeat_interval_ms.\nEVERYTHING else is floor:\nthe schema has no key that could disable it."
            fillcolor="#1e1830" color="#9d7bf5" fontsize=9]
     bind  [label="BIND (two mechanisms)\n(1) manifest sig copied into session.start,\ncovered by the hash chain\n(2) session privkey AEAD-wrapped under a key\nHKDF-derived from that same manifest sig"
            fillcolor="#1e1830" color="#9d7bf5"]

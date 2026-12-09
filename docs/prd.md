@@ -143,6 +143,11 @@ Event types in v1:
 | `git.event`          | Git operation observed via the Git extension API                                  | operation (commit/checkout/etc), commit sha if applicable                                                                                                                                              |
 | `clock.skew`         | Wall clock jumps non-monotonically                                                | delta_ms                                                                                                                                                                                               |
 
+**Notebook cell runs (Jupyter recorder only).** Two further kinds are emitted only by the Jupyter recorder, and both are gated by `policy.capture.cell_execute` (default on):
+
+- `cell.execute` — one per cell run, emitted when the run ends: notebook path, `cell_id`, `source_sha256`, `execution_count` (or null), `started_t`, `status` (`ok` / `error` / `aborted`), `error_name` on error only (never the message), and up to 32 output digests (`output_type`, MIME types, byte size, sha256) plus the full `output_count`. Output content is never recorded; the digest form is defined in `log-core/src/cell-execute.ts`.
+- `cell.outputs_clear` — outputs cleared without a run: notebook path and `cell_ids`.
+
 **§4.2.1 — Activation-time documents and initial content (recorder v1.1+)**
 
 VS Code's `onDidOpenTextDocument` only fires for files that open _after_ extension activation. Files that were already open when the extension started produce no `doc.open` event via the subscription. The recorder (v1.1+) addresses this by iterating `vscode.workspace.textDocuments` synchronously at activation and emitting a synthetic `doc.open` for each in-workspace file-scheme document.

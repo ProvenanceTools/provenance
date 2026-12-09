@@ -377,6 +377,7 @@ describe('ManifestComposerView', () => {
         selection_change: true,
         focus_change: true,
         terminal: true,
+        cell_execute: true,
         heartbeat_interval_ms: 30000,
       },
       enrollment: { required: true },

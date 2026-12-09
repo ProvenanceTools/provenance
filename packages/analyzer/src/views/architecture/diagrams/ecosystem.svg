@@ -1,355 +1,355 @@
-<svg width="1939pt" height="904pt"
- viewBox="0.00 0.00 1939.00 904.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(21.6 882.6)">
+<svg width="1938pt" height="919pt"
+ viewBox="0.00 0.00 1938.00 919.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(21.6 897.6)">
 <title>ecosystem</title>
 <g id="clust1" class="cluster">
 
-<path stroke-width="1.5" d="M383.3,-117C383.3,-117 922.39,-117 922.39,-117 928.39,-117 934.39,-123 934.39,-129 934.39,-129 934.39,-175 934.39,-175 934.39,-181 928.39,-187 922.39,-187 922.39,-187 383.3,-187 383.3,-187 377.3,-187 371.3,-181 371.3,-175 371.3,-175 371.3,-129 371.3,-129 371.3,-123 377.3,-117 383.3,-117" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="459.92" y="-173.97" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-rec"> &#160;REPO 2 · provjet — Kotlin / Gradle &#160;</text>
+<path stroke-width="1.5" d="M383.3,-119C383.3,-119 921.64,-119 921.64,-119 927.64,-119 933.64,-125 933.64,-131 933.64,-131 933.64,-178 933.64,-178 933.64,-184 927.64,-190 921.64,-190 921.64,-190 383.3,-190 383.3,-190 377.3,-190 371.3,-184 371.3,-178 371.3,-178 371.3,-131 371.3,-131 371.3,-125 377.3,-119 383.3,-119" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="459.92" y="-176.97" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-rec"> &#160;REPO 2 · provjet — Kotlin / Gradle &#160;</text>
 </g>
 <g id="clust2" class="cluster">
 
-<path stroke-width="1.5" d="M20,-8C20,-8 913.76,-8 913.76,-8 919.76,-8 925.76,-14 925.76,-20 925.76,-20 925.76,-82 925.76,-82 925.76,-88 919.76,-94 913.76,-94 913.76,-94 20,-94 20,-94 14,-94 8,-88 8,-82 8,-82 8,-20 8,-20 8,-14 14,-8 20,-8" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="78.62" y="-80.97" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-rec"> &#160;REPO 3 · provnvim — Lua &#160;</text>
+<path stroke-width="1.5" d="M20,-8C20,-8 913.01,-8 913.01,-8 919.01,-8 925.01,-14 925.01,-20 925.01,-20 925.01,-84 925.01,-84 925.01,-90 919.01,-96 913.01,-96 913.01,-96 20,-96 20,-96 14,-96 8,-90 8,-84 8,-84 8,-20 8,-20 8,-14 14,-8 20,-8" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="78.62" y="-82.97" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-rec"> &#160;REPO 3 · provnvim — Lua &#160;</text>
 </g>
 <g id="clust3" class="cluster">
 
-<path stroke-width="1.6" d="M312.42,-196C312.42,-196 1418.43,-196 1418.43,-196 1424.43,-196 1430.43,-202 1430.43,-208 1430.43,-208 1430.43,-531 1430.43,-531 1430.43,-537 1424.43,-543 1418.43,-543 1418.43,-543 312.42,-543 312.42,-543 306.42,-543 300.42,-537 300.42,-531 300.42,-531 300.42,-208 300.42,-208 300.42,-202 306.42,-196 312.42,-196" class="f-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="468.17" y="-529.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-fmt"> &#160;REPO 1 · provenance — the monorepo, npm workspace of six packages &#160;</text>
+<path stroke-width="1.6" d="M312.42,-198C312.42,-198 1417.68,-198 1417.68,-198 1423.68,-198 1429.68,-204 1429.68,-210 1429.68,-210 1429.68,-541 1429.68,-541 1429.68,-547 1423.68,-553 1417.68,-553 1417.68,-553 312.42,-553 312.42,-553 306.42,-553 300.42,-547 300.42,-541 300.42,-541 300.42,-210 300.42,-210 300.42,-204 306.42,-198 312.42,-198" class="f-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="468.17" y="-539.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-fmt"> &#160;REPO 1 · provenance — the monorepo, npm workspace of six packages &#160;</text>
 </g>
 <g id="clust4" class="cluster">
 
-<path stroke-width="1.5" d="M1229.89,-698C1229.89,-698 1863.1,-698 1863.1,-698 1869.1,-698 1875.1,-704 1875.1,-710 1875.1,-710 1875.1,-841 1875.1,-841 1875.1,-847 1869.1,-853 1863.1,-853 1863.1,-853 1229.89,-853 1229.89,-853 1223.89,-853 1217.89,-847 1217.89,-841 1217.89,-841 1217.89,-710 1217.89,-710 1217.89,-704 1223.89,-698 1229.89,-698" class="f-tra s-tra"/>
-<text xml:space="preserve" text-anchor="middle" x="1303.89" y="-839.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-tra"> &#160;REPO 4 · provgate — Python / uv &#160;</text>
+<path stroke-width="1.5" d="M1229.14,-710C1229.14,-710 1862.73,-710 1862.73,-710 1868.73,-710 1874.73,-716 1874.73,-722 1874.73,-722 1874.73,-856 1874.73,-856 1874.73,-862 1868.73,-868 1862.73,-868 1862.73,-868 1229.14,-868 1229.14,-868 1223.14,-868 1217.14,-862 1217.14,-856 1217.14,-856 1217.14,-722 1217.14,-722 1217.14,-716 1223.14,-710 1229.14,-710" class="f-tra s-tra"/>
+<text xml:space="preserve" text-anchor="middle" x="1303.14" y="-854.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-tra"> &#160;REPO 4 · provgate — Python / uv &#160;</text>
 </g>
 
 <g id="node1" class="node">
 <title>jcore</title>
-<path stroke-width="1.3" d="M516.97,-161C516.97,-161 391.3,-161 391.3,-161 385.3,-161 379.3,-155 379.3,-149 379.3,-149 379.3,-137 379.3,-137 379.3,-131 385.3,-125 391.3,-125 391.3,-125 516.97,-125 516.97,-125 522.97,-125 528.97,-131 528.97,-137 528.97,-137 528.97,-149 528.97,-149 528.97,-155 522.97,-161 516.97,-161" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="454.13" y="-143.72" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">core/</text>
-<text xml:space="preserve" text-anchor="middle" x="454.13" y="-133.97" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">pure Kotlin port of the format</text>
+<path stroke-width="1.3" d="M516.97,-163C516.97,-163 391.3,-163 391.3,-163 385.3,-163 379.3,-157 379.3,-151 379.3,-151 379.3,-139 379.3,-139 379.3,-133 385.3,-127 391.3,-127 391.3,-127 516.97,-127 516.97,-127 522.97,-127 528.97,-133 528.97,-139 528.97,-139 528.97,-151 528.97,-151 528.97,-157 522.97,-163 516.97,-163" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="454.13" y="-147.22" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">core/</text>
+<text xml:space="preserve" text-anchor="middle" x="454.13" y="-135.97" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">pure Kotlin port of the format</text>
 </g>
 
 <g id="node2" class="node">
 <title>jrec</title>
-<path stroke-width="1.3" d="M914.39,-161C914.39,-161 817.97,-161 817.97,-161 811.97,-161 805.97,-155 805.97,-149 805.97,-149 805.97,-137 805.97,-137 805.97,-131 811.97,-125 817.97,-125 817.97,-125 914.39,-125 914.39,-125 920.39,-125 926.39,-131 926.39,-137 926.39,-137 926.39,-149 926.39,-149 926.39,-155 920.39,-161 914.39,-161" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="866.18" y="-143.72" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">recorder/</text>
-<text xml:space="preserve" text-anchor="middle" x="866.18" y="-133.97" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">IntelliJ Platform wiring</text>
+<path stroke-width="1.3" d="M913.64,-163C913.64,-163 817.22,-163 817.22,-163 811.22,-163 805.22,-157 805.22,-151 805.22,-151 805.22,-139 805.22,-139 805.22,-133 811.22,-127 817.22,-127 817.22,-127 913.64,-127 913.64,-127 919.64,-127 925.64,-133 925.64,-139 925.64,-139 925.64,-151 925.64,-151 925.64,-157 919.64,-163 913.64,-163" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="865.43" y="-147.22" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">recorder/</text>
+<text xml:space="preserve" text-anchor="middle" x="865.43" y="-135.97" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">IntelliJ Platform wiring</text>
 </g>
 
 <g id="edge11" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M529.39,-143C605.92,-143 724.17,-143 798,-143" class="s-edge"/>
-<polygon stroke-width="1.15" points="797.71,-145.1 803.71,-143 797.71,-140.9 797.71,-145.1" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.15" d="M529.25,-145C605.64,-145 723.68,-145 797.37,-145" class="s-edge"/>
+<polygon stroke-width="1.15" points="797.07,-147.1 803.07,-145 797.07,-142.9 797.07,-147.1" class="a-edge s-edge"/>
 </g>
 
 <g id="node13" class="node">
 <title>allow</title>
-<polygon stroke-width="1.3" points="1376.31,-283.11 1185.39,-283.11 1185.39,-240.9 1382.31,-240.9 1382.31,-277.11 1376.31,-283.11" class="f-fmt s-fmt"/>
-<polyline fill="none" stroke-width="1.3" points="1376.31,-283.11 1376.31,-277.11" class="s-fmt"/>
-<polyline fill="none" stroke-width="1.3" points="1382.31,-277.11 1376.31,-277.11" class="s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-268.07" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">known&#45;good&#45;extension&#45;hashes.json</text>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-258.32" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">refreshed by npm run update&#45;hashes after</text>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-248.57" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">every recorder release, in any language</text>
+<polygon stroke-width="1.3" points="1375.56,-284.23 1184.64,-284.23 1184.64,-239.77 1381.56,-239.77 1381.56,-278.23 1375.56,-284.23" class="f-fmt s-fmt"/>
+<polyline fill="none" stroke-width="1.3" points="1375.56,-284.23 1375.56,-278.23" class="s-fmt"/>
+<polyline fill="none" stroke-width="1.3" points="1381.56,-278.23 1375.56,-278.23" class="s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-269.2" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">known&#45;good&#45;extension&#45;hashes.json</text>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-258.7" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">refreshed by npm run update&#45;hashes after</text>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-248.2" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">every recorder release, in any language</text>
 </g>
 
 <g id="edge14" class="edge">
 
-<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M926.96,-155.84C949.36,-162.49 974.22,-172.19 994.26,-186 1016.1,-201.05 1008.99,-219.29 1032.26,-232 1076.06,-255.92 1130.5,-264.49 1177.43,-266.64" class="s-rec"/>
-<polygon stroke-width="1.15" points="1177.08,-268.73 1183.15,-266.86 1177.24,-264.53 1177.08,-268.73" class="a-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="1069.76" y="-258.51" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">adds its build hash</text>
+<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M926.12,-157.43C948.63,-164.03 973.59,-173.82 993.51,-188 1015.96,-203.98 1007.39,-223.66 1031.51,-237 1075.18,-261.16 1129.72,-268.74 1176.76,-269.73" class="s-rec"/>
+<polygon stroke-width="1.15" points="1176.48,-271.83 1182.5,-269.81 1176.53,-267.63 1176.48,-271.83" class="a-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="1069.01" y="-263.81" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">adds its build hash</text>
 </g>
 
 <g id="node18" class="node">
 <title>e2e</title>
-<polygon stroke-width="1.3" points="1414.56,-121.73 1147.14,-121.73 1147.14,-50.27 1420.56,-50.27 1420.56,-115.73 1414.56,-121.73" class="f-ana s-ana"/>
-<polyline fill="none" stroke-width="1.3" points="1414.56,-121.73 1414.56,-115.73" class="s-ana"/>
-<polyline fill="none" stroke-width="1.3" points="1420.56,-115.73 1414.56,-115.73" class="s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-106.7" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">AND each sibling repo runs its OWN end&#45;to&#45;end gate,</text>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-96.95" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">driving a bundle it really produced through the real</text>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-87.2" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">monorepo loadBundle + runValidation. The vectors prove the</text>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-77.45" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">PRIMITIVES agree; only this proves a whole archive is</text>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-67.7" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">acceptable. All three exist, and every one has caught a</text>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-57.95" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">defect its own repo&#39;s suite asserted was impossible.</text>
+<polygon stroke-width="1.3" points="1413.81,-125.98 1146.39,-125.98 1146.39,-50.02 1419.81,-50.02 1419.81,-119.98 1413.81,-125.98" class="f-ana s-ana"/>
+<polyline fill="none" stroke-width="1.3" points="1413.81,-125.98 1413.81,-119.98" class="s-ana"/>
+<polyline fill="none" stroke-width="1.3" points="1419.81,-119.98 1413.81,-119.98" class="s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-110.95" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">AND each sibling repo runs its OWN end&#45;to&#45;end gate,</text>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-100.45" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">driving a bundle it really produced through the real</text>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-89.95" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">monorepo loadBundle + runValidation. The vectors prove the</text>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-79.45" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">PRIMITIVES agree; only this proves a whole archive is</text>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-68.95" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">acceptable. All three exist, and every one has caught a</text>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-58.45" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">defect its own repo&#39;s suite asserted was impossible.</text>
 </g>
 
 <g id="edge23" class="edge">
 
-<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M926.96,-130.55C958.23,-124.34 997.2,-117.1 1032.26,-112 1066.81,-106.97 1104.18,-102.55 1139.24,-98.85" class="s-ana"/>
-<polygon stroke-width="1.15" points="1139.21,-100.96 1144.96,-98.25 1138.77,-96.79 1139.21,-100.96" class="a-ana s-ana"/>
+<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M926.21,-132.55C957.48,-126.34 996.45,-119.1 1031.51,-114 1066.06,-108.97 1103.43,-104.55 1138.49,-100.85" class="s-ana"/>
+<polygon stroke-width="1.15" points="1138.46,-102.96 1144.21,-100.25 1138.02,-98.79 1138.46,-102.96" class="a-ana s-ana"/>
 </g>
 
 <g id="node3" class="node">
 <title>ncore</title>
-<path stroke-width="1.3" d="M512.84,-68C512.84,-68 395.42,-68 395.42,-68 389.42,-68 383.42,-62 383.42,-56 383.42,-56 383.42,-44 383.42,-44 383.42,-38 389.42,-32 395.42,-32 395.42,-32 512.84,-32 512.84,-32 518.84,-32 524.84,-38 524.84,-44 524.84,-44 524.84,-56 524.84,-56 524.84,-62 518.84,-68 512.84,-68" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="454.13" y="-50.73" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">core/</text>
-<text xml:space="preserve" text-anchor="middle" x="454.13" y="-40.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">pure Lua port of the format</text>
+<path stroke-width="1.3" d="M512.84,-69C512.84,-69 395.42,-69 395.42,-69 389.42,-69 383.42,-63 383.42,-57 383.42,-57 383.42,-45 383.42,-45 383.42,-39 389.42,-33 395.42,-33 395.42,-33 512.84,-33 512.84,-33 518.84,-33 524.84,-39 524.84,-45 524.84,-45 524.84,-57 524.84,-57 524.84,-63 518.84,-69 512.84,-69" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="454.13" y="-53.23" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">core/</text>
+<text xml:space="preserve" text-anchor="middle" x="454.13" y="-41.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">pure Lua port of the format</text>
 </g>
 
 <g id="node5" class="node">
 <title>nrec</title>
-<path stroke-width="1.3" d="M905.76,-60C905.76,-60 826.59,-60 826.59,-60 820.59,-60 814.59,-54 814.59,-48 814.59,-48 814.59,-36 814.59,-36 814.59,-30 820.59,-24 826.59,-24 826.59,-24 905.76,-24 905.76,-24 911.76,-24 917.76,-30 917.76,-36 917.76,-36 917.76,-48 917.76,-48 917.76,-54 911.76,-60 905.76,-60" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="866.18" y="-42.73" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">recorder/</text>
-<text xml:space="preserve" text-anchor="middle" x="866.18" y="-32.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">Neovim API wiring</text>
+<path stroke-width="1.3" d="M905.01,-60C905.01,-60 825.84,-60 825.84,-60 819.84,-60 813.84,-54 813.84,-48 813.84,-48 813.84,-36 813.84,-36 813.84,-30 819.84,-24 825.84,-24 825.84,-24 905.01,-24 905.01,-24 911.01,-24 917.01,-30 917.01,-36 917.01,-36 917.01,-48 917.01,-48 917.01,-54 911.01,-60 905.01,-60" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="865.43" y="-44.23" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">recorder/</text>
+<text xml:space="preserve" text-anchor="middle" x="865.43" y="-32.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">Neovim API wiring</text>
 </g>
 
 <g id="edge12" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M525.15,-48.63C604.54,-47.08 732.55,-44.59 806.78,-43.14" class="s-edge"/>
-<polygon stroke-width="1.15" points="806.53,-45.24 812.49,-43.03 806.45,-41.05 806.53,-45.24" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.15" d="M525.03,-49.46C604.16,-47.72 731.69,-44.92 805.82,-43.29" class="s-edge"/>
+<polygon stroke-width="1.15" points="805.58,-45.39 811.53,-43.16 805.48,-41.2 805.58,-45.39" class="a-edge s-edge"/>
 </g>
 
 <g id="node4" class="node">
 <title>nvend</title>
-<path stroke-width="1.3" d="M186.67,-68.11C186.67,-68.11 28,-68.11 28,-68.11 22,-68.11 16,-62.11 16,-56.11 16,-56.11 16,-37.89 16,-37.89 16,-31.89 22,-25.89 28,-25.89 28,-25.89 186.67,-25.89 186.67,-25.89 192.67,-25.89 198.67,-31.89 198.67,-37.9 198.67,-37.9 198.67,-56.11 198.67,-56.11 198.67,-62.11 192.67,-68.11 186.67,-68.11" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="107.34" y="-52.6" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">vendor/</text>
-<text xml:space="preserve" text-anchor="middle" x="107.34" y="-42.85" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">ed25519 + XChaCha20&#45;Poly1305,</text>
-<text xml:space="preserve" text-anchor="middle" x="107.34" y="-33.1" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">vendored under a licence&#45;notice gate</text>
+<path stroke-width="1.3" d="M186.67,-68.36C186.67,-68.36 28,-68.36 28,-68.36 22,-68.36 16,-62.36 16,-56.36 16,-56.36 16,-33.64 16,-33.64 16,-27.64 22,-21.64 28,-21.64 28,-21.64 186.67,-21.64 186.67,-21.64 192.67,-21.64 198.67,-27.64 198.67,-33.64 198.67,-33.64 198.67,-56.36 198.67,-56.36 198.67,-62.36 192.67,-68.36 186.67,-68.36" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="107.34" y="-52.85" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">vendor/</text>
+<text xml:space="preserve" text-anchor="middle" x="107.34" y="-41.6" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">ed25519 + XChaCha20&#45;Poly1305,</text>
+<text xml:space="preserve" text-anchor="middle" x="107.34" y="-30.35" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">vendored under a licence&#45;notice gate</text>
 </g>
 
 <g id="edge13" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M198.93,-47.79C253.79,-48.27 323.05,-48.87 375.41,-49.32" class="s-road"/>
-<polygon stroke-width="1.15" points="375.25,-51.42 381.27,-49.37 375.29,-47.22 375.25,-51.42" class="a-road s-road"/>
-<text xml:space="preserve" text-anchor="middle" x="253.55" y="-49.62" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">vendored</text>
+<path fill="none" stroke-width="1.15" d="M198.93,-46.58C253.79,-47.53 323.05,-48.74 375.41,-49.65" class="s-road"/>
+<polygon stroke-width="1.15" points="375.23,-51.74 381.27,-49.75 375.31,-47.55 375.23,-51.74" class="a-road s-road"/>
+<text xml:space="preserve" text-anchor="middle" x="253.55" y="-49.78" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">vendored</text>
 </g>
 
 <g id="edge15" class="edge">
 
-<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M918.23,-59.94C943.34,-70.66 972.76,-86.28 994.26,-107 1019.19,-131.03 1005.73,-152.76 1032.26,-175 1073.38,-209.47 1128.98,-230.59 1177.36,-243.36" class="s-rec"/>
-<polygon stroke-width="1.15" points="1176.73,-245.37 1183.07,-244.83 1177.78,-241.3 1176.73,-245.37" class="a-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="1069.76" y="-220.34" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">adds its tree hash</text>
+<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M917.26,-60.55C942.47,-71.66 972.04,-87.79 993.51,-109 1018.69,-133.88 1004.36,-156.29 1031.51,-179 1072.55,-213.33 1128.28,-233.61 1176.76,-245.52" class="s-rec"/>
+<polygon stroke-width="1.15" points="1176.15,-247.53 1182.47,-246.88 1177.13,-243.45 1176.15,-247.53" class="a-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="1069.01" y="-224.31" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">adds its tree hash</text>
 </g>
 
 <g id="edge24" class="edge">
 
-<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M918.29,-45.83C966.93,-49.63 1042.17,-55.89 1107.26,-63 1117.69,-64.14 1128.46,-65.38 1139.29,-66.68" class="s-ana"/>
-<polygon stroke-width="1.15" points="1138.86,-68.75 1145.07,-67.38 1139.37,-64.58 1138.86,-68.75" class="a-ana s-ana"/>
+<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M917.53,-46.38C966.17,-50.67 1041.4,-57.62 1106.51,-65 1116.93,-66.18 1127.7,-67.46 1138.53,-68.78" class="s-ana"/>
+<polygon stroke-width="1.15" points="1138.1,-70.84 1144.31,-69.49 1138.61,-66.67 1138.1,-70.84" class="a-ana s-ana"/>
 </g>
 
 <g id="node6" class="node">
 <title>logcore</title>
-<path stroke-width="2.2" d="M587.84,-417.61C587.84,-417.61 320.42,-417.61 320.42,-417.61 314.42,-417.61 308.42,-411.61 308.42,-405.61 308.42,-405.61 308.42,-348.39 308.42,-348.39 308.42,-342.39 314.42,-336.39 320.42,-336.39 320.42,-336.39 587.84,-336.39 587.84,-336.39 593.84,-336.39 599.84,-342.39 599.84,-348.39 599.84,-348.39 599.84,-405.61 599.84,-405.61 599.84,-411.61 593.84,-417.61 587.84,-417.61" class="f-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="454.13" y="-401.62" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">log&#45;core</text>
-<text xml:space="preserve" text-anchor="middle" x="454.13" y="-390.38" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">event types · JCS · hash chain · validator</text>
-<text xml:space="preserve" text-anchor="middle" x="454.13" y="-379.12" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">ndjson · bundle + manifest · ed25519</text>
-<text xml:space="preserve" text-anchor="middle" x="454.13" y="-355.88" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">ZERO dependencies on vscode, node:*, fs, path or the DOM</text>
-<text xml:space="preserve" text-anchor="middle" x="454.13" y="-344.62" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">— enforced by an ESLint no&#45;restricted&#45;imports rule</text>
+<path stroke-width="2.2" d="M587.84,-426.48C587.84,-426.48 320.42,-426.48 320.42,-426.48 314.42,-426.48 308.42,-420.48 308.42,-414.48 308.42,-414.48 308.42,-353.52 308.42,-353.52 308.42,-347.52 314.42,-341.52 320.42,-341.52 320.42,-341.52 587.84,-341.52 587.84,-341.52 593.84,-341.52 599.84,-347.52 599.84,-353.52 599.84,-353.52 599.84,-414.48 599.84,-414.48 599.84,-420.48 593.84,-426.48 587.84,-426.48" class="f-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="454.13" y="-410.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">log&#45;core</text>
+<text xml:space="preserve" text-anchor="middle" x="454.13" y="-398.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">event types · JCS · hash chain · validator</text>
+<text xml:space="preserve" text-anchor="middle" x="454.13" y="-386.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">ndjson · bundle + manifest · ed25519</text>
+<text xml:space="preserve" text-anchor="middle" x="454.13" y="-362.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">ZERO dependencies on vscode, node:*, fs, path or the DOM</text>
+<text xml:space="preserve" text-anchor="middle" x="454.13" y="-350.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">— enforced by an ESLint no&#45;restricted&#45;imports rule</text>
 </g>
 
 <g id="node7" class="node">
 <title>vsrec</title>
-<path stroke-width="1.3" d="M907.64,-517C907.64,-517 824.72,-517 824.72,-517 818.72,-517 812.72,-511 812.72,-505 812.72,-505 812.72,-493 812.72,-493 812.72,-487 818.72,-481 824.72,-481 824.72,-481 907.64,-481 907.64,-481 913.64,-481 919.64,-487 919.64,-493 919.64,-493 919.64,-505 919.64,-505 919.64,-511 913.64,-517 907.64,-517" class="f-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="866.18" y="-499.73" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">recorder</text>
-<text xml:space="preserve" text-anchor="middle" x="866.18" y="-489.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">VS Code extension</text>
+<path stroke-width="1.3" d="M906.89,-526C906.89,-526 823.97,-526 823.97,-526 817.97,-526 811.97,-520 811.97,-514 811.97,-514 811.97,-502 811.97,-502 811.97,-496 817.97,-490 823.97,-490 823.97,-490 906.89,-490 906.89,-490 912.89,-490 918.89,-496 918.89,-502 918.89,-502 918.89,-514 918.89,-514 918.89,-520 912.89,-526 906.89,-526" class="f-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="865.43" y="-510.23" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">recorder</text>
+<text xml:space="preserve" text-anchor="middle" x="865.43" y="-498.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">VS Code extension</text>
 </g>
 
 <g id="edge1" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M595.1,-418.64C666.7,-439.95 750.12,-464.77 805.09,-481.12" class="s-edge"/>
-<polygon stroke-width="1.15" points="804.3,-483.08 810.65,-482.78 805.5,-479.05 804.3,-483.08" class="a-edge s-edge"/>
-<text xml:space="preserve" text-anchor="middle" x="668.97" y="-450.14" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">implements</text>
+<path fill="none" stroke-width="1.15" d="M598.86,-427.54C669.4,-448.91 750.57,-473.51 804.41,-489.82" class="s-edge"/>
+<polygon stroke-width="1.15" points="803.48,-491.73 809.83,-491.46 804.69,-487.71 803.48,-491.73" class="a-edge s-edge"/>
+<text xml:space="preserve" text-anchor="middle" x="668.59" y="-459.07" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">implements</text>
 </g>
 
 <g id="node8" class="node">
 <title>shared</title>
-<path stroke-width="1.3" d="M960.89,-359.11C960.89,-359.11 771.47,-359.11 771.47,-359.11 765.47,-359.11 759.47,-353.11 759.47,-347.11 759.47,-347.11 759.47,-328.89 759.47,-328.89 759.47,-322.89 765.47,-316.89 771.47,-316.89 771.47,-316.89 960.89,-316.89 960.89,-316.89 966.89,-316.89 972.89,-322.89 972.89,-328.89 972.89,-328.89 972.89,-347.11 972.89,-347.11 972.89,-353.11 966.89,-359.11 960.89,-359.11" class="f-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="866.18" y="-343.6" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">shared</text>
-<text xml:space="preserve" text-anchor="middle" x="866.18" y="-333.85" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">Zod schemas — the HTTP API contract,</text>
-<text xml:space="preserve" text-anchor="middle" x="866.18" y="-324.1" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">imported by BOTH ends so they cannot drift</text>
+<path stroke-width="1.3" d="M960.14,-368.36C960.14,-368.36 770.72,-368.36 770.72,-368.36 764.72,-368.36 758.72,-362.36 758.72,-356.36 758.72,-356.36 758.72,-333.64 758.72,-333.64 758.72,-327.64 764.72,-321.64 770.72,-321.64 770.72,-321.64 960.14,-321.64 960.14,-321.64 966.14,-321.64 972.14,-327.64 972.14,-333.64 972.14,-333.64 972.14,-356.36 972.14,-356.36 972.14,-362.36 966.14,-368.36 960.14,-368.36" class="f-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="865.43" y="-352.85" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">shared</text>
+<text xml:space="preserve" text-anchor="middle" x="865.43" y="-341.6" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">Zod schemas — the HTTP API contract,</text>
+<text xml:space="preserve" text-anchor="middle" x="865.43" y="-330.35" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">imported by BOTH ends so they cannot drift</text>
 </g>
 
 
 <g id="node9" class="node">
 <title>acore</title>
-<path stroke-width="2" d="M982.26,-273.98C982.26,-273.98 750.09,-273.98 750.09,-273.98 744.09,-273.98 738.09,-267.98 738.09,-261.98 738.09,-261.98 738.09,-216.02 738.09,-216.02 738.09,-210.02 744.09,-204.02 750.09,-204.02 750.09,-204.02 982.26,-204.02 982.26,-204.02 988.26,-204.02 994.26,-210.02 994.26,-216.02 994.26,-216.02 994.26,-261.98 994.26,-261.98 994.26,-267.98 988.26,-273.98 982.26,-273.98" class="f-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="866.18" y="-258" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">analysis&#45;core</text>
-<text xml:space="preserve" text-anchor="middle" x="866.18" y="-246.75" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">loader · 8 checks · EventIndex · heuristics</text>
-<text xml:space="preserve" text-anchor="middle" x="866.18" y="-223.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">ISOMORPHIC — same restricted&#45;import rule, so the</text>
-<text xml:space="preserve" text-anchor="middle" x="866.18" y="-212.25" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">identical code runs in Node and in the browser</text>
+<path stroke-width="2" d="M981.51,-278.48C981.51,-278.48 749.34,-278.48 749.34,-278.48 743.34,-278.48 737.34,-272.48 737.34,-266.48 737.34,-266.48 737.34,-217.52 737.34,-217.52 737.34,-211.52 743.34,-205.52 749.34,-205.52 749.34,-205.52 981.51,-205.52 981.51,-205.52 987.51,-205.52 993.51,-211.52 993.51,-217.52 993.51,-217.52 993.51,-266.48 993.51,-266.48 993.51,-272.48 987.51,-278.48 981.51,-278.48" class="f-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="865.43" y="-262.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">analysis&#45;core</text>
+<text xml:space="preserve" text-anchor="middle" x="865.43" y="-250.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">loader · 8 checks · EventIndex · heuristics</text>
+<text xml:space="preserve" text-anchor="middle" x="865.43" y="-226.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">ISOMORPHIC — same restricted&#45;import rule, so the</text>
+<text xml:space="preserve" text-anchor="middle" x="865.43" y="-214.5" font-family="Helvetica,sans-Serif" font-size="10.00" class="t-ink">identical code runs in Node and in the browser</text>
 </g>
 
 <g id="edge3" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M578.99,-335.31C633.71,-316.9 697.62,-295.39 751.15,-277.37" class="s-fmt"/>
-<polygon stroke-width="1.15" points="751.63,-279.43 756.65,-275.53 750.29,-275.45 751.63,-279.43" class="a-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="668.97" y="-313.35" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">depends on</text>
+<path fill="none" stroke-width="1.15" d="M580.71,-340.43C634.57,-321.74 697.07,-300.06 749.68,-281.81" class="s-fmt"/>
+<polygon stroke-width="1.15" points="750.08,-283.9 755.06,-279.94 748.7,-279.93 750.08,-283.9" class="a-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="668.59" y="-319.22" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">depends on</text>
 </g>
 
 <g id="node12" class="node">
 <title>vectors</title>
-<polygon stroke-width="1.3" points="946.26,-438 780.09,-438 780.09,-402 952.26,-402 952.26,-432 946.26,-438" class="f-fmt s-fmt"/>
-<polyline fill="none" stroke-width="1.3" points="946.26,-438 946.26,-432" class="s-fmt"/>
-<polyline fill="none" stroke-width="1.3" points="952.26,-432 946.26,-432" class="s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="866.18" y="-421.2" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">conformance vectors</text>
-<text xml:space="preserve" text-anchor="middle" x="866.18" y="-411.45" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">exported from log&#45;core&#39;s test vectors</text>
+<polygon stroke-width="1.3" points="945.51,-447 779.34,-447 779.34,-411 951.51,-411 951.51,-441 945.51,-447" class="f-fmt s-fmt"/>
+<polyline fill="none" stroke-width="1.3" points="945.51,-447 945.51,-441" class="s-fmt"/>
+<polyline fill="none" stroke-width="1.3" points="951.51,-441 945.51,-441" class="s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="865.43" y="-430.95" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">conformance vectors</text>
+<text xml:space="preserve" text-anchor="middle" x="865.43" y="-420.45" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">exported from log&#45;core&#39;s test vectors</text>
 </g>
 
 <g id="edge8" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M600.85,-392.28C657.78,-398.25 721.38,-404.92 771.93,-410.22" class="s-fmt"/>
-<polygon stroke-width="1.15" points="771.69,-412.31 777.88,-410.85 772.13,-408.13 771.69,-412.31" class="a-fmt s-fmt"/>
+<path fill="none" stroke-width="1.15" d="M600.87,-400.02C657.56,-406.26 720.85,-413.21 771.19,-418.75" class="s-fmt"/>
+<polygon stroke-width="1.15" points="770.91,-420.83 777.11,-419.4 771.37,-416.66 770.91,-420.83" class="a-fmt s-fmt"/>
 </g>
 
 <g id="edge16" class="edge">
 
-<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M920.16,-491.34C944.58,-485.77 972.83,-476.23 994.26,-460 1019.12,-441.17 1010.17,-423.02 1032.26,-401 1060.28,-373.06 1077.91,-379.55 1107.26,-353 1127.44,-334.75 1122.83,-320.41 1145.26,-305 1155.96,-297.65 1167.98,-291.51 1180.34,-286.39" class="s-rec"/>
-<polygon stroke-width="1.15" points="1180.81,-288.46 1185.62,-284.3 1179.26,-284.56 1180.81,-288.46" class="a-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="1069.76" y="-402.21" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">adds its VSIX hash</text>
+<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M919.25,-500.61C943.77,-495.09 972.15,-485.52 993.51,-469 1019,-449.28 1008.84,-430.16 1031.51,-407.25 1059.22,-379.25 1077.95,-387.14 1106.51,-360 1127.78,-339.78 1120.86,-323.37 1144.51,-306 1154.48,-298.68 1165.71,-292.54 1177.35,-287.41" class="s-rec"/>
+<polygon stroke-width="1.15" points="1177.93,-289.45 1182.65,-285.18 1176.3,-285.58 1177.93,-289.45" class="a-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="1069.01" y="-409.21" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">adds its VSIX hash</text>
 </g>
 
 <g id="node14" class="node">
 <title>tgates</title>
-<polygon stroke-width="1.3" points="1889.6,-588.11 1628.93,-588.11 1628.93,-515.89 1895.6,-515.89 1895.6,-582.11 1889.6,-588.11" class="f-rec s-rec"/>
-<polyline fill="none" stroke-width="1.3" points="1889.6,-588.11 1889.6,-582.11" class="s-rec"/>
-<polyline fill="none" stroke-width="1.3" points="1895.6,-582.11 1889.6,-582.11" class="s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="1762.27" y="-573.08" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">tools/ — COMPOSITION GATES</text>
-<text xml:space="preserve" text-anchor="middle" x="1762.27" y="-563.33" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">no package.json, so it is the ONE place allowed to span</text>
-<text xml:space="preserve" text-anchor="middle" x="1762.27" y="-553.58" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">both dependency graphs and drive a real producer through</text>
-<text xml:space="preserve" text-anchor="middle" x="1762.27" y="-543.83" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">a real consumer: recorder&#45;seal, enrollment&#45;paste, and the</text>
-<text xml:space="preserve" text-anchor="middle" x="1762.27" y="-534.08" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">browser&#45;composer ↔ sign&#45;manifest.ts byte&#45;identity gate.</text>
-<text xml:space="preserve" text-anchor="middle" x="1762.27" y="-523.58" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">Run by npm run test:tools, NOT by npm run test.</text>
+<polygon stroke-width="1.3" points="1888.85,-599.98 1628.18,-599.98 1628.18,-524.02 1894.85,-524.02 1894.85,-593.98 1888.85,-599.98" class="f-rec s-rec"/>
+<polyline fill="none" stroke-width="1.3" points="1888.85,-599.98 1888.85,-593.98" class="s-rec"/>
+<polyline fill="none" stroke-width="1.3" points="1894.85,-593.98 1888.85,-593.98" class="s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="1761.52" y="-584.95" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">tools/ — COMPOSITION GATES</text>
+<text xml:space="preserve" text-anchor="middle" x="1761.52" y="-574.45" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">no package.json, so it is the ONE place allowed to span</text>
+<text xml:space="preserve" text-anchor="middle" x="1761.52" y="-563.95" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">both dependency graphs and drive a real producer through</text>
+<text xml:space="preserve" text-anchor="middle" x="1761.52" y="-553.45" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">a real consumer: recorder&#45;seal, enrollment&#45;paste, and the</text>
+<text xml:space="preserve" text-anchor="middle" x="1761.52" y="-542.95" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">browser&#45;composer ↔ sign&#45;manifest.ts byte&#45;identity gate.</text>
+<text xml:space="preserve" text-anchor="middle" x="1761.52" y="-532.45" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">Run by npm run test:tools, NOT by npm run test.</text>
 </g>
 
 <g id="edge22" class="edge">
 
-<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M898.34,-517.61C948.38,-546.42 1050.65,-600.87 1145.26,-624 1337.83,-671.07 1398.52,-689.71 1590.93,-642 1630.18,-632.27 1670.35,-611.66 1701.81,-592.61" class="s-rec"/>
-<polygon stroke-width="1.15" points="1702.89,-594.41 1706.91,-589.48 1700.69,-590.83 1702.89,-594.41" class="a-rec s-rec"/>
+<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M896.28,-526.53C945.74,-556.13 1048.71,-613.14 1144.51,-637 1336.85,-684.91 1398.01,-702.58 1590.18,-654 1628.81,-644.23 1668.2,-623.78 1699.35,-604.63" class="s-rec"/>
+<polygon stroke-width="1.15" points="1700.41,-606.45 1704.4,-601.49 1698.19,-602.88 1700.41,-606.45" class="a-rec s-rec"/>
 </g>
 
 <g id="node10" class="node">
 <title>server</title>
-<path stroke-width="1.3" d="M1345.93,-482C1345.93,-482 1221.76,-482 1221.76,-482 1215.76,-482 1209.76,-476 1209.76,-470 1209.76,-470 1209.76,-458 1209.76,-458 1209.76,-452 1215.76,-446 1221.76,-446 1221.76,-446 1345.93,-446 1345.93,-446 1351.93,-446 1357.93,-452 1357.93,-458 1357.93,-458 1357.93,-470 1357.93,-470 1357.93,-476 1351.93,-482 1345.93,-482" class="f-srv s-srv"/>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-464.73" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">server</text>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-454.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">Hono · Drizzle · pg&#45;boss · S3</text>
+<path stroke-width="1.3" d="M1345.18,-490C1345.18,-490 1221.01,-490 1221.01,-490 1215.01,-490 1209.01,-484 1209.01,-478 1209.01,-478 1209.01,-466 1209.01,-466 1209.01,-460 1215.01,-454 1221.01,-454 1221.01,-454 1345.18,-454 1345.18,-454 1351.18,-454 1357.18,-460 1357.18,-466 1357.18,-466 1357.18,-478 1357.18,-478 1357.18,-484 1351.18,-490 1345.18,-490" class="f-srv s-srv"/>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-474.23" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">server</text>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-462.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">Hono · Drizzle · pg&#45;boss · S3</text>
 </g>
 
 <g id="edge6" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M948.5,-359.66C964.24,-365.46 980.2,-372.52 994.26,-381 1014.19,-393.01 1011.54,-406.42 1032.26,-417 1084.87,-443.85 1150.72,-455.48 1201.71,-460.46" class="s-fmt"/>
-<polygon stroke-width="1.15" points="1201.22,-462.52 1207.39,-460.99 1201.61,-458.34 1201.22,-462.52" class="a-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="1069.76" y="-444.72" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">same schemas</text>
+<path fill="none" stroke-width="1.15" d="M949.65,-369C964.75,-374.86 979.98,-381.85 993.51,-390 1013.18,-401.85 1010.99,-414.71 1031.51,-425 1084.31,-451.48 1150.14,-463.12 1201.09,-468.2" class="s-fmt"/>
+<polygon stroke-width="1.15" points="1200.59,-470.27 1206.76,-468.74 1200.98,-466.08 1200.59,-470.27" class="a-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="1069.01" y="-453.18" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">same schemas</text>
 </g>
 
 <g id="node11" class="node">
 <title>analyzer</title>
-<path stroke-width="1.3" d="M1410.43,-387.86C1410.43,-387.86 1157.26,-387.86 1157.26,-387.86 1151.26,-387.86 1145.26,-381.86 1145.26,-375.86 1145.26,-375.86 1145.26,-338.14 1145.26,-338.14 1145.26,-332.14 1151.26,-326.14 1157.26,-326.14 1157.26,-326.14 1410.43,-326.14 1410.43,-326.14 1416.43,-326.14 1422.43,-332.14 1422.43,-338.14 1422.43,-338.14 1422.43,-375.86 1422.43,-375.86 1422.43,-381.86 1416.43,-387.86 1410.43,-387.86" class="f-uix s-uix"/>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-372.35" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">analyzer</text>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-362.6" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">React / Vite SPA — staff triage, plus three routes</text>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-352.85" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">that are not triage at all: /compose/manifest signs a</text>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-343.1" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">course manifest in the BROWSER, and /enroll and /faq are</text>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-333.35" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">the two routes a STUDENT can reach</text>
+<path stroke-width="1.3" d="M1409.68,-396.61C1409.68,-396.61 1156.51,-396.61 1156.51,-396.61 1150.51,-396.61 1144.51,-390.61 1144.51,-384.61 1144.51,-384.61 1144.51,-339.39 1144.51,-339.39 1144.51,-333.39 1150.51,-327.39 1156.51,-327.39 1156.51,-327.39 1409.68,-327.39 1409.68,-327.39 1415.68,-327.39 1421.68,-333.39 1421.68,-339.39 1421.68,-339.39 1421.68,-384.61 1421.68,-384.61 1421.68,-390.61 1415.68,-396.61 1409.68,-396.61" class="f-uix s-uix"/>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-381.1" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">analyzer</text>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-369.85" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">React / Vite SPA — staff triage, plus three routes</text>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-358.6" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">that are not triage at all: /compose/manifest signs a</text>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-347.35" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">course manifest in the BROWSER, and /enroll and /faq are</text>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-336.1" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">the two routes a STUDENT can reach</text>
 </g>
 
 <g id="edge7" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M973.29,-339.54C1015.06,-340.43 1063.43,-341.83 1107.26,-344 1117.09,-344.49 1127.22,-345.06 1137.42,-345.68" class="s-fmt"/>
-<polygon stroke-width="1.15" points="1137.01,-347.76 1143.12,-346.04 1137.27,-343.57 1137.01,-347.76" class="a-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="1069.76" y="-345.21" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">same schemas</text>
+<path fill="none" stroke-width="1.15" d="M972.54,-345.63C1014.31,-346.2 1062.68,-347.27 1106.51,-349.25 1116.34,-349.69 1126.47,-350.23 1136.67,-350.82" class="s-fmt"/>
+<polygon stroke-width="1.15" points="1136.26,-352.9 1142.38,-351.16 1136.51,-348.71 1136.26,-352.9" class="a-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="1069.01" y="-351.21" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">same schemas</text>
 </g>
 
 <g id="edge4" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M970.23,-274.85C979.07,-280.65 987.29,-287.33 994.26,-295 1030.45,-334.84 990.82,-375.65 1032.26,-410 1045.21,-420.73 1090.75,-416.84 1107.26,-420 1140.84,-426.42 1177.58,-435.33 1208.74,-443.46" class="s-ana"/>
-<polygon stroke-width="1.15" points="1208.1,-445.46 1214.44,-444.95 1209.17,-441.4 1208.1,-445.46" class="a-ana s-ana"/>
+<path fill="none" stroke-width="1.15" d="M969.56,-279.46C978.39,-285.4 986.58,-292.21 993.51,-300 1030.13,-341.16 989.22,-382.68 1031.51,-418 1044.41,-428.78 1090,-424.84 1106.51,-428 1140.09,-434.42 1176.83,-443.33 1207.99,-451.46" class="s-ana"/>
+<polygon stroke-width="1.15" points="1207.35,-453.46 1213.69,-452.95 1208.42,-449.4 1207.35,-453.46" class="a-ana s-ana"/>
 </g>
 
 <g id="edge5" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M984.29,-274.93C1000.39,-279.73 1016.72,-284.54 1032.26,-289 1072.64,-300.59 1116.83,-312.76 1156.71,-323.54" class="s-ana"/>
-<polygon stroke-width="1.15" points="1156.08,-325.55 1162.42,-325.08 1157.18,-321.49 1156.08,-325.55" class="a-ana s-ana"/>
+<path fill="none" stroke-width="1.15" d="M994.25,-278.9C1044.62,-293.44 1102.39,-310.12 1152.9,-324.7" class="s-ana"/>
+<polygon stroke-width="1.15" points="1152.27,-326.71 1158.62,-326.35 1153.44,-322.67 1152.27,-326.71" class="a-ana s-ana"/>
 </g>
 
 <g id="node16" class="node">
 <title>gapi</title>
-<path stroke-width="1.3" d="M1855.1,-742C1855.1,-742 1669.43,-742 1669.43,-742 1663.43,-742 1657.43,-736 1657.43,-730 1657.43,-730 1657.43,-718 1657.43,-718 1657.43,-712 1663.43,-706 1669.43,-706 1669.43,-706 1855.1,-706 1855.1,-706 1861.1,-706 1867.1,-712 1867.1,-718 1867.1,-718 1867.1,-730 1867.1,-730 1867.1,-736 1861.1,-742 1855.1,-742" class="f-tra s-tra"/>
-<text xml:space="preserve" text-anchor="middle" x="1762.27" y="-724.73" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">provenance/</text>
-<text xml:space="preserve" text-anchor="middle" x="1762.27" y="-714.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">HTTP client — three public behaviours only</text>
+<path stroke-width="1.3" d="M1854.73,-754C1854.73,-754 1668.31,-754 1668.31,-754 1662.31,-754 1656.31,-748 1656.31,-742 1656.31,-742 1656.31,-730 1656.31,-730 1656.31,-724 1662.31,-718 1668.31,-718 1668.31,-718 1854.73,-718 1854.73,-718 1860.73,-718 1866.73,-724 1866.73,-730 1866.73,-730 1866.73,-742 1866.73,-742 1866.73,-748 1860.73,-754 1854.73,-754" class="f-tra s-tra"/>
+<text xml:space="preserve" text-anchor="middle" x="1761.52" y="-738.23" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">provenance/</text>
+<text xml:space="preserve" text-anchor="middle" x="1761.52" y="-726.98" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">HTTP client — three public behaviours only</text>
 </g>
 
 <g id="edge17" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M1336.06,-485.65C1364.25,-497.96 1399.65,-514.05 1430.43,-530 1544.83,-589.27 1675.3,-669.78 1732.19,-705.55" class="s-tra"/>
-<polygon stroke-width="1.15" points="1336.99,-483.77 1330.65,-483.3 1335.32,-487.62 1336.99,-483.77" class="a-tra s-tra"/>
-<text xml:space="preserve" text-anchor="middle" x="1525.68" y="-636.08" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">public HTTP API only —</text>
-<text xml:space="preserve" text-anchor="middle" x="1525.68" y="-627.08" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">provgate holds no Provenance code,</text>
-<text xml:space="preserve" text-anchor="middle" x="1525.68" y="-618.08" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">database or storage</text>
+<path fill="none" stroke-width="1.15" d="M1334.7,-493.71C1362.99,-506.24 1398.69,-522.7 1429.68,-539 1544.46,-599.37 1675.27,-681.37 1731.9,-717.55" class="s-tra"/>
+<polygon stroke-width="1.15" points="1335.6,-491.81 1329.27,-491.31 1333.91,-495.66 1335.6,-491.81" class="a-tra s-tra"/>
+<text xml:space="preserve" text-anchor="middle" x="1524.93" y="-648.69" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">public HTTP API only —</text>
+<text xml:space="preserve" text-anchor="middle" x="1524.93" y="-638.94" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">provgate holds no Provenance code,</text>
+<text xml:space="preserve" text-anchor="middle" x="1524.93" y="-629.19" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">database or storage</text>
 </g>
 
 <g id="edge21" class="edge">
 
-<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M1404.4,-388.4C1461.87,-405.12 1531.1,-427.68 1590.93,-454 1627.81,-470.23 1666.91,-492.34 1698.34,-511.45" class="s-rec"/>
-<polygon stroke-width="1.15" points="1697.23,-513.23 1703.44,-514.57 1699.42,-509.65 1697.23,-513.23" class="a-rec s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="1525.68" y="-473.21" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">the composer is signed&#45;format code</text>
-<text xml:space="preserve" text-anchor="middle" x="1525.68" y="-464.21" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">in a UI package — a unit test cannot</text>
-<text xml:space="preserve" text-anchor="middle" x="1525.68" y="-455.21" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">catch it drifting from the CLI</text>
+<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M1414.96,-397.17C1470.11,-413.78 1534.33,-435.53 1590.18,-460.75 1626.77,-477.27 1665.4,-499.77 1696.6,-519.37" class="s-rec"/>
+<polygon stroke-width="1.15" points="1695.48,-521.14 1701.67,-522.57 1697.72,-517.59 1695.48,-521.14" class="a-rec s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="1524.93" y="-482.21" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">the composer is signed&#45;format code</text>
+<text xml:space="preserve" text-anchor="middle" x="1524.93" y="-472.46" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">in a UI package — a unit test cannot</text>
+<text xml:space="preserve" text-anchor="middle" x="1524.93" y="-462.71" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">catch it drifting from the CLI</text>
 </g>
 
 <g id="edge9" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M779.73,-406C764.41,-400.29 749.66,-392.27 738.09,-381 700.13,-344.04 730.22,-311.59 700.09,-268 667.36,-220.65 650.7,-212.95 599.84,-186 580.37,-175.68 558.07,-167.5 536.91,-161.17" class="s-fmt"/>
-<polygon stroke-width="1.15" points="537.5,-159.16 531.15,-159.5 536.33,-163.19 537.5,-159.16" class="a-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="668.97" y="-278.21" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">MUST reproduce</text>
-<text xml:space="preserve" text-anchor="middle" x="668.97" y="-269.21" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">byte for byte</text>
+<path fill="none" stroke-width="1.15" d="M778.83,-415.15C763.53,-409.43 748.82,-401.37 737.34,-390 697.73,-350.79 730.5,-316.71 699.34,-270.5 667.23,-222.87 650.51,-215.06 599.84,-188 580.4,-177.62 558.12,-169.42 536.96,-163.08" class="s-fmt"/>
+<polygon stroke-width="1.15" points="537.55,-161.07 531.2,-161.41 536.37,-165.1 537.55,-161.07" class="a-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="668.59" y="-282.21" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">MUST reproduce</text>
+<text xml:space="preserve" text-anchor="middle" x="668.59" y="-272.46" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">byte for byte</text>
 </g>
 
 <g id="edge10" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M779.77,-407.71C764.07,-401.89 749.17,-393.38 738.09,-381 677.46,-313.25 748.7,-256.83 700.09,-180 670.62,-133.42 648.15,-133.54 599.84,-107 574.42,-93.04 544.86,-80.76 519.11,-71.21" class="s-fmt"/>
-<polygon stroke-width="1.15" points="519.94,-69.28 513.58,-69.18 518.5,-73.22 519.94,-69.28" class="a-fmt s-fmt"/>
-<text xml:space="preserve" text-anchor="middle" x="668.97" y="-190.21" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">MUST reproduce</text>
-<text xml:space="preserve" text-anchor="middle" x="668.97" y="-181.21" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">byte for byte</text>
+<path fill="none" stroke-width="1.15" d="M778.94,-416.77C763.25,-410.94 748.37,-402.42 737.34,-390 674.5,-319.25 749.89,-260.5 699.34,-180.5 670.25,-134.47 647.57,-135.21 599.84,-109 573.93,-94.77 543.78,-82.12 517.73,-72.3" class="s-fmt"/>
+<polygon stroke-width="1.15" points="518.49,-70.34 512.13,-70.21 517.02,-74.28 518.49,-70.34" class="a-fmt s-fmt"/>
+<text xml:space="preserve" text-anchor="middle" x="668.59" y="-192.21" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">MUST reproduce</text>
+<text xml:space="preserve" text-anchor="middle" x="668.59" y="-182.46" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">byte for byte</text>
 </g>
 
 <g id="node19" class="node">
 <title>rule</title>
-<polygon stroke-width="1.3" points="1397.68,-602.98 1164.01,-602.98 1164.01,-551.02 1403.68,-551.02 1403.68,-596.98 1397.68,-602.98" class="f-rec s-rec"/>
-<polyline fill="none" stroke-width="1.3" points="1397.68,-602.98 1397.68,-596.98" class="s-rec"/>
-<polyline fill="none" stroke-width="1.3" points="1403.68,-596.98 1397.68,-596.98" class="s-rec"/>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-587.95" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">A format change is a cross&#45;repo, signature&#45;affecting,</text>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-578.2" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">test&#45;vector&#45;pinned decision owned by the monorepo.</text>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-568.45" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">It is never made unilaterally in a sibling repo to make</text>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-558.7" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">an implementation easier.</text>
+<polygon stroke-width="1.3" points="1396.93,-615.48 1163.26,-615.48 1163.26,-560.52 1402.93,-560.52 1402.93,-609.48 1396.93,-615.48" class="f-rec s-rec"/>
+<polyline fill="none" stroke-width="1.3" points="1396.93,-615.48 1396.93,-609.48" class="s-rec"/>
+<polyline fill="none" stroke-width="1.3" points="1402.93,-609.48 1396.93,-609.48" class="s-rec"/>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-600.45" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">A format change is a cross&#45;repo, signature&#45;affecting,</text>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-589.95" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">test&#45;vector&#45;pinned decision owned by the monorepo.</text>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-579.45" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">It is never made unilaterally in a sibling repo to make</text>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-568.95" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">an implementation easier.</text>
 </g>
 
 <g id="edge20" class="edge">
 
-<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M935.78,-438.6C955.02,-444.61 975.73,-451.86 994.26,-460 1065.18,-491.14 1073.01,-519.09 1145.26,-547 1148.87,-548.4 1152.57,-549.73 1156.31,-551.02" class="s-rec"/>
-<polygon stroke-width="1.15" points="1155.58,-552.98 1161.93,-552.87 1156.89,-549 1155.58,-552.98" class="a-rec s-rec"/>
+<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M935.39,-447.64C954.53,-453.64 975.11,-460.86 993.51,-469 1064.55,-500.41 1072.22,-528.58 1144.51,-557 1148.12,-558.42 1151.81,-559.78 1155.56,-561.09" class="s-rec"/>
+<polygon stroke-width="1.15" points="1154.82,-563.06 1161.18,-562.98 1156.16,-559.08 1154.82,-563.06" class="a-rec s-rec"/>
 </g>
 
 <g id="node15" class="node">
 <title>gsync</title>
-<path stroke-width="1.3" d="M1329.81,-796C1329.81,-796 1237.89,-796 1237.89,-796 1231.89,-796 1225.89,-790 1225.89,-784 1225.89,-784 1225.89,-772 1225.89,-772 1225.89,-766 1231.89,-760 1237.89,-760 1237.89,-760 1329.81,-760 1329.81,-760 1335.81,-760 1341.81,-766 1341.81,-772 1341.81,-772 1341.81,-784 1341.81,-784 1341.81,-790 1335.81,-796 1329.81,-796" class="f-tra s-tra"/>
-<text xml:space="preserve" text-anchor="middle" x="1283.85" y="-773.85" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">sync/ · store/ · notify/</text>
+<path stroke-width="1.3" d="M1329.06,-809C1329.06,-809 1237.14,-809 1237.14,-809 1231.14,-809 1225.14,-803 1225.14,-797 1225.14,-797 1225.14,-785 1225.14,-785 1225.14,-779 1231.14,-773 1237.14,-773 1237.14,-773 1329.06,-773 1329.06,-773 1335.06,-773 1341.06,-779 1341.06,-785 1341.06,-785 1341.06,-797 1341.06,-797 1341.06,-803 1335.06,-809 1329.06,-809" class="f-tra s-tra"/>
+<text xml:space="preserve" text-anchor="middle" x="1283.1" y="-787.6" font-family="Helvetica,sans-Serif" font-size="9.50" class="t-ink">sync/ · store/ · notify/</text>
 </g>
 
 <g id="edge18" class="edge">
 
-<path fill="none" stroke-width="1.15" d="M1342.31,-771.49C1418.17,-762.89 1553.35,-747.57 1649.64,-736.65" class="s-edge"/>
-<polygon stroke-width="1.15" points="1649.63,-738.77 1655.36,-736 1649.16,-734.59 1649.63,-738.77" class="a-edge s-edge"/>
+<path fill="none" stroke-width="1.15" d="M1341.56,-784.37C1417.3,-775.62 1552.17,-760.05 1648.43,-748.94" class="s-edge"/>
+<polygon stroke-width="1.15" points="1648.43,-751.05 1654.15,-748.28 1647.94,-746.88 1648.43,-751.05" class="a-edge s-edge"/>
 </g>
 
 <g id="node17" class="node">
 <title>gweb</title>
-<path stroke-width="1.3" stroke-dasharray="5,2" d="M1836.73,-827.11C1836.73,-827.11 1687.81,-827.11 1687.81,-827.11 1681.81,-827.11 1675.81,-821.11 1675.81,-815.11 1675.81,-815.11 1675.81,-796.89 1675.81,-796.89 1675.81,-790.89 1681.81,-784.89 1687.81,-784.89 1687.81,-784.89 1836.73,-784.89 1836.73,-784.89 1842.73,-784.89 1848.73,-790.89 1848.73,-796.89 1848.73,-796.89 1848.73,-815.11 1848.73,-815.11 1848.73,-821.11 1842.73,-827.11 1836.73,-827.11" class="f-road s-road"/>
-<text xml:space="preserve" text-anchor="middle" x="1762.27" y="-812.08" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">web/</text>
-<text xml:space="preserve" text-anchor="middle" x="1762.27" y="-802.33" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">reserved: a second frontend reusing</text>
-<text xml:space="preserve" text-anchor="middle" x="1762.27" y="-792.58" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">store and sync unchanged</text>
+<path stroke-width="1.3" stroke-dasharray="5,2" d="M1835.98,-841.23C1835.98,-841.23 1687.06,-841.23 1687.06,-841.23 1681.06,-841.23 1675.06,-835.23 1675.06,-829.23 1675.06,-829.23 1675.06,-808.77 1675.06,-808.77 1675.06,-802.77 1681.06,-796.77 1687.06,-796.77 1687.06,-796.77 1835.98,-796.77 1835.98,-796.77 1841.98,-796.77 1847.98,-802.77 1847.98,-808.77 1847.98,-808.77 1847.98,-829.23 1847.98,-829.23 1847.98,-835.23 1841.98,-841.23 1835.98,-841.23" class="f-road s-road"/>
+<text xml:space="preserve" text-anchor="middle" x="1761.52" y="-826.2" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">web/</text>
+<text xml:space="preserve" text-anchor="middle" x="1761.52" y="-815.7" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">reserved: a second frontend reusing</text>
+<text xml:space="preserve" text-anchor="middle" x="1761.52" y="-805.2" font-family="Helvetica,sans-Serif" font-size="9.00" class="t-ink">store and sync unchanged</text>
 </g>
 
 <g id="edge19" class="edge">
 
-<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M1342.31,-781.38C1423.12,-786.13 1571.23,-794.83 1667.95,-800.52" class="s-road"/>
-<polygon stroke-width="1.15" points="1667.55,-802.6 1673.66,-800.85 1667.8,-798.4 1667.55,-802.6" class="a-road s-road"/>
+<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M1341.56,-794.38C1422.37,-799.13 1570.48,-807.83 1667.2,-813.52" class="s-road"/>
+<polygon stroke-width="1.15" points="1666.8,-815.6 1672.91,-813.85 1667.05,-811.4 1666.8,-815.6" class="a-road s-road"/>
 </g>
 
 <g id="edge25" class="edge">
 
-<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M1146.76,-105.06C1107.71,-114.71 1066.47,-129.21 1032.26,-151 1009.89,-165.24 1016.15,-182.03 994.26,-197 993.17,-197.74 992.07,-198.48 990.95,-199.19" class="s-ana"/>
-<polygon stroke-width="1.15" points="989.94,-197.35 985.92,-202.28 992.13,-200.94 989.94,-197.35" class="a-ana s-ana"/>
-<text xml:space="preserve" text-anchor="middle" x="1069.76" y="-161.21" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">the REAL loader and</text>
-<text xml:space="preserve" text-anchor="middle" x="1069.76" y="-152.21" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">the REAL 8 checks</text>
+<path fill="none" stroke-width="1.15" stroke-dasharray="5,2" d="M1145.93,-107.25C1106.88,-116.97 1065.66,-131.58 1031.51,-153.5 1009.05,-167.92 1015.5,-184.88 993.51,-200 993.22,-200.2 992.93,-200.39 992.65,-200.59" class="s-ana"/>
+<polygon stroke-width="1.15" points="991.82,-198.63 987.9,-203.63 994.09,-202.16 991.82,-198.63" class="a-ana s-ana"/>
+<text xml:space="preserve" text-anchor="middle" x="1069.01" y="-165.21" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">the REAL loader and</text>
+<text xml:space="preserve" text-anchor="middle" x="1069.01" y="-155.46" font-family="Helvetica,sans-Serif" font-size="8.20" class="t-hum">the REAL 8 checks</text>
 </g>
 </g>
 </svg>

@@ -170,6 +170,15 @@ export {
 } from './policy.js';
 export type { CapturePolicy, CapturePolicyBlock, EnrollmentPolicy } from './policy.js';
 
+// Notebook cell runs: the cell.execute output digest (request 6)
+export {
+  CELL_EXECUTE_MAX_OUTPUTS,
+  normalizeCellOutput,
+  cellOutputDigest,
+  cellOutputDigests,
+} from './cell-execute.js';
+export type { CellOutputProblem } from './cell-execute.js';
+
 // Path scope (design spec 2026-08-22 §3) — the single matcher for scope entries
 export {
   validateScopeEntry,
@@ -246,6 +255,9 @@ export type {
   FocusChangePayload,
   TerminalOpenPayload,
   TerminalCommandPayload,
+  CellOutputDigest,
+  CellExecutePayload,
+  CellOutputsClearPayload,
   ExtSnapshotPayload,
   ExtActivatePayload,
   FsExternalChangePayload,

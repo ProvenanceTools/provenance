@@ -165,6 +165,7 @@ describe('createSessionHost — capture policy', () => {
     selection_change: false,
     focus_change: false,
     terminal: false,
+    cell_execute: false,
     heartbeat_interval_ms: 30_000,
   };
 

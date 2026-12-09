@@ -62,7 +62,7 @@ digraph recorder {
     bgcolor="#0e0b18" labeljust="l"
     node [fillcolor="#1e1830" color="#9d7bf5" fontsize=9.5]
 
-    polic [label="capture policy\nresolved once from the course-signed manifest\nselection_change · focus_change · terminal ·\nheartbeat_interval_ms — everything else is FLOOR"
+    polic [label="capture policy\nresolved once from the course-signed manifest\nselection_change · focus_change · terminal ·\ncell_execute · heartbeat_interval_ms —\neverything else is FLOOR"
            fontsize=9]
     cap   [label="§5.6 CAPABILITY REPORT — not a knob\ngit_capture · witness_capture · file_scope.\nResolved at activation, BEFORE seq 0 is chained,\nand OMITTED — never null — where it cannot be\nanswered. Never gated by policy, never a finding."
            fillcolor="#241a0c" color="#F97316" fontsize=9]

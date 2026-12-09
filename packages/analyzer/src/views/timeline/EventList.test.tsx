@@ -133,6 +133,38 @@ describe('payloadSummary', () => {
     expect(result).toContain('diff_size 42');
   });
 
+  it('cell.execute: run count, cell, status and output count', () => {
+    const event = makeEvent({
+      kind: 'cell.execute',
+      payload: {
+        path: 'hw1.ipynb',
+        cell_id: 'a1b2c3',
+        execution_count: 3,
+        status: 'error',
+        error_name: 'ZeroDivisionError',
+        outputs: [],
+        output_count: 1,
+      },
+    });
+    expect(payloadSummary(event)).toBe('[3] cell a1b2c3 · error ZeroDivisionError · 1 output');
+  });
+
+  it('cell.execute: no count and no outputs', () => {
+    const event = makeEvent({
+      kind: 'cell.execute',
+      payload: { cell_id: 'c', execution_count: null, status: 'aborted', output_count: 0 },
+    });
+    expect(payloadSummary(event)).toBe('cell c · aborted');
+  });
+
+  it('cell.outputs_clear: number of cells', () => {
+    const event = makeEvent({
+      kind: 'cell.outputs_clear',
+      payload: { path: 'hw1.ipynb', cell_ids: ['a', 'b'] },
+    });
+    expect(payloadSummary(event)).toBe('outputs cleared in 2 cells');
+  });
+
   it('terminal.command: shows command', () => {
     const event = makeEvent({
       kind: 'terminal.command',
