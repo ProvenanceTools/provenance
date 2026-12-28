@@ -82,11 +82,31 @@
  * A classic-only bundle and a FINAL rolling seal take the unchanged path: their
  * hash IS a commitment, and bytes that disagree with it are a tampered bundle.
  *
+ * NOTEBOOK VIEWS. A path whose `doc.open` events carry a `view` (today only
+ * `ipynb-source-v1`, a Jupyter notebook's cell sources) was recorded as that
+ * text view, so every hash the recorder logged for it is a VIEW hash. Its
+ * submitted bytes cannot be compared to them directly: a notebook's bytes change
+ * whenever a cell runs. So for such a path:
+ *
+ *   - the tamper sub-check is unchanged: raw bytes against the manifest's raw
+ *     sha256, which is what the seal signs;
+ *   - the comparison against the recording uses the VIEW sha of the submitted
+ *     bytes (or, once they are stripped, the one persisted at ingest via
+ *     `computeSubmittedViewShas` → `submittedViewShas`). The seal's own hash is
+ *     never compared, so a provisional seal needs no special handling;
+ *   - a submitted notebook with no view (not nbformat JSON, a cell without an
+ *     id, a duplicate id), a view sha that is not knowable, a view this analyzer
+ *     cannot compute, or a path recorded both with and without a view → `unknown`,
+ *     never `mismatch`: none of those is evidence of an edit outside the
+ *     recording.
+ *
+ * Paths recorded without a view take exactly the path they always took.
+ *
  * NOTE: 1.0 bundles (no submission_files) → check is skipped entirely.
  * 1.1 bundles with at least one matching file can reach overall 'pass'.
  */
-import { sha256Hex } from '@provenance/log-core';
-import type { HashedEnvelope } from '@provenance/log-core';
+import { IPYNB_SOURCE_V1, ipynbSourceViewOf, sha256Hex } from '@provenance/log-core';
+import type { DocView, HashedEnvelope, NotebookViewProblem } from '@provenance/log-core';
 import { buildObservedDag } from '../git/observed-dag.js';
 import { contributorOf } from '../identity/resolve-contributors.js';
 import { compareContributors, type SessionContributor } from '../identity/types.js';
@@ -174,6 +194,124 @@ function recordedObservations(bundle: Bundle): Map<string, Observation[]> {
     }
   }
   return out;
+}
+
+/**
+ * How a path was recorded, when it was recorded as a text VIEW rather than its
+ * bytes (see NOTEBOOK VIEWS in the module docstring). Paths recorded only as
+ * bytes are absent from the map — every path of every non-notebook recorder.
+ *
+ * - `view`: every `doc.open` for the path declared the same, supported view.
+ * - `unsupported`: they agree on a view this analyzer cannot compute.
+ * - `conflict`: some opens declared a view and others did not, or they declared
+ *   different views, so there is no single recorded representation.
+ */
+type RecordedView =
+  | { kind: 'view'; view: DocView }
+  | { kind: 'unsupported'; view: string }
+  | { kind: 'conflict' };
+
+/** Every view a `doc.open` may declare that this analyzer can compute. */
+const SUPPORTED_VIEWS: ReadonlySet<string> = new Set<DocView>([IPYNB_SOURCE_V1]);
+
+/** The bytes marker in {@link recordedViews}'s per-path tag set. */
+const AS_BYTES = '';
+
+function recordedViews(bundle: Bundle): Map<string, RecordedView> {
+  const aliases = resolveAliasesForBundle(bundle);
+  const tags = new Map<string, Set<string>>();
+  for (const session of bundle.sessions) {
+    for (const event of session.events as readonly HashedEnvelope[]) {
+      if (event.kind !== 'doc.open') continue;
+      const d = event.data as { path?: unknown; view?: unknown };
+      if (typeof d.path !== 'string') continue;
+      const key = aliases.get(d.path) ?? d.path;
+      // A present but non-string `view` is not a view anyone can compute; keep
+      // it distinct from both "bytes" and every real view id.
+      const tag =
+        d.view === undefined ? AS_BYTES : typeof d.view === 'string' ? d.view : '\u0000invalid';
+      let set = tags.get(key);
+      if (set === undefined) {
+        set = new Set();
+        tags.set(key, set);
+      }
+      set.add(tag);
+    }
+  }
+  const out = new Map<string, RecordedView>();
+  for (const [path, set] of tags) {
+    if (set.size > 1) {
+      out.set(path, { kind: 'conflict' });
+      continue;
+    }
+    const [tag] = [...set] as [string];
+    if (tag === AS_BYTES) continue;
+    out.set(
+      path,
+      SUPPORTED_VIEWS.has(tag)
+        ? { kind: 'view', view: tag as DocView }
+        : { kind: 'unsupported', view: tag },
+    );
+  }
+  return out;
+}
+
+const VIEW_PROBLEM_TEXT: Record<NotebookViewProblem, string> = {
+  not_a_notebook: 'it is not valid nbformat JSON',
+  missing_cell_id: 'a cell has no id (nbformat 4.5 or later is required)',
+  duplicate_cell_id: 'two cells share an id',
+};
+
+/**
+ * The sha256 of the submitted file's recorded view, or why it is not knowable.
+ * Bytes win; the persisted view sha stands in only once they are stripped.
+ */
+function submittedViewSha(
+  path: string,
+  bytes: Uint8Array | undefined,
+  recorded: RecordedView,
+  submittedViewShas: SubmittedShas | undefined,
+): { ok: true; sha: string; view: DocView } | { ok: false; detail: string } {
+  if (recorded.kind === 'conflict') {
+    return {
+      ok: false,
+      detail:
+        'This file was opened both as a text view and as raw bytes (or under different views), ' +
+        'so there is no single recorded representation to compare the submission against.',
+    };
+  }
+  if (recorded.kind === 'unsupported') {
+    return {
+      ok: false,
+      detail: `This file was recorded as the "${recorded.view}" view, which this analyzer cannot compute.`,
+    };
+  }
+  if (bytes !== undefined) {
+    const projected = ipynbSourceViewOf(bytes);
+    if (projected.ok) return { ok: true, sha: projected.value.sha256, view: recorded.view };
+    return {
+      ok: false,
+      detail:
+        `The submitted notebook has no ${recorded.view} text view (${VIEW_PROBLEM_TEXT[projected.error]}), ` +
+        'so it cannot be compared with the recording. Not reported as a mismatch.',
+    };
+  }
+  const persisted = persistedSubmittedSha(path, submittedViewShas);
+  if (persisted !== undefined) return { ok: true, sha: persisted, view: recorded.view };
+  return {
+    ok: false,
+    detail:
+      `Submitted bytes were not retained and no ${recorded.view} view sha256 was recorded for ` +
+      'them at ingest, so the submitted notebook cannot be compared with the recording.',
+  };
+}
+
+/** Appended to every verdict reached by comparing a notebook view. */
+function viewNote(view: DocView): string {
+  return (
+    ` (Compared as the notebook's ${view} text view, its cell sources, rather than the file's ` +
+    'bytes, which change whenever a cell runs.)'
+  );
 }
 
 /**
@@ -280,6 +418,28 @@ export function computeSubmittedShas(bundle: Bundle): Record<string, string> {
   return out;
 }
 
+/**
+ * Record the VIEW sha of each submitted file that was recorded as a view, for
+ * re-runs after the source is stripped. The companion of
+ * {@link computeSubmittedShas}: call it at ingest on the bundle WITH its source,
+ * persist the result, and pass it back as `submittedViewShas`.
+ *
+ * Only paths recorded under a supported view whose bytes are present AND have
+ * that view are included. A notebook with no view is left out, so a re-run reads
+ * it `unknown`, as ingest did.
+ */
+export function computeSubmittedViewShas(bundle: Bundle): Record<string, string> {
+  const views = recordedViews(bundle);
+  const out: Record<string, string> = {};
+  for (const [path, f] of bundle.submissionFiles) {
+    const recorded = views.get(path);
+    if (recorded === undefined || f.bytes === undefined) continue;
+    const sha = submittedViewSha(path, f.bytes, recorded, undefined);
+    if (sha.ok) out[path] = sha.sha;
+  }
+  return out;
+}
+
 /** Options for {@link submittedFileVerdicts} / {@link verifySubmittedCode}. */
 export type SubmittedCodeOptions = {
   chainIntact: boolean;
@@ -296,6 +456,13 @@ export type SubmittedCodeOptions = {
    * had been persisted for it.
    */
   submittedShas?: SubmittedShas;
+  /**
+   * Previously persisted {@link computeSubmittedViewShas} output. For a path
+   * recorded as a notebook view whose bytes are absent, the persisted view sha
+   * stands in for them in the comparison against the recording. Without it that
+   * path is `unknown`. Malformed values are ignored, as for `submittedShas`.
+   */
+  submittedViewShas?: SubmittedShas;
 };
 
 const SHA256_HEX = /^[0-9a-f]{64}$/;
@@ -330,6 +497,7 @@ export function submittedFileVerdicts(
   const recorded = lastRecordedHashes(bundle);
   const observations = recordedObservations(bundle);
   const ordering = orderingFor(bundle);
+  const views = recordedViews(bundle);
   const verdicts: SubmittedFileVerdict[] = [];
 
   for (const [path, f] of bundle.submissionFiles) {
@@ -461,11 +629,32 @@ export function submittedFileVerdicts(
       });
       continue;
     }
+    // NOTEBOOK VIEW (see the module docstring): compare the view sha of what was
+    // submitted. The seal's hash is never compared, so the provisional handling
+    // below does not apply to a view path.
+    const recordedView = views.get(path);
+    let viewSha: { sha: string; view: DocView } | null = null;
+    if (recordedView !== undefined) {
+      const resolved = submittedViewSha(path, f.bytes, recordedView, opts.submittedViewShas);
+      if (!resolved.ok) {
+        verdicts.push({
+          path,
+          status: 'present',
+          verdict: 'unknown',
+          submittedSha: null,
+          recordedSha: null,
+          detail: resolved.detail,
+          supportingSeqs: [],
+        });
+        continue;
+      }
+      viewSha = resolved;
+    }
     // PROVISIONAL seal, submitted state unknowable: the bytes were stripped and
     // no persisted sha was supplied. Comparing the seal's earlier hash against
     // the recording would accuse the student of their own last save, so all
     // that can honestly be said is that we cannot tell.
-    if (f.provisional === true && actual === undefined) {
+    if (viewSha === null && f.provisional === true && actual === undefined) {
       verdicts.push({
         path,
         status: 'present',
@@ -479,16 +668,23 @@ export function submittedFileVerdicts(
       });
       continue;
     }
-    // From here on the comparison is against the ACTUAL submitted sha whenever a
-    // provisional seal disagreed with it, and the seal's hash otherwise.
-    const submittedSha = staleProvisional ?? f.sha256;
-    const note = staleProvisional !== null ? ` ${provisionalNote(f.sha256, staleProvisional)}` : '';
+    // From here on the comparison is against the notebook view's sha for a view
+    // path, else the ACTUAL submitted sha whenever a provisional seal disagreed
+    // with it, and the seal's hash otherwise.
+    const submittedSha = viewSha?.sha ?? staleProvisional ?? f.sha256;
+    const note =
+      viewSha !== null
+        ? viewNote(viewSha.view)
+        : staleProvisional !== null
+          ? ` ${provisionalNote(f.sha256, staleProvisional)}`
+          : '';
     // PROVISIONAL seal, bytes that match NOTHING: they disagree with the seal and
     // with every state the recorder ever observed for this file, so nothing in
     // the bundle attests them. That is the tamper sub-check's verdict at full
     // strength, and it runs where that sub-check ran — before the chain gate and
     // the concurrent-states nuance below, neither of which may soften it.
     if (
+      viewSha === null &&
       staleProvisional !== null &&
       !(observations.get(path) ?? []).some((o) => o.sha === staleProvisional)
     ) {

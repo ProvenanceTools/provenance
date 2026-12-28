@@ -64,9 +64,14 @@ function computeOverall(checks: ValidationCheck[]): 'pass' | 'warn' | 'fail' {
  * at ingest, so the re-run reproduces the ingest verdict (a tampered bundle
  * included). Without it, a file under a PROVISIONAL seal is `unknown`, never
  * `mismatch`. See `verify-submitted-code.ts`.
+ *
+ * `submittedViewShas` is the `computeSubmittedViewShas(bundle)` record, the
+ * same idea for files recorded as a notebook text view: without it, such a file
+ * on a source-stripped bundle is `unknown`, never `mismatch`.
  */
 export type ValidationOptions = SessionBindingOptions & {
   submittedShas?: SubmittedShas;
+  submittedViewShas?: SubmittedShas;
 };
 
 export async function runValidation(
@@ -84,6 +89,9 @@ export async function runValidation(
   const check8 = verifySubmittedCode(bundle, {
     chainIntact: check3.status === 'pass',
     ...(options.submittedShas !== undefined ? { submittedShas: options.submittedShas } : {}),
+    ...(options.submittedViewShas !== undefined
+      ? { submittedViewShas: options.submittedViewShas }
+      : {}),
   });
 
   const checks: ValidationCheck[] = [
