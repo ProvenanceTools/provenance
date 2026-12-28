@@ -36,6 +36,7 @@
 
 import * as fs from 'node:fs';
 import * as path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { hexToBytes } from '@noble/hashes/utils.js';
 import {
   parseCourseCert,
@@ -299,7 +300,12 @@ async function main(): Promise<void> {
 }
 
 // Only run when invoked directly (not when imported by generate-course-keypair.ts).
-if (import.meta.url === `file://${process.argv[1]}`) {
+// Compare paths, not URL strings: on Windows import.meta.url is file:///C:/…
+// while argv[1] is C:\…, so a string match never succeeds and main() never runs.
+if (
+  process.argv[1] !== undefined &&
+  path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url))
+) {
   main().catch((e: unknown) => {
     console.error('[mint-course-cert] Fatal error:', e);
     process.exit(1);
