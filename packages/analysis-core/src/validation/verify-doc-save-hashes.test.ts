@@ -691,4 +691,128 @@ describe('verifyDocSaveHashes', () => {
     expect(check.detail).toMatch(/could not be reconstructed/i);
     expect(check.detail).toMatch(/before the save was logged/i);
   });
+
+  // -------------------------------------------------------------------------
+  // fs.external_change: replayed from new_content, unless it is the recorder's own save
+  // -------------------------------------------------------------------------
+
+  /** An outside change of LATE to `content`. `hash` defaults to its true sha256. */
+  const changedOnDisk = (content: string, hash = sha256Hex(content)): EventSpec => ({
+    kind: 'fs.external_change',
+    data: {
+      path: LATE,
+      operation: 'modify',
+      old_hash: '0'.repeat(64),
+      new_hash: hash,
+      diff_size: content.length,
+      new_content: content,
+      new_content_size: content.length,
+    },
+  });
+
+  const openWith = (content: string): EventSpec => ({
+    kind: 'doc.open',
+    data: { path: LATE, sha256: sha256Hex(content), line_count: 1, content },
+  });
+
+  it('checks the saves after an outside change, replaying from its new_content', async () => {
+    // A tab that took the disk version (JupyterLab's Revert, VS Code's reload), then typing.
+    const check = await checkEvents([
+      openEmpty(),
+      ...typeRun(2),
+      changedOnDisk('disk'),
+      typeAt(4, '!'),
+      saveOf('disk!'),
+    ]);
+    expect(check.status).toBe('pass');
+    expect(check.detail).toBeUndefined();
+  });
+
+  it('fails a tampered save once an outside change has been checked through', async () => {
+    const check = await checkEvents([
+      openEmpty(),
+      changedOnDisk('disk'),
+      saveOf('disk'),
+      typeAt(4, '!'),
+      saveOf('tampered'),
+    ]);
+    expect(check.status).toBe('fail');
+    expect(check.detail).toMatch(/does not match/i);
+  });
+
+  it("accepts the editor's own version written over the outside change", async () => {
+    // An open buffer with unsaved edits is not reloaded; its save overwrites the disk.
+    const check = await checkEvents([
+      openEmpty(),
+      ...typeRun(2),
+      changedOnDisk('disk'),
+      typeAt(2, 'b'),
+      saveOf('aab'),
+      typeAt(3, 'c'),
+      saveOf('aabc'),
+    ]);
+    expect(check.status).toBe('pass');
+    expect(check.detail).toBeUndefined();
+  });
+
+  it('checks the save after a re-anchoring doc.open (JupyterLab Overwrite)', async () => {
+    const check = await checkEvents([
+      openEmpty(),
+      ...typeRun(2),
+      changedOnDisk('disk'),
+      openWith('aa'),
+      saveOf('aa'),
+    ]);
+    expect(check.status).toBe('pass');
+    expect(check.detail).toBeUndefined();
+  });
+
+  it('reports, never fails, a first save that matches neither version', async () => {
+    const check = await checkEvents([openEmpty(), changedOnDisk('disk'), saveOf('neither')]);
+    expect(check.status).toBe('pass');
+    expect(check.detail).toMatch(/1 save\(s\) could not be reconstructed/);
+  });
+
+  it("skips an older recorder's report of its own save instead of reseeding from it", async () => {
+    // D1b: the watcher read the file after the student typed on, so new_content is
+    // the last save, behind the buffer. Reseeding from it would lose the "b".
+    const check = await checkEvents([
+      openEmpty(),
+      typeAt(0, 'a'),
+      saveOf('a'),
+      typeAt(1, 'b'),
+      changedOnDisk('a'),
+      typeAt(2, 'c'),
+      saveOf('abc'),
+    ]);
+    expect(check.status).toBe('pass');
+    expect(check.detail).toBeUndefined();
+  });
+
+  it('does not reseed from new_content that does not match new_hash', async () => {
+    const check = await checkEvents([
+      openEmpty(),
+      changedOnDisk('disk', 'f'.repeat(64)),
+      saveOf('disk'),
+    ]);
+    expect(check.status).toBe('pass');
+    expect(check.detail).toMatch(/1 save\(s\) could not be reconstructed/);
+  });
+
+  it('counts the save after an outside change with no content as not checked', async () => {
+    // Previously this save was skipped without being counted anywhere.
+    const noContent: EventSpec = {
+      kind: 'fs.external_change',
+      data: {
+        path: LATE,
+        operation: 'modify',
+        old_hash: '0'.repeat(64),
+        new_hash: 'e'.repeat(64),
+        diff_size: 1,
+      },
+    };
+    const check = await checkEvents([openEmpty(), noContent, saveOf('x')]);
+    expect(check.status).toBe('pass');
+    expect(check.detail).toMatch(/1 save\(s\) could not be reconstructed/);
+  });
 });
