@@ -18,7 +18,8 @@
     "mint:course-cert": "node --experimental-strip-types tools/mint-course-cert.ts",
     "mint:institution-cert": "node --experimental-strip-types tools/mint-institution-cert.ts",
     "sign:manifest": "node --experimental-strip-types tools/sign-manifest.ts",
-    "compose:manifest": "node scripts/compose-manifest.mjs"
+    "compose:manifest": "node scripts/compose-manifest.mjs",
+    "check:syntax": "node --experimental-strip-types tools/syntax-check.ts"
   },
   "devDependencies": {
     "eslint": "^9.0.0",
