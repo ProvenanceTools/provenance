@@ -1,0 +1,53 @@
+#!/bin/sh
+# pre-push: parse every TS/JS file each pushed commit changes, and refuse the push
+# on a syntax error (tools/syntax-check.ts). Fork PRs get no CI, so this is the
+# only thing between a broken file and an open pull request.
+#
+# Enable once per clone:   git config core.hooksPath .githooks
+# Skip for one push:       git push --no-verify
+#
+# git feeds one line per ref being pushed on stdin:
+#   <local ref> <local sha> <remote ref> <remote sha>
+
+zero=0000000000000000000000000000000000000000
+shas=
+while read -r local_ref local_sha remote_ref remote_sha; do
+  # A deleted ref (local sha all zeros) has nothing to check.
+  case "$local_sha" in
+    "$zero" | 00000000*) continue ;;
+  esac
+  shas="$shas $local_sha"
+done
+
+[ -z "$shas" ] && exit 0
+
+if ! command -v node >/dev/null 2>&1; then
+  echo "pre-push: node not found; skipping the syntax check." >&2
+  exit 0
+fi
+
+root=$(git rev-parse --show-toplevel) || exit 0
+# Before `npm ci`, the checker can't load TypeScript, and Node's crash would look
+# like exit 1 ("syntax errors"). Don't block a fresh clone's pushes over that.
+if [ ! -d "$root/node_modules/typescript" ]; then
+  echo "pre-push: TypeScript isn't installed (run npm ci); skipping the syntax check." >&2
+  exit 0
+fi
+# shellcheck disable=SC2086  # $shas is a space-separated list on purpose
+node --experimental-strip-types --no-warnings "$root/tools/syntax-check.ts" $shas
+status=$?
+
+case $status in
+  0) exit 0 ;;
+  1)
+    echo "" >&2
+    echo "pre-push: syntax errors above; push refused. Fix them, or push with --no-verify." >&2
+    exit 1
+    ;;
+  *)
+    # Bad usage or a git failure (e.g. no origin/main to compare against):
+    # say so, but don't block a push over the checker itself.
+    echo "pre-push: the syntax check could not run (exit $status); pushing anyway." >&2
+    exit 0
+    ;;
+esac
