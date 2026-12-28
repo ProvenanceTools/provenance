@@ -46,9 +46,25 @@
  *    subsequent saves up to the next recoverable point as 'indeterminate' and
  *    emit a pass with an explanation.
  *  - After applying each delta we SHA-256 the resulting string and compare to
- *    doc.save.sha256. Mismatch is a failure UNLESS a fs.external_change event
- *    for the same file appears between the previous save and this one (the
- *    recorder already accounted for the divergence).
+ *    doc.save.sha256. A mismatch is a failure.
+ *  - An `fs.external_change` is handled as `reconstructFile` handles it:
+ *      - One the index classifies as the recorder reporting the student's own
+ *        save (the D1 rules in `src/index/reconstruct-file.ts`) is skipped
+ *        entirely: no reseed, no taint. Older recorders log those with a
+ *        `new_content` read before the student's latest keystroke, so
+ *        reseeding from it would fail an honest save. Both replays read the
+ *        verdict from `buildIndex`, so they cannot drift apart.
+ *      - One with `new_content` whose sha256 is its `new_hash` reseeds the
+ *        replay, so the saves after it are checked rather than skipped.
+ *        The editor may not have taken that disk version, though: an open
+ *        buffer with unsaved edits is not reloaded, and its next save
+ *        overwrites the disk. So the next save passes if it matches either the
+ *        disk version or the editor's own version (both replayed forward). If
+ *        it matches neither, it is reported as not checked, never as a
+ *        mismatch, and the file stays unchecked until the next anchor.
+ *      - Any other one (a delete, no `new_content`, or a hash that does not
+ *        match its content) leaves the file unchecked until the next anchor,
+ *        and the save that follows is counted as not checked.
  *  - A save whose sha256 is not the current state but IS one of the file's
  *    recent states is an autosave observed late, and passes. The recorder
  *    hashes a save from an asynchronous disk read, so a keystroke landing
@@ -79,6 +95,7 @@ import { sha256Hex } from '@provenance/log-core';
 import type { DocChangeDelta, Range } from '@provenance/log-core';
 import type { HashedEnvelope } from '@provenance/log-core';
 import type { Bundle } from '../loader/types.js';
+import { buildIndex } from '../index/build-index.js';
 import type { ValidationCheck } from './check-types.js';
 
 // ---------------------------------------------------------------------------
@@ -150,11 +167,7 @@ function offsetAt(content: string, lineStarts: number[], line: number, character
 // Per-file state during a session scan
 // ---------------------------------------------------------------------------
 
-type FileState = {
-  content: string;
-  /** Incrementally-maintained line-start index for `content`. Invariant:
-   *  `lineStarts[0] === 0` and stays consistent with `content`. */
-  lineStarts: number[];
+type FileState = Replay & {
   /** True if a large paste (over the inline cap, no inline content) was seen since the
    *  last verified save. Content reconstruction is unreliable past this point. */
   indeterminate: boolean;
@@ -165,8 +178,18 @@ type FileState = {
    * that reason from the other indeterminate reasons when phrasing the verdict.
    */
   baselineUnobserved: boolean;
-  /** True if a fs.external_change was seen since the last save. */
+  /**
+   * True if an fs.external_change that could not be replayed (a delete, no
+   * `new_content`, or a hash mismatch) was seen since the last save.
+   */
   externalChangeSinceSave: boolean;
+  /**
+   * After an fs.external_change reseeded `content` from disk: the editor's own
+   * version, replayed forward alongside it, until the next save shows which one
+   * the editor held. `undefined` when no reseed is pending; `null` when one is
+   * pending but the editor's version was not known (the file was unchecked).
+   */
+  editorVersion?: Replay | null | undefined;
   /**
    * The file's most recent content states, oldest first, current last; at most
    * `RECENT_STATE_WINDOW` entries. `null` while there is no replay lineage the
@@ -219,14 +242,20 @@ function isRecentState(state: FileState, hash: string): boolean {
   return false;
 }
 
+/**
+ * A replayed text and its line index: the file state, or the editor's version beside it.
+ * Invariant: `lineStarts[0] === 0` and stays consistent with `content`.
+ */
+type Replay = { content: string; lineStarts: number[] };
+
 /** Splice `[start, end)` → `replacement` in `state`, maintaining the line index. */
-function spliceFileState(state: FileState, start: number, end: number, replacement: string): void {
+function spliceFileState(state: Replay, start: number, end: number, replacement: string): void {
   state.content = state.content.slice(0, start) + replacement + state.content.slice(end);
   updateLineStarts(state.lineStarts, start, end, replacement);
 }
 
 /** Apply a single DocChangeDelta to `state`. */
-function applyDelta(state: FileState, delta: DocChangeDelta): void {
+function applyDelta(state: Replay, delta: DocChangeDelta): void {
   const start = offsetAt(
     state.content,
     state.lineStarts,
@@ -243,7 +272,7 @@ function applyDelta(state: FileState, delta: DocChangeDelta): void {
 }
 
 /** Apply a paste to `state` given a target Range and text. */
-function applyPaste(state: FileState, range: Range, text: string): void {
+function applyPaste(state: Replay, range: Range, text: string): void {
   const start = offsetAt(state.content, state.lineStarts, range.start.line, range.start.character);
   const end = offsetAt(state.content, state.lineStarts, range.end.line, range.end.character);
   spliceFileState(state, start, end, text);
@@ -312,6 +341,7 @@ function checkSession(
   sessionId: string,
   events: readonly HashedEnvelope[],
   sharedPaths: ReadonlySet<string>,
+  suppressed: ReadonlySet<string>,
 ): { failures: SaveFailure[]; indeterminates: SaveFailure[]; lateObservedSaves: number } {
   const fileStates = new Map<string, FileState>();
 
@@ -359,6 +389,9 @@ function checkSession(
           state.content = data.content;
           state.lineStarts = computeLineStarts(data.content);
           state.indeterminate = false;
+          // Ground truth from disk: it settles any outside change before it.
+          state.externalChangeSinceSave = false;
+          state.editorVersion = undefined;
           // The recorder seeds its ring from the content at open, and keeps the
           // ring it already had if the file was opened before.
           state.recent ??= [];
@@ -366,6 +399,7 @@ function checkSession(
         } else {
           state.indeterminate = true;
           state.recent = null;
+          state.editorVersion = undefined;
         }
         break;
       }
@@ -377,6 +411,7 @@ function checkSession(
           // Apply each delta in order.
           for (const delta of data.deltas) {
             applyDelta(state, delta);
+            if (state.editorVersion) applyDelta(state.editorVersion, delta);
           }
           // One state per change event, not per delta: the states between the
           // deltas of one event were never buffer content.
@@ -399,23 +434,60 @@ function checkSession(
         if (data.content !== undefined) {
           // Inline paste — apply it.
           applyPaste(state, data.range, data.content);
+          if (state.editorVersion) applyPaste(state.editorVersion, data.range, data.content);
           recordState(state);
         } else {
           // Large paste: content not available inline. Reconstruction is no
           // longer possible until the next verified anchor.
           state.indeterminate = true;
           state.recent = null;
+          state.editorVersion = undefined;
         }
         break;
       }
 
       case 'fs.external_change': {
-        const data = event.data as { path: string };
+        // The recorder reporting the student's own save (D1): not a change at all.
+        if (suppressed.has(`${sessionId}:${event.seq}`)) break;
+
+        const data = event.data as {
+          path: string;
+          operation?: string;
+          new_hash?: string;
+          new_content?: string;
+        };
         const state = getOrCreate(data.path);
+        const newContent = data.new_content;
+        const replayable =
+          (data.operation ?? 'modify') !== 'delete' &&
+          typeof newContent === 'string' &&
+          sha256Hex(newContent) === data.new_hash;
+
+        if (replayable) {
+          // Keep the editor's own version beside the disk version until the next
+          // save shows which one the editor held. A second change before that
+          // save keeps the first one's editor version: the editor has not moved.
+          if (state.editorVersion === undefined) {
+            state.editorVersion = state.indeterminate
+              ? null
+              : { content: state.content, lineStarts: state.lineStarts };
+          }
+          state.content = newContent;
+          state.lineStarts = computeLineStarts(newContent);
+          state.indeterminate = false;
+          state.baselineUnobserved = false;
+          state.externalChangeSinceSave = false;
+          // The recorder resets its model to the disk content, keeping its ring.
+          state.recent ??= [];
+          recordState(state);
+          break;
+        }
+
+        // Nothing to replay from: unchecked until the next anchor.
         state.externalChangeSinceSave = true;
-        // The recorder knows about this change; reconstruction is invalidated.
         state.indeterminate = true;
         state.recent = null;
+        state.editorVersion = undefined;
         break;
       }
 
@@ -423,32 +495,27 @@ function checkSession(
         const data = event.data as { path: string; sha256: string };
         const state = getOrCreate(data.path);
 
-        if (state.externalChangeSinceSave) {
-          // fs.external_change was seen — the mismatch is accounted for. Reset
-          // the external-change flag and clear indeterminate if the hash now
-          // anchors us.
-          state.externalChangeSinceSave = false;
-          state.content = ''; // We don't know the new content, but mark as fresh anchor
-          state.lineStarts = [0];
-          // We can't reconstruct from here either without knowing content.
-          state.indeterminate = true;
-          break;
-        }
-
         if (state.indeterminate) {
+          const afterExternalChange = state.externalChangeSinceSave;
+          state.externalChangeSinceSave = false;
           indeterminates.push({
             sessionId,
             seq: event.seq,
             path: data.path,
             reason: 'indeterminate',
-            detail: state.baselineUnobserved
-              ? `Save at seq ${event.seq} (${data.path}): not checked — this session never ` +
-                `observed the file's starting content, and another session in this bundle also ` +
-                `worked on it, so there is no baseline to reconstruct from. Relying on doc.save ` +
-                `sha256 alone.`
-              : `Save at seq ${event.seq} (${data.path}): reconstruction not possible — ` +
-                `file was opened with unknown content or contained a large paste (over the recorder's inline cap, 64 KB in v1.1.2+). ` +
-                `Relying on doc.save sha256 alone.`,
+            detail: afterExternalChange
+              ? `Save at seq ${event.seq} (${data.path}): not checked — the file changed outside ` +
+                `the editor before it, and the change carries no content to replay from (a ` +
+                `delete, a file over the recorder's inline cap, or an older recorder). Relying ` +
+                `on doc.save sha256 alone.`
+              : state.baselineUnobserved
+                ? `Save at seq ${event.seq} (${data.path}): not checked — this session never ` +
+                  `observed the file's starting content, and another session in this bundle also ` +
+                  `worked on it, so there is no baseline to reconstruct from. Relying on doc.save ` +
+                  `sha256 alone.`
+                : `Save at seq ${event.seq} (${data.path}): reconstruction not possible — ` +
+                  `file was opened with unknown content or contained a large paste (over the recorder's inline cap, 64 KB in v1.1.2+). ` +
+                  `Relying on doc.save sha256 alone.`,
           });
           // Can't recover content from sha256 — stay indeterminate.
           break;
@@ -456,6 +523,37 @@ function checkSession(
 
         // Reconstruction is possible — compare hashes.
         const computedHash = sha256Hex(state.content);
+        const editorVersion = state.editorVersion;
+        state.editorVersion = undefined;
+        if (editorVersion !== undefined && computedHash !== data.sha256) {
+          // The first save after a replayed outside change. The editor may have
+          // kept its own version (an open buffer with unsaved edits is not
+          // reloaded) and now written it over the disk.
+          if (editorVersion !== null && sha256Hex(editorVersion.content) === data.sha256) {
+            state.content = editorVersion.content;
+            state.lineStarts = editorVersion.lineStarts;
+            state.recent = [];
+            recordState(state);
+            break;
+          }
+          if (!isRecentState(state, data.sha256)) {
+            // Neither version accounts for it. Without knowing which one the
+            // editor held this is not evidence of anything: report it unchecked.
+            indeterminates.push({
+              sessionId,
+              seq: event.seq,
+              path: data.path,
+              reason: 'indeterminate',
+              detail:
+                `Save at seq ${event.seq} (${data.path}): not checked — the file changed ` +
+                `outside the editor before it, and the save matches neither the changed file ` +
+                `nor the editor's own version. Relying on doc.save sha256 alone.`,
+            });
+            state.indeterminate = true;
+            state.recent = null;
+            break;
+          }
+        }
         if (computedHash !== data.sha256 && isRecentState(state, data.sha256)) {
           // Autosave observed late: the disk snapshot predates keystrokes
           // already applied. Keep the live replay; it is ahead and authoritative.
@@ -487,17 +585,37 @@ function checkSession(
 // Exported check
 // ---------------------------------------------------------------------------
 
+/**
+ * The `fs.external_change` events the index classifies as the recorder reporting
+ * the student's own save (D1, D1b, D1c), keyed `${sessionId}:${seq}`. Read from
+ * `buildIndex`, the one place the rules are evaluated, so this check and
+ * `reconstructFile` always agree.
+ */
+function selfInflictedExternalChanges(bundle: Bundle): ReadonlySet<string> {
+  const keys = new Set<string>();
+  const any = bundle.sessions.some((s) => s.events.some((e) => e.kind === 'fs.external_change'));
+  if (!any) return keys;
+  const index = buildIndex(bundle);
+  for (const globalIdx of index.selfInflictedExternalChanges ?? []) {
+    const e = index.ordered[globalIdx];
+    if (e !== undefined) keys.add(`${e.sessionId}:${e.seq}`);
+  }
+  return keys;
+}
+
 export function verifyDocSaveHashes(bundle: Bundle): ValidationCheck {
   const allFailures: SaveFailure[] = [];
   const allIndeterminates: SaveFailure[] = [];
   let allLateObservedSaves = 0;
   const sharedPaths = pathsSeenByMultipleSessions(bundle);
+  const suppressed = selfInflictedExternalChanges(bundle);
 
   for (const session of bundle.sessions) {
     const { failures, indeterminates, lateObservedSaves } = checkSession(
       session.sessionId,
       session.events,
       sharedPaths,
+      suppressed,
     );
     allFailures.push(...failures);
     allIndeterminates.push(...indeterminates);
