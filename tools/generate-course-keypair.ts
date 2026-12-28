@@ -56,6 +56,7 @@
 import * as crypto from 'node:crypto';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { ok, err } from '@provenance/log-core';
 import type { Result } from '@provenance/log-core';
 import { mintCourseCert, DEFAULT_ROOT_KEYPAIR_PATH } from './mint-course-cert.ts';
@@ -221,8 +222,14 @@ async function main(): Promise<void> {
 
   // Refuse to write inside the repo. Anyone running this script should be writing
   // to a USB drive or another secured volume — never into the source tree.
-  const repoRoot = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
-  if (outPath.startsWith(repoRoot + path.sep) || outPath === repoRoot) {
+  // fileURLToPath, not URL.pathname: on Windows the pathname is /C:/…, which
+  // resolves to C:\C:\… and made this guard match nothing. path.relative is
+  // case-insensitive on Windows, so c:\… vs C:\… can't slip past it either.
+  const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+  const fromRoot = path.relative(repoRoot, outPath);
+  const outsideRepo =
+    fromRoot === '..' || fromRoot.startsWith('..' + path.sep) || path.isAbsolute(fromRoot);
+  if (!outsideRepo) {
     die(
       `Refusing to write the private key inside the repo (${outPath}).\n` +
         'Choose a path on a secured/removable volume.',
@@ -311,7 +318,12 @@ async function main(): Promise<void> {
 }
 
 // Only run when invoked directly (not when imported by tests).
-if (import.meta.url === `file://${process.argv[1]}`) {
+// Compare paths, not URL strings: on Windows import.meta.url is file:///C:/…
+// while argv[1] is C:\…, so a string match never succeeds and main() never runs.
+if (
+  process.argv[1] !== undefined &&
+  path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url))
+) {
   main().catch((e: unknown) => {
     console.error('[generate-course-keypair] Fatal error:', e);
     process.exit(1);
