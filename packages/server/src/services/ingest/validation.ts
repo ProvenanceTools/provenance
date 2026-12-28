@@ -33,6 +33,10 @@
  *   passes back what ingest stored. When it is NOT given, the upsert keeps any
  *   shas already stored on the row (the CASE below) — a validation rewrite can
  *   never drop them, even one racing a writer that just recorded them.
+ *
+ *   `options.submittedViewShas` (notebook view shas) travels with them: stored
+ *   beside them when `submittedShas` is given, and kept with them by the same
+ *   CASE when it is not.
  */
 
 import { runValidation } from '@provenance/analysis-core/validation/run-validation.js';
@@ -42,7 +46,10 @@ import type { ValidationReport } from '@provenance/analysis-core/validation/chec
 import { validation_results, submissions } from '../../db/schema.js';
 import { eq, sql } from 'drizzle-orm';
 import type { DrizzleDb } from '../../db/client.js';
-import { computeSubmittedShas } from '@provenance/analysis-core/validation/verify-submitted-code.js';
+import {
+  computeSubmittedShas,
+  computeSubmittedViewShas,
+} from '@provenance/analysis-core/validation/verify-submitted-code.js';
 import { configuredValidationOptions } from '../../config/root-key.js';
 import { attachSubmittedShas } from './submitted-shas.js';
 
@@ -58,7 +65,11 @@ const EXPECTED_CHECK_COUNT = 8;
  * bundle it records `{}`, which is the truth about what was ingested.
  */
 export function ingestValidationOptions(bundle: Bundle): ValidationOptions {
-  return { ...configuredValidationOptions(), submittedShas: computeSubmittedShas(bundle) };
+  return {
+    ...configuredValidationOptions(),
+    submittedShas: computeSubmittedShas(bundle),
+    submittedViewShas: computeSubmittedViewShas(bundle),
+  };
 }
 
 /**
@@ -95,7 +106,7 @@ export async function runAndStoreValidation(
   const [c1, c2, c3, c4, c5, c6, c7, c8] = report.checks;
   const detail =
     options.submittedShas !== undefined
-      ? attachSubmittedShas(report.checks, options.submittedShas)
+      ? attachSubmittedShas(report.checks, options.submittedShas, options.submittedViewShas)
       : report.checks;
 
   await db
@@ -128,17 +139,24 @@ export async function runAndStoreValidation(
         overall: sql`EXCLUDED.overall`,
         // Keep already-stored shas when this write carries none. Index 7 is
         // check 8 — asserted above for the new value; checked by id for the
-        // old. The field name is a literal (not a bind parameter) because
-        // `jsonb -> $1` is ambiguous between the text and int operators; it
-        // must equal SUBMITTED_SHAS_FIELD, which submitted-shas.test.ts pins.
+        // old. The view shas ride along with them (one record): both stored
+        // fields are merged onto the new entry, and jsonb_strip_nulls drops
+        // the view field when the old row never had one. The field names are
+        // literals (not bind parameters) because `jsonb -> $1` is ambiguous
+        // between the text and int operators; they must equal
+        // SUBMITTED_SHAS_FIELD and SUBMITTED_VIEW_SHAS_FIELD, which
+        // submitted-shas.test.ts pins.
         detail: sql`CASE
           WHEN ${validation_results.detail} -> 7 ->> 'id' = 'submitted_code_match'
             AND ${validation_results.detail} -> 7 -> 'submitted_shas' IS NOT NULL
             AND EXCLUDED.detail -> 7 -> 'submitted_shas' IS NULL
           THEN jsonb_set(
             EXCLUDED.detail,
-            '{7,submitted_shas}',
-            ${validation_results.detail} -> 7 -> 'submitted_shas'
+            '{7}',
+            (EXCLUDED.detail -> 7) || jsonb_strip_nulls(jsonb_build_object(
+              'submitted_shas', ${validation_results.detail} -> 7 -> 'submitted_shas',
+              'submitted_view_shas', ${validation_results.detail} -> 7 -> 'submitted_view_shas'
+            ))
           )
           ELSE EXCLUDED.detail
         END`,

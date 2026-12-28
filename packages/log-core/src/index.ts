@@ -221,6 +221,21 @@ export type {
   FileScopeProblem,
 } from './session-capabilities.js';
 
+// The ipynb-source-v1 notebook text view (DocOpenPayload.view)
+export {
+  IPYNB_SOURCE_V1,
+  ipynbCellHeader,
+  ipynbSourceView,
+  ipynbSourceViewOf,
+  notebookCells,
+} from './notebook-view.js';
+export type {
+  DocView,
+  NotebookCell,
+  NotebookCellType,
+  NotebookViewProblem,
+} from './notebook-view.js';
+
 // Events
 export type {
   EventKindMap,

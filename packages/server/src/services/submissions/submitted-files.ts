@@ -56,17 +56,20 @@ import type { SubmittedFileList, SubmittedFileContent } from '@provenance/shared
  * the recorded hashes mean anything.
  *
  * `submittedShas` is the record ingest persisted from the submitted bytes;
- * absent for rows ingested before it existed.
+ * absent for rows ingested before it existed. `submittedViewShas` is its
+ * notebook-view companion, for files recorded as a notebook text view.
  */
-export type StoredValidationGate = { chainIntact: boolean; submittedShas?: SubmittedShas };
-
-function verdictOptions(gate: StoredValidationGate): {
+export type StoredValidationGate = {
   chainIntact: boolean;
   submittedShas?: SubmittedShas;
-} {
+  submittedViewShas?: SubmittedShas;
+};
+
+function verdictOptions(gate: StoredValidationGate): StoredValidationGate {
   return {
     chainIntact: gate.chainIntact,
     ...(gate.submittedShas !== undefined ? { submittedShas: gate.submittedShas } : {}),
+    ...(gate.submittedViewShas !== undefined ? { submittedViewShas: gate.submittedViewShas } : {}),
   };
 }
 

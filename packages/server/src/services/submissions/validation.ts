@@ -12,7 +12,7 @@
 import { eq } from 'drizzle-orm';
 import { validation_results } from '../../db/schema.js';
 import type { DrizzleDb } from '../../db/client.js';
-import { readSubmittedShas, stripSubmittedShas } from '../ingest/submitted-shas.js';
+import { readSubmittedRecord, stripSubmittedShas } from '../ingest/submitted-shas.js';
 import type { SubmittedShas } from '../ingest/submitted-shas.js';
 
 // ---------------------------------------------------------------------------
@@ -97,7 +97,8 @@ export async function getSubmissionValidation(
  * the shas ingest recorded from the submitted bytes to reproduce the stored
  * check-8 verdict (services/ingest/submitted-shas.ts). Absent for rows ingested
  * before they were recorded; check 8 then says `unknown` wherever the stripped
- * bundle cannot establish what was submitted.
+ * bundle cannot establish what was submitted. The notebook view shas are read
+ * with them, as one record.
  *
  * With no validation row at all, `chainIntact` is `false` — a defensive branch
  * (every ingested submission gets one) that degrades the Source badges to
@@ -106,7 +107,11 @@ export async function getSubmissionValidation(
 export async function getStoredSourceGate(
   db: DrizzleDb,
   submissionId: string,
-): Promise<{ chainIntact: boolean; submittedShas?: SubmittedShas }> {
+): Promise<{
+  chainIntact: boolean;
+  submittedShas?: SubmittedShas;
+  submittedViewShas?: SubmittedShas;
+}> {
   const rows = await db
     .select({ chain: validation_results.check_3_status, detail: validation_results.detail })
     .from(validation_results)
@@ -114,9 +119,8 @@ export async function getStoredSourceGate(
     .limit(1);
 
   const row = rows[0];
-  const submittedShas = row === undefined ? undefined : readSubmittedShas(row.detail);
   return {
     chainIntact: row?.chain === 'pass',
-    ...(submittedShas !== undefined ? { submittedShas } : {}),
+    ...(row === undefined ? {} : readSubmittedRecord(row.detail)),
   };
 }

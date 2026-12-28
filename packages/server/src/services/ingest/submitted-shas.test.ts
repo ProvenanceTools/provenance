@@ -8,9 +8,12 @@ import { describe, it, expect } from 'vitest';
 import type { ValidationCheck } from '@provenance/analysis-core/validation/check-types.js';
 import {
   attachSubmittedShas,
+  readSubmittedRecord,
   readSubmittedShas,
+  readSubmittedViewShas,
   stripSubmittedShas,
   SUBMITTED_SHAS_FIELD,
+  SUBMITTED_VIEW_SHAS_FIELD,
 } from './submitted-shas.js';
 
 const SHA_A = 'a'.repeat(64);
@@ -112,6 +115,91 @@ describe('stripSubmittedShas', () => {
   it('passes through entries without the field and non-object entries', () => {
     const odd: unknown[] = [null, 'x', 3, { id: 'seq_gaps', status: 'pass' }];
     expect(stripSubmittedShas(odd)).toEqual(odd);
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Notebook view shas — the second half of the same record
+// ---------------------------------------------------------------------------
+
+describe('SUBMITTED_VIEW_SHAS_FIELD', () => {
+  it('is the literal the validation upsert hard-codes', () => {
+    // Same reason as SUBMITTED_SHAS_FIELD: the ON CONFLICT clause spells it as
+    // a SQL literal ('submitted_view_shas').
+    expect(SUBMITTED_VIEW_SHAS_FIELD).toBe('submitted_view_shas');
+  });
+});
+
+describe('notebook view shas', () => {
+  const NB = 'hw.ipynb';
+
+  it('attach stores them beside the shas on the check-8 entry only', () => {
+    const input = checks();
+    const out = attachSubmittedShas(input, { 'a.py': SHA_A }, { [NB]: SHA_B });
+    expect(out[2]).toEqual({
+      ...input[2],
+      submitted_shas: { 'a.py': SHA_A },
+      submitted_view_shas: { [NB]: SHA_B },
+    });
+    expect(out[0]).toBe(input[0]);
+  });
+
+  it('attach without view shas writes no view field', () => {
+    expect(attachSubmittedShas(checks(), { 'a.py': SHA_A })[2]).not.toHaveProperty(
+      'submitted_view_shas',
+    );
+  });
+
+  it('round-trips, including an empty record', () => {
+    expect(readSubmittedViewShas(attachSubmittedShas(checks(), {}, { [NB]: SHA_B }))).toEqual({
+      [NB]: SHA_B,
+    });
+    expect(readSubmittedViewShas(attachSubmittedShas(checks(), {}, {}))).toEqual({});
+  });
+
+  it('is undefined when never written', () => {
+    expect(readSubmittedViewShas(attachSubmittedShas(checks(), { 'a.py': SHA_A }))).toBeUndefined();
+  });
+
+  it('is undefined when submitted_shas is absent: the two are one record', () => {
+    const detail = checks().map((c) =>
+      c.id === 'submitted_code_match' ? { ...c, submitted_view_shas: { [NB]: SHA_B } } : c,
+    );
+    expect(readSubmittedViewShas(detail)).toBeUndefined();
+  });
+
+  it('a malformed view record is absent, without poisoning submitted_shas', () => {
+    const detail = checks().map((c) =>
+      c.id === 'submitted_code_match'
+        ? { ...c, submitted_shas: { 'a.py': SHA_A }, submitted_view_shas: { [NB]: 'nope' } }
+        : c,
+    );
+    expect(readSubmittedViewShas(detail)).toBeUndefined();
+    expect(readSubmittedShas(detail)).toEqual({ 'a.py': SHA_A });
+  });
+
+  it('readSubmittedRecord returns both, omitting what is absent', () => {
+    expect(
+      readSubmittedRecord(attachSubmittedShas(checks(), { 'a.py': SHA_A }, { [NB]: SHA_B })),
+    ).toEqual({
+      submittedShas: { 'a.py': SHA_A },
+      submittedViewShas: { [NB]: SHA_B },
+    });
+    expect(readSubmittedRecord(checks())).toEqual({});
+  });
+
+  it('strip removes both fields', () => {
+    const stored = attachSubmittedShas(checks(), { 'a.py': SHA_A }, { [NB]: SHA_B });
+    const out = stripSubmittedShas(stored);
+    expect(out).toEqual(checks());
+    expect(JSON.stringify(out)).not.toContain('submitted_view_shas');
+  });
+
+  it('strip removes a stray view field even without submitted_shas', () => {
+    const detail = checks().map((c) =>
+      c.id === 'submitted_code_match' ? { ...c, submitted_view_shas: { [NB]: SHA_B } } : c,
+    );
+    expect(stripSubmittedShas(detail)).toEqual(checks());
   });
 });
 

@@ -86,7 +86,7 @@ import { resolvePerFlag } from '../heuristics/config.js';
 import { reconstructBundleFromDb } from '../heuristics/reconstruct-bundle.js';
 import { runValidation } from '@provenance/analysis-core/validation/run-validation.js';
 import { runAndStoreValidation } from '../ingest/validation.js';
-import { loadStoredSubmittedShas } from '../ingest/submitted-shas.js';
+import { loadStoredSubmittedRecord } from '../ingest/submitted-shas.js';
 import type { SubmittedShas } from '../ingest/submitted-shas.js';
 import { configuredValidationOptions } from '../../config/root-key.js';
 import { computeAndStoreStats } from '../ingest/stats.js';
@@ -269,6 +269,8 @@ export function translateFlagsToRows(
  *   established them from the submitted bytes themselves — the duplicate
  *   re-upload refresh (services/ingest/refresh-duplicate.ts). Omitted, the
  *   stored shas are read back and re-persisted.
+ * @param options.submittedViewShas - The notebook view shas established with
+ *   `submittedShas`; used only together with it (one record).
  */
 export async function recomputeSubmission(
   db: DrizzleDb,
@@ -277,7 +279,15 @@ export async function recomputeSubmission(
   semesterId: string,
   config: ServerHeuristicConfig,
   configVersion: number,
-  { simulate = false, submittedShas }: { simulate?: boolean; submittedShas?: SubmittedShas } = {},
+  {
+    simulate = false,
+    submittedShas,
+    submittedViewShas,
+  }: {
+    simulate?: boolean;
+    submittedShas?: SubmittedShas;
+    submittedViewShas?: SubmittedShas;
+  } = {},
 ): Promise<RecomputeResult> {
   // -------------------------------------------------------------------------
   // Step 1: Reconstruct Bundle + EventIndex + ValidationReport from DB.
@@ -306,13 +316,23 @@ export async function recomputeSubmission(
   // them with the new report so a recompute never loses them. With none
   // stored, check 8 cannot establish a stripped file's submitted state and
   // reads it `unknown` (see verify-submitted-code.ts) — never `mismatch`.
+  // The notebook view shas are part of the same record and travel with them.
   //
   // simulate = dry-run: compute the report but persist nothing.
   // -------------------------------------------------------------------------
-  const shas = submittedShas ?? (await loadStoredSubmittedShas(db, submissionId));
+  const record =
+    submittedShas !== undefined
+      ? {
+          submittedShas,
+          ...(submittedViewShas !== undefined ? { submittedViewShas } : {}),
+        }
+      : await loadStoredSubmittedRecord(db, submissionId);
   const validationOptions = {
     ...configuredValidationOptions(),
-    ...(shas !== undefined ? { submittedShas: shas } : {}),
+    ...(record.submittedShas !== undefined ? { submittedShas: record.submittedShas } : {}),
+    ...(record.submittedViewShas !== undefined
+      ? { submittedViewShas: record.submittedViewShas }
+      : {}),
   };
   const validationReport = simulate
     ? await runValidation(bundle, validationOptions)

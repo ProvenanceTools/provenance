@@ -32,7 +32,7 @@ import { drizzle } from 'drizzle-orm/postgres-js';
 import { migrate } from 'drizzle-orm/postgres-js/migrator';
 import postgres from 'postgres';
 import { eq, sql as dsql } from 'drizzle-orm';
-import { sha256Hex } from '@provenance/log-core';
+import { ipynbSourceViewOf, sha256Hex } from '@provenance/log-core';
 import { buildTestBundle } from '@provenance/analysis-core/test-support/build-test-bundle.js';
 import type { BuildBundleOpts } from '@provenance/analysis-core/test-support/build-test-bundle.js';
 import { loadBundle } from '@provenance/analysis-core/loader/parse-bundle.js';
@@ -46,7 +46,11 @@ import { seedSubmission } from '../../../test/helpers/seed-submission.js';
 import { putSubmissionBundle } from '../../../test/helpers/seed-bundle.js';
 import { stripBundleSourceFiles } from '../ingest/strip-bundle.js';
 import { runAndStoreValidation, ingestValidationOptions } from '../ingest/validation.js';
-import { readSubmittedShas, loadStoredSubmittedShas } from '../ingest/submitted-shas.js';
+import {
+  readSubmittedShas,
+  readSubmittedViewShas,
+  loadStoredSubmittedShas,
+} from '../ingest/submitted-shas.js';
 import { runAndStoreHeuristics } from '../heuristics/run-per-submission.js';
 import { DEFAULT_SERVER_CONFIG } from '../heuristics/config.js';
 import { reconstructBundleFromDb } from '../heuristics/reconstruct-bundle.js';
@@ -185,6 +189,13 @@ afterAll(async () => {
  */
 async function ingest(
   shape: Shape,
+  options: { persistShas: boolean },
+): Promise<{ submissionId: string; semesterId: string }> {
+  return ingestBundle(bundleOpts(shape), options);
+}
+
+async function ingestBundle(
+  opts: BuildBundleOpts,
   { persistShas }: { persistShas: boolean },
 ): Promise<{ submissionId: string; semesterId: string }> {
   const submissionId = await seedSubmission(db);
@@ -193,7 +204,7 @@ async function ingest(
     .from(submissions)
     .where(eq(submissions.id, submissionId));
 
-  const { zipBuffer } = await buildTestBundle(bundleOpts(shape));
+  const { zipBuffer } = await buildTestBundle(opts);
   const loaded = await loadBundle(zipBuffer, 'hw.zip');
   if (!loaded.ok) throw new Error(`load failed: ${JSON.stringify(loaded.error)}`);
   const bundle = loaded.value;
@@ -410,3 +421,143 @@ describe('the Source tab and the API', () => {
     expect(JSON.stringify(validationReport)).not.toContain('submitted_shas');
   });
 });
+
+// ---------------------------------------------------------------------------
+// Notebook view shas (files recorded as `ipynb-source-v1`)
+// ---------------------------------------------------------------------------
+
+const NOTEBOOK = 'hw.ipynb';
+
+function notebookJson(source: string, ran: boolean): string {
+  return JSON.stringify({
+    nbformat: 4,
+    nbformat_minor: 5,
+    metadata: {},
+    cells: [
+      {
+        cell_type: 'code',
+        id: 'c1',
+        metadata: {},
+        source,
+        execution_count: ran ? 1 : null,
+        outputs: ran ? [{ output_type: 'stream', name: 'stdout', text: ['1\n'] }] : [],
+      },
+    ],
+  });
+}
+
+function viewShaOf(json: string): string {
+  const r = ipynbSourceViewOf(json);
+  if (!r.ok) throw new Error(r.error);
+  return r.value.sha256;
+}
+
+/** Recorded before the cell ran; submitted after it ran (`submitted`). */
+function notebookOpts(submitted: string): BuildBundleOpts {
+  const recorded = viewShaOf(notebookJson('print(1)', false));
+  return {
+    submissionFiles: [{ path: NOTEBOOK, status: 'present', content: submitted }],
+    sessions: [
+      {
+        walls: ['2026-01-01T10:00:00.000Z'],
+        events: [
+          {
+            kind: 'doc.open',
+            data: { path: NOTEBOOK, sha256: recorded, line_count: 2, view: 'ipynb-source-v1' },
+            wall: '2026-01-01T10:00:01.000Z',
+            t: 1_000,
+          },
+          {
+            kind: 'doc.save',
+            data: { path: NOTEBOOK, sha256: recorded },
+            wall: '2026-01-01T10:05:00.000Z',
+            t: 300_000,
+          },
+        ],
+      },
+    ],
+  };
+}
+
+const RAN = notebookJson('print(1)', true);
+const EDITED = notebookJson('print(2)', true);
+
+describe('notebook view shas', () => {
+  it('ingest stores them beside the shas, and a notebook whose cell ran passes', async () => {
+    const { submissionId } = await ingestBundle(notebookOpts(RAN), { persistShas: true });
+    const row = await stored(submissionId);
+    expect(row.check8).toBe('pass');
+    expect(readSubmittedShas(row.detail)).toEqual({ [NOTEBOOK]: shaOf(RAN) });
+    expect(readSubmittedViewShas(row.detail)).toEqual({ [NOTEBOOK]: viewShaOf(RAN) });
+  });
+
+  it('recompute on the stripped bundle keeps the pass and the view shas', async () => {
+    const { submissionId, semesterId } = await ingestBundle(notebookOpts(RAN), {
+      persistShas: true,
+    });
+    await recompute(submissionId, semesterId);
+    const row = await stored(submissionId);
+    expect(row.check8).toBe('pass');
+    expect(readSubmittedViewShas(row.detail)).toEqual({ [NOTEBOOK]: viewShaOf(RAN) });
+  });
+
+  it('recompute keeps a view mismatch found at ingest', async () => {
+    const { submissionId, semesterId } = await ingestBundle(notebookOpts(EDITED), {
+      persistShas: true,
+    });
+    expect((await stored(submissionId)).check8).toBe('fail');
+    await recompute(submissionId, semesterId);
+    expect((await stored(submissionId)).check8).toBe('fail');
+  });
+
+  it('a row with no stored view shas reads the notebook skipped, never failed', async () => {
+    const { submissionId, semesterId } = await ingestBundle(notebookOpts(EDITED), {
+      persistShas: false,
+    });
+    await recompute(submissionId, semesterId);
+    expect((await stored(submissionId)).check8).toBe('skipped');
+  });
+
+  it('a validation rewrite carrying no shas keeps the view shas too', async () => {
+    const { submissionId } = await ingestBundle(notebookOpts(RAN), { persistShas: true });
+    const { bundle } = await reconstructBundleFromDb(db, storage, submissionId);
+    await runAndStoreValidation(db, submissionId, bundle, {});
+    const row = await stored(submissionId);
+    expect(readSubmittedShas(row.detail)).toEqual({ [NOTEBOOK]: shaOf(RAN) });
+    expect(readSubmittedViewShas(row.detail)).toEqual({ [NOTEBOOK]: viewShaOf(RAN) });
+  });
+
+  it('the preservation adds no view field to a row that never had one', async () => {
+    const { submissionId } = await ingest(
+      { seal: 'rolling-provisional', submitted: V2, sealedAs: V1 },
+      { persistShas: true },
+    );
+    await dsqlDropViewShas(submissionId);
+    const { bundle } = await reconstructBundleFromDb(db, storage, submissionId);
+    await runAndStoreValidation(db, submissionId, bundle, {});
+    const detail = (await stored(submissionId)).detail as Array<Record<string, unknown>>;
+    expect(detail[7]).toHaveProperty('submitted_shas');
+    expect(detail[7]).not.toHaveProperty('submitted_view_shas');
+  });
+
+  it('the Source tab uses them, and no response carries them', async () => {
+    const { submissionId } = await ingestBundle(notebookOpts(RAN), { persistShas: true });
+    const gate = await getStoredSourceGate(db, submissionId);
+    expect(gate.submittedViewShas).toEqual({ [NOTEBOOK]: viewShaOf(RAN) });
+    const list = await extractSubmittedFiles(await readBlob(submissionId), gate);
+    expect(list.files.map((f) => f.verdict)).toEqual(['match']);
+
+    const v = await getSubmissionValidation(db, submissionId);
+    expect(JSON.stringify(v)).not.toContain('submitted_view_shas');
+    const { validationReport } = await reconstructBundleFromDb(db, storage, submissionId);
+    expect(JSON.stringify(validationReport)).not.toContain('submitted_view_shas');
+  });
+});
+
+/** Remove the view field from a stored row, as if it predated notebook views. */
+async function dsqlDropViewShas(submissionId: string): Promise<void> {
+  await db
+    .update(validation_results)
+    .set({ detail: dsql`jsonb_set(detail, '{7}', (detail -> 7) - 'submitted_view_shas')` })
+    .where(eq(validation_results.submission_id, submissionId));
+}
