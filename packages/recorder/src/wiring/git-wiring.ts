@@ -138,11 +138,23 @@ type GitRepository = {
 /**
  * The wiring handle. A `vscode.Disposable`, plus {@link GitWiring.settled} for
  * tests and shutdown to await the in-flight commit-graph reads.
+ *
+ * `dispose()` returns a promise that resolves once every repository
+ * discriminator lookup it started has finished (they never reject). The
+ * session's dispose() awaits it.
  */
 export type GitWiring = vscode.Disposable & {
-  /** Resolves once every queued state-change handler has finished. */
+  /**
+   * Resolves once every queued state-change handler, and every repository
+   * discriminator lookup, has finished.
+   */
   settled: () => Promise<void>;
 };
+
+/** Await each promise in turn. They are independent; this only waits for all of them. */
+async function awaitEach(promises: ReadonlyArray<Promise<unknown>>): Promise<void> {
+  for (const p of promises) await p;
+}
 
 export type GitWiringDeps = {
   emit: (data: GitEventPayload) => void;
@@ -540,6 +552,12 @@ export function startGitWiring(deps: GitWiringDeps): GitWiring {
       // Set first: an in-flight commit-graph read must not emit into a session
       // whose writer is being closed.
       disposed = true;
+      // Each discriminator lookup runs `git` with the repository as its working
+      // directory, and nothing kills it. Hand the lookups back so the session's
+      // dispose() waits for them: on Windows a running process locks its working
+      // directory, so the workspace couldn't be removed or renamed until git
+      // exited. Each git call is bounded by GIT_TIMEOUT_MS.
+      const lookups = [...discriminatorByRepo.values()];
       for (const d of disposables) {
         try {
           d.dispose();
@@ -550,7 +568,11 @@ export function startGitWiring(deps: GitWiringDeps): GitWiring {
       disposables.length = 0;
       lastCommit.clear();
       discriminatorByRepo.clear();
+      return awaitEach(lookups);
     },
-    settled: () => queue,
+    settled: async () => {
+      await queue;
+      await awaitEach([...discriminatorByRepo.values()]);
+    },
   };
 }

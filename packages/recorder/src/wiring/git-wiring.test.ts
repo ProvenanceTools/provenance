@@ -1233,3 +1233,75 @@ describe('probeGitCapture', () => {
     wiring.dispose();
   });
 });
+
+// ---------------------------------------------------------------------------
+// Shutdown waits for the discriminator's git processes
+// ---------------------------------------------------------------------------
+
+describe('startGitWiring — dispose() and settled() wait for discriminator lookups', () => {
+  /** A discriminator lookup the test finishes by hand, like a git process still running. */
+  function pendingLookup() {
+    let finish!: (sha: string | undefined) => void;
+    const promise = new Promise<string | undefined>((resolve) => {
+      finish = resolve;
+    });
+    return { derive: vi.fn(() => promise), finish };
+  }
+
+  /** Whether `p` has settled after the current microtasks drain. */
+  async function isDone(p: Promise<unknown>): Promise<boolean> {
+    let done = false;
+    void p.then(
+      () => (done = true),
+      () => (done = true),
+    );
+    await new Promise((r) => setTimeout(r, 0));
+    return done;
+  }
+
+  it('dispose() resolves only once an in-flight lookup has finished', async () => {
+    const lookup = pendingLookup();
+    const g = makeGraphRepo({ commit: 'a'.repeat(40), branch: 'main' });
+    const wiring = startGitWiring({
+      emit: () => undefined,
+      getGitExtension: () => graphExtension(g.repo),
+      deriveRepositoryDiscriminator: lookup.derive,
+    });
+    // The wiring starts the lookup in a microtask, not synchronously.
+    await new Promise((r) => setTimeout(r, 0));
+    expect(lookup.derive).toHaveBeenCalledTimes(1);
+
+    const disposed = Promise.resolve(wiring.dispose() as unknown);
+    expect(await isDone(disposed)).toBe(false);
+
+    lookup.finish('1'.repeat(40));
+    expect(await isDone(disposed)).toBe(true);
+  });
+
+  it('settled() waits for an in-flight lookup, not only the event queue', async () => {
+    const lookup = pendingLookup();
+    const g = makeGraphRepo({ commit: 'a'.repeat(40), branch: 'main' });
+    const wiring = startGitWiring({
+      emit: () => undefined,
+      getGitExtension: () => graphExtension(g.repo),
+      deriveRepositoryDiscriminator: lookup.derive,
+    });
+
+    const settled = wiring.settled();
+    expect(await isDone(settled)).toBe(false);
+
+    lookup.finish(undefined);
+    expect(await isDone(settled)).toBe(true);
+    await wiring.dispose();
+  });
+
+  it('a lookup that fails does not make dispose() reject', async () => {
+    const g = makeGraphRepo({ commit: 'a'.repeat(40), branch: 'main' });
+    const wiring = startGitWiring({
+      emit: () => undefined,
+      getGitExtension: () => graphExtension(g.repo),
+      deriveRepositoryDiscriminator: () => Promise.reject(new Error('git exploded')),
+    });
+    await expect(Promise.resolve(wiring.dispose() as unknown)).resolves.toBeUndefined();
+  });
+});
