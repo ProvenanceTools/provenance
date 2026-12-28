@@ -213,19 +213,31 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     sizes: dict[str, tuple[float, float]] = {}
     for src in sorted(DOT.glob("*.dot")):
-        r = subprocess.run(["dot", "-Tsvg", *SPACING, str(src)], capture_output=True, text=True)
+        # Graphviz emits UTF-8, and the .dot labels are not ASCII. Without an
+        # explicit encoding Python decodes with the locale code page, which on
+        # Windows is cp1252: the decode fails and `r.stdout` comes back None.
+        r = subprocess.run(
+            ["dot", "-Tsvg", *SPACING, str(src)],
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+        )
         if r.returncode != 0:
             sys.exit(f"graphviz failed on {src.name}:\n{r.stderr}")
         svg = themify(r.stdout)
         svg = strip_ids(svg, src.stem)
         svg = re.sub(r"<\?xml.*?\?>|<!DOCTYPE.*?>|<!--.*?-->", "", svg, flags=re.S)
         sizes[src.stem] = _dims(svg)
-        (OUT / f"{src.stem}.svg").write_text(svg.strip())
+        # Same reason for writes, plus `newline="\n"`: Windows text mode would
+        # otherwise write CRLF and every regenerated diagram would diff whole.
+        (OUT / f"{src.stem}.svg").write_text(svg.strip(), encoding="utf-8", newline="\n")
         print(f"  {src.stem:<11} {sizes[src.stem][0]:.0f} x {sizes[src.stem][1]:.0f}")
 
     layout = pack(sizes)
     # trailing newline so the committed file stays Prettier-clean after a regen
-    (OUT / "layout.json").write_text(json.dumps(layout, indent=2) + "\n")
+    (OUT / "layout.json").write_text(
+        json.dumps(layout, indent=2) + "\n", encoding="utf-8", newline="\n"
+    )
     print(f"wrote {len(sizes)} diagrams + layout.json to {OUT}")
 
 
