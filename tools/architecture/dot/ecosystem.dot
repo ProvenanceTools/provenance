@@ -24,6 +24,14 @@ digraph ecosystem {
     nrec  [label="recorder/\nNeovim API wiring"]
   }
 
+  subgraph cluster_r4 {
+    label="  REPO 5 · provjup — TypeScript + Python, in development  " fontsize=9.5 fontcolor="#F97316"
+    color="#4a3316" penwidth=1.5 style=rounded bgcolor="#12100c" labeljust="l"
+    node [fillcolor="#241a0c" color="#F97316" fontsize=9.5]
+    pfront [label="src/ · JupyterLab frontend\nrecords: imports log-core and eight pinned\nVS Code helpers through a submodule — NO port"]
+    pserv  [label="provjup/ · Jupyter server extension\nmoves bytes only — never builds\nor reads a log entry"]
+  }
+
   subgraph cluster_mono {
     label="  REPO 1 · provenance — the monorepo, npm workspace of six packages  "
     fontsize=9.5 fontcolor="#9d7bf5" color="#2e2450" penwidth=1.6 style=rounded
@@ -68,6 +76,9 @@ digraph ecosystem {
   }
 
   logcore -> vsrec   [label="implements"]
+  logcore -> pfront  [label="imported through the\nvendor/provenance submodule" color="#9d7bf5"]
+  vsrec   -> pfront  [label="eight pure helpers,\npinned by a contract test" color="#F97316" style=dashed]
+  pfront  -> pserv   [label="same-origin REST"]
   logcore -> shared  [style=invis]
   logcore -> acore   [label="depends on" color="#9d7bf5"]
   acore   -> server  [color="#3fbf62"]
@@ -85,6 +96,7 @@ digraph ecosystem {
   jrec -> allow [label="adds its build hash" color="#F97316" style=dashed]
   nrec -> allow [label="adds its tree hash" color="#F97316" style=dashed]
   vsrec -> allow [label="adds its VSIX hash" color="#F97316" style=dashed]
+  pserv -> allow [label="will add its tree hash\nat its first release" color="#F97316" style=dashed]
 
   server -> gapi [label="public HTTP API only —\nprovgate holds no Provenance code,\ndatabase or storage" color="#17bfae" dir=back]
   gsync -> gapi

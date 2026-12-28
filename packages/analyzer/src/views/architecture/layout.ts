@@ -48,7 +48,7 @@ const SVG: Record<string, string> = {
 // name what the plate shows in plain terms; they are not sentences.
 const META: Record<string, { title: string; caption: string; band: string }> = {
   master: { title: 'End to end', caption: 'student keyboard to staff verdict', band: '--hum' },
-  ecosystem: { title: 'Repositories', caption: 'four repos, one signed format', band: '--fmt' },
+  ecosystem: { title: 'Repositories', caption: 'five repos, one signed format', band: '--fmt' },
   state: { title: 'Recorder states', caption: 'activation to sealed bundle', band: '--rec' },
   recorder: {
     title: 'Recorder dataflow',

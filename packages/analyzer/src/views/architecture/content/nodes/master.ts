@@ -6,7 +6,7 @@ export const nodes: Record<string, ArchNode> = {
   // ── Lane 1 · student machine ──────────────────────────────────────────────
   edt: {
     title: 'The editor recorders',
-    body: 'Three independent recorders exist: a VS Code extension, a JetBrains plugin, a Neovim plugin. The host layer is the only part of them that differs. The envelope, the JCS canonicalization and the chaining rule are reimplemented per language against the same pinned test vectors, because what the analyzer consumes is the log format, not any particular codebase.\n\nThe consequence shows up in the extension allowlist, which is deliberately producer-agnostic: extension_hash is a sha256 over the recorder’s installed file tree, taken by walking sorted relative paths and hashing "<path>\\0<bytes>" per file. A .vsix, a JetBrains plugin zip and a Neovim plugin’s lua/ tree therefore all produce hashes of the same kind and live in the same list. A recorder absent from that list does not fail. It raises a medium-severity flag, because a mismatch is as likely to mean "staff have not published the new build’s hash yet" as it is to mean a modified recorder.',
+    body: 'Three independent recorders exist: a VS Code extension, a JetBrains plugin, a Neovim plugin. A fourth, for JupyterLab, is in development. The host layer is the only part of them that differs. The JetBrains and Neovim plugins reimplement the envelope, the JCS canonicalization and the chaining rule per language against the same pinned test vectors, while the VS Code and JupyterLab recorders import log-core itself, because what the analyzer consumes is the log format, not any particular codebase.\n\nThe consequence shows up in the extension allowlist, which is deliberately producer-agnostic: extension_hash is a sha256 over the recorder’s installed file tree, taken by walking sorted relative paths and hashing "<path>\\0<bytes>" per file. A .vsix, a JetBrains plugin zip and a Neovim plugin’s lua/ tree therefore all produce hashes of the same kind and live in the same list. A recorder absent from that list does not fail. It raises a medium-severity flag, because a mismatch is as likely to mean "staff have not published the new build’s hash yet" as it is to mean a modified recorder.',
     links: [
       {
         label: 'known-good-extension-hashes.json',
@@ -62,7 +62,7 @@ export const nodes: Record<string, ArchNode> = {
     title: 'Hash chain',
     body: 'Every log entry is linked to its predecessor by a SHA-256 hash taken over the previous entry’s hash concatenated with the JCS-canonical form of this entry. Editing any entry after the fact breaks every link after it, and the break is locatable to an exact sequence number.\n\nThere is exactly one chaining function per language implementation, and every code path that produces a log entry goes through it. Two chaining paths would mean two behaviours, and therefore a seam to exploit.',
     invariant:
-      'Exactly one chaining function. Every log-producing path goes through it, in all four repositories.',
+      'Exactly one chaining function. Every log-producing path goes through it, in all five repositories.',
     links: [
       { label: 'hash-chain.ts', href: `${GH}/packages/log-core/src/hash-chain.ts` },
       { label: 'Recorder PRD §5.2', href: `${GH}/docs/prd.md` },

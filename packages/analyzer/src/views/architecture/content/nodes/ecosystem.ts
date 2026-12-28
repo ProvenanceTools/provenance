@@ -8,6 +8,8 @@ import { GH, GH_PROVGATE } from './links.js';
  */
 const GH_PROVJET = 'https://github.com/ProvenanceTools/provenance-jetbrains-recorder/blob/main';
 const GH_PROVNVIM = 'https://github.com/ProvenanceTools/provenance-neovim-recorder/blob/main';
+const GH_PROVJUP =
+  'https://github.com/ProvenanceTools/provenance-jupyter-recorder/blob/scaffold/initial';
 
 /** Nodes in the `ecosystem` diagram. Keys are bare dot node names. */
 export const nodes: Record<string, ArchNode> = {
@@ -24,7 +26,7 @@ export const nodes: Record<string, ArchNode> = {
   },
   vsrec: {
     title: 'recorder · the reference host',
-    body: 'Of the three recorders this is the only one that imports log-core rather than reimplementing it. It is the reference host: the format is authored one package over, in the same repo and language, so a bundle sealed by the VS Code extension is the definition of a correct bundle that the Kotlin and Lua ports are then required to match.\n\nThe asymmetry the diagram draws as “implements” is exactly that. The other two recorders sit behind a conformance gate because they carry a second copy of the format; this one carries none: it depends on log-core directly, so a format change reaches it for free and reaches the siblings only after their vectors are regenerated. Everything the extension adds on top is host wiring: activation, the document/paste/external-change signals, sealing.',
+    body: 'This is one of the two recorders that import log-core rather than reimplementing it (the other is the JupyterLab recorder, still in development), and it is the reference host: the format is authored one package over, in the same repo and language, so a bundle sealed by the VS Code extension is the definition of a correct bundle that the Kotlin and Lua ports are then required to match.\n\nThe asymmetry the diagram draws as “implements” is exactly that. The Kotlin and Lua recorders sit behind a conformance gate because they carry a second copy of the format; this one carries none: it depends on log-core directly, so a format change reaches it for free and reaches the siblings only after their vectors are regenerated. Everything the extension adds on top is host wiring: activation, the document/paste/external-change signals, sealing.',
     links: [
       { label: 'extension.ts', href: `${GH}/packages/recorder/src/extension.ts` },
       { label: 'Recorder PRD §4', href: `${GH}/docs/prd.md` },
@@ -96,7 +98,7 @@ export const nodes: Record<string, ArchNode> = {
   },
   rule: {
     title: 'Format change = a signed cross-repo decision',
-    body: 'This note is the governance rule that ties the four repos together: the log format is owned by the monorepo, and a change to it is never made unilaterally in a sibling to make an implementation easier. The reason it cannot be local is mechanical, not political. The format is pinned by test vectors and the manifest is ed25519-signed over canonical bytes, so a change touches signature validity and every port at once.\n\nPropagation has a fixed shape. A real change lands in log-core, tools/export-conformance-vectors.ts is re-run, and the regenerated vectors are re-committed into the Kotlin and Lua conformance suites, which then fail until those ports are updated to match. That is why “rename the session.start.vscode field” is an approval-gated monorepo decision rather than a five-minute edit in a recorder: the field is signed, and three implementations plus the analyzer would have to move together.',
+    body: 'This note is the governance rule that ties the five repos together: the log format is owned by the monorepo, and a change to it is never made unilaterally in a sibling to make an implementation easier. The reason it cannot be local is mechanical, not political. The format is pinned by test vectors and the manifest is ed25519-signed over canonical bytes, so a change touches signature validity and every port at once.\n\nPropagation has a fixed shape. A real change lands in log-core, tools/export-conformance-vectors.ts is re-run, and the regenerated vectors are re-committed into the Kotlin and Lua conformance suites, which then fail until those ports are updated to match. That is why “rename the session.start.vscode field” is an approval-gated monorepo decision rather than a five-minute edit in a recorder: the field is signed, and three implementations plus the analyzer would have to move together.',
     invariant:
       'A format change is a cross-repo, signature-affecting, vector-pinned decision owned by the monorepo, never made in a sibling repo to ease an implementation.',
     links: [
@@ -122,7 +124,7 @@ export const nodes: Record<string, ArchNode> = {
   },
   jrec: {
     title: 'provjet · recorder/ · IntelliJ wiring',
-    body: 'recorder/ is the host half: activation, the document/VFS/terminal/git listeners, three-signal paste detection, the session writer and the seal command, all against the IntelliJ Platform SDK. It is roughly seventy percent of the work, and none of it touches the format: producer identity is carried in session.start.recorder.extension_id, so the analyzer tells hosts apart with no format change.\n\nThe reason a port is real work rather than a translation is that VS Code’s and IntelliJ’s APIs do not map one-to-one. External-change detection is the sharp edge: IntelliJ’s VFS is a cached layer that refreshes on window focus, so the expected-content model is the truth and the on-disk hash is what it is compared against, and getting that direction wrong is easy when the VFS itself decides late that a file changed.',
+    body: 'recorder/ is the host half: activation, the document/VFS/terminal/git listeners, three-signal paste detection, the session writer and the seal command, all against the IntelliJ Platform SDK. It is roughly seventy percent of the work, and none of it touches the format.\n\nThe reason a port is real work rather than a translation is that VS Code’s and IntelliJ’s APIs do not map one-to-one. External-change detection is the sharp edge: IntelliJ’s VFS is a cached layer that refreshes on window focus, so the expected-content model is the truth and the on-disk hash is what it is compared against, and getting that direction wrong is easy when the VFS itself decides late that a file changed.',
     links: [
       {
         label: 'ManifestActivation.kt (provjet)',
@@ -170,6 +172,28 @@ export const nodes: Record<string, ArchNode> = {
         href: `${GH_PROVNVIM}/THIRD-PARTY-NOTICES.txt`,
       },
     ],
+  },
+
+  // ── REPO 5 · provjup — TypeScript + Python ────────────────────────────────
+  pfront: {
+    title: 'provjup · src/ · the JupyterLab frontend',
+    body: 'provjup is the fourth recorder and the first that is not a port. Its TypeScript frontend imports log-core from a git submodule of this monorepo (vendor/provenance), built locally, exactly as the VS Code recorder imports it one package over. So there is no second copy of the format to keep in step with the vectors: a format change reaches it when the submodule moves. It takes the VS Code recorder’s pure helpers the same way, never copying them: the files it may import (paste classification, payload builders, content limits, the expected-content model) are the eight pinned by shared-helpers.contract.test.ts in packages/recorder, so moving or renaming one fails in this repo first.\n\nWhat it adds is JupyterLab wiring, and the notebook is the hard part. A notebook is recorded as a text view of its cell sources (ipynb-source-v1, declared by doc.open view), so cell edits ride the ordinary doc.change events one keystroke at a time and outputs are never logged. It records only inside a verified assignment folder, and refuses a document shared through real-time collaboration, whose edits would arrive from other people through the same shared model. Students cannot use it yet: check 8 must compare notebook view hashes first.',
+    invariant:
+      'No port: log-core and the VS Code helpers are imported, never copied. Every log entry is built in the browser.',
+    links: [
+      { label: 'provjup README', href: `${GH_PROVJUP}/README.md` },
+      {
+        label: 'src/vscode-recorder/ (provjup)',
+        href: `${GH_PROVJUP}/src/vscode-recorder/index.ts`,
+      },
+    ],
+  },
+  pserv: {
+    title: 'provjup · provjup/ · the server extension',
+    body: 'A browser cannot append to a file, so provjup has a small Jupyter server extension in Python, and its rule is that it moves bytes only. The frontend builds, chains and signs every entry; the server appends the finished lines to the session’s .slog, writes whole files atomically, confines every path to the server root and lists the installed extensions as raw facts. It never builds, hashes or interprets a log entry, so the format still lives in exactly one language for this recorder.\n\nThe one planned exception is extension_hash, which needs the installed file tree a browser cannot read. It will be computed in Python, held to the same extension_hash conformance vectors as every other recorder, and each release’s hash added to the allowlist through provjup’s release step.',
+    invariant:
+      'The server moves bytes. It never builds, hashes or interprets a log entry; extension_hash is the only exception, and it is pinned by vectors.',
+    links: [{ label: 'provjup/api/ (provjup)', href: `${GH_PROVJUP}/provjup/api/routes.py` }],
   },
 
   // ── REPO 4 · provgate — Python / uv ────────────────────────────────────────
