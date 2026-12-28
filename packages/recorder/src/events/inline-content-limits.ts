@@ -36,7 +36,8 @@
 /**
  * Maximum UTF-8 byte length of content inlined into a single event payload.
  *
- * Measured with `Buffer.byteLength(text, 'utf8')` — NOT `string.length`.
+ * Measured as the UTF-8 byte length, `new TextEncoder().encode(text).length`
+ * (the same count as Node's `Buffer.byteLength(text, 'utf8')`) — NOT `string.length`.
  * A multi-byte codepoint counts as more than one byte, so a string of 40 000
  * emoji is well over the cap despite being far fewer than 65 536 characters.
  *
