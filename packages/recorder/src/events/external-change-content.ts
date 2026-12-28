@@ -29,8 +29,9 @@ export type ExternalChangeContentFields = {
 /**
  * Build the content fields for an fs.external_change payload.
  *
- * `new_content_size` is the UTF-8 byte length of `text` (Buffer.byteLength,
- * not string.length — multi-byte codepoints count as more than one byte).
+ * `new_content_size` is the UTF-8 byte length of `text` (TextEncoder, not
+ * string.length — multi-byte codepoints count as more than one byte). Not Node's
+ * Buffer: the JupyterLab recorder imports this file into a browser.
  * Either `new_content` is set (small file) or `new_content_head` +
  * `new_content_tail` are set (large file), never both.
  *
@@ -40,7 +41,7 @@ export type ExternalChangeContentFields = {
  * §4) — a course must not be able to make the system more accusatory.
  */
 export function buildExternalChangeContent(text: string): ExternalChangeContentFields {
-  const byteLength = Buffer.byteLength(text, 'utf8');
+  const byteLength = new TextEncoder().encode(text).length;
 
   if (byteLength <= MAX_INLINE_BYTES) {
     return {

@@ -2,8 +2,9 @@
  * Paste payload builder — PRD §4.2 paste row + §4.3.
  *
  * Stores full pasted text up to MAX_INLINE_BYTES inline; for larger pastes
- * stores a hash + head/tail truncation. Uses Buffer.byteLength for byte-accurate
- * length (handles multi-byte UTF-8 codepoints correctly).
+ * stores a hash + head/tail truncation. The length is the UTF-8 byte length from
+ * TextEncoder (handles multi-byte codepoints correctly). Not Node's Buffer: the
+ * JupyterLab recorder imports this file into a browser.
  *
  * The caps live in inline-content-limits.ts, shared with external-change-content.ts
  * and doc-events.ts; they are re-exported here so existing importers (and the
@@ -35,7 +36,7 @@ export type PastePayloadFields = {
 /**
  * Build the paste payload fields for a pasted string.
  *
- * length: UTF-8 byte length (Buffer.byteLength, not string.length).
+ * length: UTF-8 byte length (TextEncoder, not string.length).
  * sha256: hex sha256 of the text (64-char lowercase hex string).
  * content: set when length <= MAX_INLINE_BYTES.
  * content_head / content_tail: set when length > MAX_INLINE_BYTES.
@@ -48,8 +49,9 @@ export type PastePayloadFields = {
  * accuse a student relocating their own code (program spec §4).
  */
 export function buildPastePayload(text: string): PastePayloadFields {
-  const byteLength = Buffer.byteLength(text, 'utf8');
-  const hashHex = bytesToHex(sha256(new TextEncoder().encode(text)));
+  const bytes = new TextEncoder().encode(text);
+  const byteLength = bytes.length;
+  const hashHex = bytesToHex(sha256(bytes));
 
   if (byteLength <= MAX_INLINE_BYTES) {
     return {

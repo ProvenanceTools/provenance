@@ -15,7 +15,7 @@
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 
 import * as pasteClassifier from './events/paste-classifier.js';
 import * as pastePayload from './events/paste-payload.js';
@@ -44,6 +44,7 @@ export type PinnedSharedHelperTypes = [
 ];
 
 const SRC = dirname(fileURLToPath(import.meta.url));
+const { MAX_INLINE_BYTES } = inlineContentLimits;
 
 /** Path relative to `packages/recorder/src` → its module and runtime exports. */
 const SHARED_HELPERS: ReadonlyArray<[string, Record<string, unknown>, string[]]> = [
@@ -107,4 +108,33 @@ describe('shared recorder helpers (imported by provjup)', () => {
       }
     },
   );
+
+  describe('without Node globals (as in provjup’s browser)', () => {
+    afterEach(() => {
+      vi.unstubAllGlobals();
+    });
+
+    // ASCII, 2-, 3- and 4-byte codepoints, a lone surrogate (3 bytes as U+FFFD
+    // under both encoders), and one past the inline cap.
+    const SAMPLES = [
+      'print(1)\n',
+      'é ü',
+      '日本語',
+      '😀🎉',
+      'a\uD800b',
+      '😀'.repeat(MAX_INLINE_BYTES / 4 + 1),
+    ];
+
+    it.each(SAMPLES.map((s) => [s.slice(0, 12), s]))(
+      'byte lengths match Buffer.byteLength: %j',
+      (_label, text) => {
+        const expected = Buffer.byteLength(text, 'utf8');
+        vi.stubGlobal('Buffer', undefined);
+        expect(pastePayload.buildPastePayload(text).length).toBe(expected);
+        expect(externalChangeContent.buildExternalChangeContent(text).new_content_size).toBe(
+          expected,
+        );
+      },
+    );
+  });
 });

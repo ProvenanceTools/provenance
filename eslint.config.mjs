@@ -99,6 +99,13 @@ export default tseslint.config(
           patterns: ['vscode', 'node:*', 'fs', 'path', 'worker_threads', 'crypto'],
         },
       ],
+      // Node globals need no import, so the rule above can't see them.
+      'no-restricted-globals': [
+        'error',
+        ...['Buffer', 'process', 'require', 'module', '__dirname', '__filename', 'global'].map(
+          (name) => ({ name, message: 'Node-only global; provjup runs these files in a browser.' }),
+        ),
+      ],
     },
   },
   {
