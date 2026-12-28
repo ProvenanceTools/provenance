@@ -9,17 +9,17 @@ digraph recorder {
 
   /* ── host event sources ── */
   subgraph cluster_host {
-    label="  HOST EVENT SOURCES — the only layer that differs between VS Code, IntelliJ and Neovim  "
+    label="  HOST EVENT SOURCES — the only layer that differs between VS Code, IntelliJ, Neovim and JupyterLab  "
     fontsize=9.5 fontcolor="#F97316" color="#4a3316" penwidth=1.5 style=rounded
     bgcolor="#12100c" labeljust="l"
     node [fillcolor="#241a0c" color="#F97316" fontsize=9.5]
 
-    h_doc  [label="document change\nonDidChangeTextDocument · DocumentListener · on_lines"]
-    h_cmd  [label="paste command\ncommand intercept · $Paste action · vim.paste()"]
+    h_doc  [label="document change\nonDidChangeTextDocument · DocumentListener · on_lines\nJupyterLab: shared-model changes, through a cell-source view"]
+    h_cmd  [label="paste command\ncommand intercept · $Paste action · vim.paste()\nJupyterLab: planned"]
     h_clip [label="clipboard read — JetBrains & Neovim only\nCopyPasteManager · + / * registers\nVS Code never reads the clipboard;\nits signal 3 is the count reconciler"]
-    h_fs   [label="filesystem watcher\nFileSystemWatcher · BulkFileListener · FileChangedShell"]
-    h_term [label="terminal\nshell integration, when available"]
-    h_git  [label="git\nbuilt-in API · Git4Idea · external — may be absent"]
+    h_fs   [label="filesystem watcher\nFileSystemWatcher · BulkFileListener · FileChangedShell\nJupyterLab: planned, on the server"]
+    h_term [label="terminal\nshell integration, when available\nJupyterLab: terminal.open only — in review"]
+    h_git  [label="git\nbuilt-in API · Git4Idea · external — may be absent\nJupyterLab: planned"]
     h_win  [label="window\nfocus · selection · extension activation"]
     h_prov [label=".provenance/ directory watcher\nONE watcher on the DIRECTORY, not one per file, and\ndistinct from the files_under_review watchers.\nCreated BEFORE session.start is chained, and whether\nit could be created IS witness_capture — no second,\nthrowaway probe that could disagree with the wiring.\nCallbacks enqueue a basename and return —\nno I/O, no hashing, no parsing on the callback"]
   }

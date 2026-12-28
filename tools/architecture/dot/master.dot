@@ -22,7 +22,7 @@ digraph master {
 
     stu   [label="Student" shape=box fillcolor="#22201a" color="#8b95a8" fontcolor="#e8ecf4"]
 
-    edt   [label="Editor\nVS Code · JetBrains · Neovim" fillcolor="#241a0c" color="#F97316"]
+    edt   [label="Editor\nVS Code · JetBrains · Neovim\nJupyterLab (in development)" fillcolor="#241a0c" color="#F97316"]
 
     gate  [label="Workspace has\n.provenance-manifest\nwith a valid trust chain?\nroot key → course_cert → manifest"
            shape=diamond fillcolor="#1c1712" color="#F97316" fontsize=9.5 height=1.2 width=2.3]

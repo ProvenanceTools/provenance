@@ -47,8 +47,8 @@ export const nodes: Record<string, ArchNode> = {
 
   // ── Roadmap — not built ───────────────────────────────────────────────────
   jupyter: {
-    title: 'JupyterLab recorder · not built',
-    body: 'This is the highest-value fourth host because notebooks are where a great deal of introductory coursework actually happens, and because a notebook offers a provenance signal no text editor can: execution history, meaning which cells were run, in what order, against what output. A recorder that captured it would be reasoning over evidence the current three cannot see.\n\nIt attaches to the vectors seam like any recorder, but it is also the first host that would genuinely stress the event model. The whole format is built around a file and edits to it; a notebook’s unit is a cell, and cell-level rather than file-level editing is the thing that would force a real decision about how doc.change maps onto a notebook before a single line of it should be written. Nothing here is built.',
+    title: 'JupyterLab recorder · in development',
+    body: 'This is the highest-value fourth host because notebooks are where a great deal of introductory coursework actually happens, and because a notebook offers a provenance signal no text editor can: execution history, meaning which cells were run, in what order, against what output. A recorder that captured it would be reasoning over evidence the current three cannot see.\n\nIt is now in development as provjup, and it is the first recorder that is not a port: it imports log-core through a git submodule rather than reimplementing it, and re-derives only the JupyterLab wiring. The event-model question it raised (a notebook’s unit is a cell, not a file) was answered without new event kinds: a notebook is recorded as a text view of its cell sources, ipynb-source-v1, declared by doc.open view, so typing in a cell is an ordinary doc.change. Execution history, the signal that made it worth building, waits on a format change still in review. It is not usable by students until check 8 compares notebook view hashes.',
     links: [
       {
         label: 'export-conformance-vectors.ts (the seam)',

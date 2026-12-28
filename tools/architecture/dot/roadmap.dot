@@ -23,11 +23,11 @@ digraph roadmap {
   }
 
   subgraph cluster_next {
-    label="  ROADMAP — not built  " fontsize=9.5 fontcolor="#c9a227"
+    label="  ROADMAP — not shipped  " fontsize=9.5 fontcolor="#c9a227"
     color="#5c4a12" penwidth=1.6 style="rounded,dashed" bgcolor="#14120a" labeljust="l"
     node [fillcolor="#241f0c" color="#c9a227" style="filled,rounded,dashed" fontsize=9.5]
 
-    jupyter [label="JupyterLab recorder\nthe highest-value fourth host. Notebooks are where a\nlot of introductory coursework actually happens, and\nexecution history is a provenance signal no text\neditor can offer — but cell-level rather than\nfile-level editing is the first thing that would\ngenuinely stress the event model." penwidth=1.9]
+    jupyter [label="JupyterLab recorder — IN DEVELOPMENT (provjup)\nimports log-core through a submodule instead of\nporting it. A notebook is recorded as a text view of\nits cell sources (ipynb-source-v1), so cell editing\nrides the existing doc.* events. Not yet usable by\nstudents: check 8 must learn the view first." penwidth=1.9]
 
     emacs   [label="Emacs recorder\na fourth port of the same contract; the path is\nwell defined now that three exist"]
 
@@ -41,7 +41,7 @@ digraph roadmap {
   excluded [label="EXCLUDED ON PRINCIPLE, not on effort\n\n· LLM review of student code — any LLM feature reasons over\n  process evidence (events, flags, timeline), never over the code\n· code-similarity classifiers\n· network telemetry from the recorder\n· keystroke-level OS hooks\n· obfuscating the recorder — students will read it, and the\n  design assumes the protocol is public"
             shape=note fillcolor="#2a1216" color="#ff6b6b" fontsize=9.5]
 
-  vectors  -> jupyter [label="port core/, re-derive the wiring,\npass the vectors" color="#c9a227" style=dashed]
+  vectors  -> jupyter [label="no port: imports log-core,\nre-derives only the wiring" color="#c9a227" style=dashed]
   vectors  -> emacs   [label="same path" color="#c9a227" style=dashed]
   gsmod    -> okpy    [label="a sibling client, not a rewrite" color="#c9a227" style=dashed]
   frontend -> pweb    [label="reuses store + sync unchanged" color="#c9a227" style=dashed]
