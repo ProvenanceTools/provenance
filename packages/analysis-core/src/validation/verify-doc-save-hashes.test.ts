@@ -691,4 +691,148 @@ describe('verifyDocSaveHashes', () => {
     expect(check.detail).toMatch(/could not be reconstructed/i);
     expect(check.detail).toMatch(/before the save was logged/i);
   });
+
+  // -------------------------------------------------------------------------
+  // One file edited from several browser tabs (JupyterLab recorder, stopgap)
+  // -------------------------------------------------------------------------
+  //
+  // Each JupyterLab tab holds its own copy of a file and tags its events with
+  // `tab`. The single-buffer replay cannot separate the copies, so until it is
+  // keyed by (path, tab) such a path goes unchecked in that session.
+
+  const NB = 'hw.ipynb';
+
+  const openIn = (tab: string | undefined, content: string, path = NB): EventSpec => ({
+    kind: 'doc.open',
+    data: {
+      path,
+      sha256: sha256Hex(content),
+      line_count: content.split('\n').length,
+      content,
+      ...(tab === undefined ? {} : { tab }),
+    },
+  });
+
+  const typeIn = (tab: string | undefined, col: number, text: string, path = NB): EventSpec => ({
+    kind: 'doc.change',
+    data: {
+      path,
+      deltas: [
+        {
+          range: { start: { line: 0, character: col }, end: { line: 0, character: col } },
+          text,
+        },
+      ],
+      source: 'typed',
+      ...(tab === undefined ? {} : { tab }),
+    },
+  });
+
+  const saveIn = (tab: string | undefined, sha256: string, path = NB): EventSpec => ({
+    kind: 'doc.save',
+    data: { path, sha256, ...(tab === undefined ? {} : { tab }) },
+  });
+
+  it('does not accuse a student who edits one file from two browser tabs', async () => {
+    // Regression for a FALSE ACCUSATION. Tabs A and B each open the empty file;
+    // A types "a", B types "b", and A honestly saves its own copy, "a". One
+    // buffer replays both edits into "ba", which neither tab ever held, so
+    // before the stopgap this save was reported as a hash mismatch.
+    const check = await checkEvents([
+      openIn('A', ''),
+      openIn('B', ''),
+      typeIn('A', 0, 'a'),
+      typeIn('B', 0, 'b'),
+      saveIn('A', sha256Hex('a')),
+    ]);
+    expect(check.status).toBe('pass');
+    expect(check.detail).toMatch(/could not be reconstructed/i);
+    expect(check.detail).toMatch(/more than one browser tab/i);
+    expect(check.detail).not.toMatch(/does not match|mismatch/i);
+    expect(check.supportingSeqs).toBeUndefined();
+  });
+
+  it('counts an event with no tab as the default tab, so mixed logs are multi-tab', async () => {
+    const check = await checkEvents([
+      openIn(undefined, ''),
+      openIn('B', ''),
+      typeIn(undefined, 0, 'a'),
+      typeIn('B', 0, 'b'),
+      saveIn(undefined, sha256Hex('a')),
+    ]);
+    expect(check.status).toBe('pass');
+    expect(check.detail).toMatch(/more than one browser tab/i);
+  });
+
+  it('still checks a file edited from only one tab, even with tab set on every event', async () => {
+    const honest = await checkEvents([
+      openIn('A', ''),
+      typeIn('A', 0, 'a'),
+      saveIn('A', sha256Hex('a')),
+    ]);
+    expect(honest.status).toBe('pass');
+    expect(honest.detail).toBeUndefined();
+
+    const tampered = await checkEvents([
+      openIn('A', ''),
+      typeIn('A', 0, 'a'),
+      saveIn('A', 'f'.repeat(64)),
+    ]);
+    expect(tampered.status).toBe('fail');
+    expect(tampered.detail).toMatch(/does not match/i);
+  });
+
+  it('still fails a tampered save on another file in the same multi-tab session', async () => {
+    // The stopgap is per PATH: a second tab on hw.ipynb must not switch off the
+    // check for a file only one tab ever touched.
+    const check = await checkEvents([
+      openIn('A', ''),
+      openIn('B', ''),
+      typeIn('A', 0, 'a'),
+      typeIn('B', 0, 'b'),
+      saveIn('A', sha256Hex('a')),
+      openIn('A', '', 'util.py'),
+      typeIn('A', 0, 'x', 'util.py'),
+      saveIn('A', 'e'.repeat(64), 'util.py'),
+    ]);
+    expect(check.status).toBe('fail');
+    expect(check.detail).toMatch(/util\.py.*does not match/i);
+    expect(check.detail).not.toMatch(/hw\.ipynb.*does not match/i);
+  });
+
+  it('ignores the tab on events that cannot change content', async () => {
+    // A cursor move in tab B is not a second copy being edited.
+    const check = await checkEvents([
+      openIn('A', ''),
+      typeIn('A', 0, 'a'),
+      {
+        kind: 'selection.change',
+        data: {
+          path: NB,
+          selections: [{ start: { line: 0, character: 0 }, end: { line: 0, character: 0 } }],
+          tab: 'B',
+        },
+      },
+      saveIn('A', 'f'.repeat(64)),
+    ]);
+    expect(check.status).toBe('fail');
+  });
+
+  it('judges each session on its own tabs: an owner handover alone does not disable the check', async () => {
+    // Tab A owns the first session, tab B the linked session after A closed.
+    // Each session saw one tab only, opened with content, so both are checked.
+    const { blob } = await buildTestBundle({
+      sessions: [
+        { events: [openIn('A', ''), typeIn('A', 0, 'a'), saveIn('A', sha256Hex('a'))] },
+        { events: [openIn('B', 'a'), typeIn('B', 1, 'b'), saveIn('B', 'f'.repeat(64))] },
+      ],
+    });
+    const result = await loadBundle(blob, 'handover.zip');
+    expect(result.ok).toBe(true);
+    if (!result.ok) return;
+
+    const check = verifyDocSaveHashes(result.value);
+    expect(check.status).toBe('fail');
+    expect(check.detail).toMatch(/does not match/i);
+  });
 });
