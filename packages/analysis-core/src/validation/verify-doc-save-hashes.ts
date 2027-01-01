@@ -67,6 +67,12 @@
  *    window, a state that was never buffer content (including the half-applied
  *    state between the deltas of one change event), and any file this session
  *    never observed a baseline for all still fail exactly as before.
+ *  - A path this session touched from more than one browser tab is not
+ *    checked at all (STOPGAP, see `pathsTouchedFromMultipleTabs`). Each tab of
+ *    a browser-hosted recorder holds its own copy of the file, so the tabs'
+ *    deltas interleave against copies this single-buffer replay cannot tell
+ *    apart, and an honest save would read as a mismatch. Those saves are
+ *    reported as indeterminate until the replay is keyed by (path, tab).
  *
  * Note: this check predates the Phase-3 `reconstructFile` indexer
  * (`src/index/reconstruct-file.ts`), which performs the same kind of replay
@@ -306,6 +312,50 @@ function pathsSeenByMultipleSessions(bundle: Bundle): ReadonlySet<string> {
 }
 
 /**
+ * Stands for "no `tab` field". An absent tab means the one default tab, so a
+ * path mixing absent and present tabs was touched from two tabs.
+ */
+const DEFAULT_TAB = Symbol('default tab');
+
+/**
+ * Paths that ONE session touched from more than one browser tab.
+ *
+ * STOPGAP for the JupyterLab recorder's multi-tab design (provjup request 22).
+ * With real-time collaboration off, every JupyterLab tab holds its own copy of
+ * a file and all tabs log into one session, each event tagged with its tab.
+ * Each tab's `doc.change` offsets refer to its own copy, so replaying them into
+ * one buffer yields text neither tab ever held, and an honest save would be
+ * reported as a hash mismatch. Until the replay is keyed by (path, tab), such a
+ * path is not checked in that session: an absence of evidence, not a finding.
+ *
+ * `tab` is read off the payload untyped, because it is not yet a log-core
+ * field. Recorders that never write it are unaffected: every event then falls
+ * under {@link DEFAULT_TAB} and no path is ever returned.
+ */
+function pathsTouchedFromMultipleTabs(events: readonly HashedEnvelope[]): ReadonlySet<string> {
+  const tabsByPath = new Map<string, Set<string | typeof DEFAULT_TAB>>();
+  for (const event of events) {
+    if (!CONTENT_BEARING_KINDS.has(event.kind)) continue;
+    const data = event.data as { path?: unknown; tab?: unknown } | null;
+    const path = data?.path;
+    if (typeof path !== 'string') continue;
+    const tab = typeof data?.tab === 'string' ? data.tab : DEFAULT_TAB;
+    let tabs = tabsByPath.get(path);
+    if (tabs === undefined) {
+      tabs = new Set();
+      tabsByPath.set(path, tabs);
+    }
+    tabs.add(tab);
+  }
+
+  const multiTab = new Set<string>();
+  for (const [path, tabs] of tabsByPath) {
+    if (tabs.size > 1) multiTab.add(path);
+  }
+  return multiTab;
+}
+
+/**
  * Scan all events in one session for doc.save hash consistency.
  */
 function checkSession(
@@ -314,6 +364,7 @@ function checkSession(
   sharedPaths: ReadonlySet<string>,
 ): { failures: SaveFailure[]; indeterminates: SaveFailure[]; lateObservedSaves: number } {
   const fileStates = new Map<string, FileState>();
+  const multiTabPaths = pathsTouchedFromMultipleTabs(events);
 
   function getOrCreate(path: string): FileState {
     let state = fileStates.get(path);
@@ -423,6 +474,21 @@ function checkSession(
         const data = event.data as { path: string; sha256: string };
         const state = getOrCreate(data.path);
 
+        // Checked first: no replay of this path means anything in this session.
+        if (multiTabPaths.has(data.path)) {
+          indeterminates.push({
+            sessionId,
+            seq: event.seq,
+            path: data.path,
+            reason: 'indeterminate',
+            detail:
+              `Save at seq ${event.seq} (${data.path}): not checked — this session edited the ` +
+              `file from more than one browser tab, each holding its own copy, and the copies ` +
+              `are not yet replayed separately. Relying on doc.save sha256 alone.`,
+          });
+          break;
+        }
+
         if (state.externalChangeSinceSave) {
           // fs.external_change was seen — the mismatch is accounted for. Reset
           // the external-change flag and clear indeterminate if the hash now
@@ -519,9 +585,10 @@ export function verifyDocSaveHashes(bundle: Bundle): ValidationCheck {
   if (allIndeterminates.length > 0) {
     notes.push(
       `${allIndeterminates.length} save(s) could not be reconstructed (file opened with unknown ` +
-        `content, paste exceeded the recorder's inline cap, 64 KB in v1.1.2+, or the file was ` +
-        `shared with another session that established content this one never observed); relying ` +
-        `on doc.save sha256 alone for those.`,
+        `content, paste exceeded the recorder's inline cap, 64 KB in v1.1.2+, the file was ` +
+        `shared with another session that established content this one never observed, or the ` +
+        `file was edited from more than one browser tab); relying on doc.save sha256 alone for ` +
+        `those.`,
     );
   }
   if (allLateObservedSaves > 0) {
